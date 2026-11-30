@@ -2,149 +2,6 @@
  "asof": "2026-11-27",
  "queue": [
   {
-   "id": "CRAFTSMAN-2026-11-27-m",
-   "sym": "CRAFTSMAN",
-   "name": "Craftsman Automation Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-11-27",
-   "entry_time": "after close",
-   "entry_price": 12005.0,
-   "entry_rank": 19,
-   "mom_pct": 79.2,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 11825.15,
-   "entry_hi": 12184.85,
-   "stop": 9307.15,
-   "target": 17400.7,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #19",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 16.55,
-       "chg_1m_pct": 0.9
-      },
-      "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -2.3
-      },
-      "brent": {
-       "last": 92.14,
-       "chg_1m_pct": -20.1
-      },
-      "sp500": {
-       "last": 7182.78,
-       "chg_1m_pct": -7.0
-      },
-      "us10y": {
-       "last": 4.85,
-       "chg_1m_pct": -2.9
-      },
-      "nifty": {
-       "last": 25607.2,
-       "chg_1m_pct": 12.6
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 3,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #19 in the NIFTY 500 (the original entry rule: top 20)"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 68"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 56.0x on the live price",
-       "1.4x the industry median P/E of 40x",
-       "ROE 12%",
-       "earnings growth 54%",
-       "revenue growth 47%",
-       "debt/equity 0.7"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Craftsman Automation inaugurates Kothavadi plant Phase II on Nov 25, 2026 - scanx.trade",
-     "Craftsman Automation Limited (NSE:CRAFTSMAN) Says Phase II of Kothavadi Plant in Coimbatore Inaugurated - Kalk",
-     "Craftsman Automation Kothavadi Plant Phase II Inauguration - Kalkine India",
-     "Craftsman Automation inaugurates Phase II of Kothavadi plant - Business Upturn"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #19 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Auto Parts",
-    "memo": "POST CRAFTSMAN (medium term, conviction Low). Case: momentum rank #19 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "EMCURE-2026-11-27-m",
    "sym": "EMCURE",
    "name": "Emcure Pharmaceuticals Limited",
@@ -3227,6 +3084,20 @@
    "open": 1639.699951171875,
    "decision": "POSTED",
    "memo": "POLYMED was at 1639.70 at 09:30, inside the entry range 1615.80-1648.45: posted, entry 1639.70, stop 1560.55, target 1824.25."
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:35",
+   "sym": "CRAFTSMAN",
+   "id": "CRAFTSMAN-2026-11-27-m",
+   "term": "medium",
+   "range": [
+    11825.15,
+    12184.85
+   ],
+   "open": 12181.0,
+   "decision": "POSTED",
+   "memo": "CRAFTSMAN was at 12181.00 at 09:30, inside the entry range 11825.15-12184.85: posted, entry 12181.00, stop 9483.15, target 17576.7."
   }
  ]
 }
