@@ -1,351 +1,26 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-11-30",
  "queue": [
   {
-   "id": "EMCURE-2026-11-27-m",
-   "sym": "EMCURE",
-   "name": "Emcure Pharmaceuticals Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-11-27",
-   "entry_time": "after close",
-   "entry_price": 2308.6,
-   "entry_rank": 20,
-   "mom_pct": 70.0,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 2281.9,
-   "entry_hi": 2335.3,
-   "stop": 1908.25,
-   "target": 3109.35,
-   "days": 60,
-   "r": 2.0,
-   "status": "watch",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #20",
-     "price above a rising 50/200-day structure",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 16.55,
-       "chg_1m_pct": 0.9
-      },
-      "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -2.3
-      },
-      "brent": {
-       "last": 92.14,
-       "chg_1m_pct": -20.1
-      },
-      "sp500": {
-       "last": 7182.78,
-       "chg_1m_pct": -7.0
-      },
-      "us10y": {
-       "last": 4.85,
-       "chg_1m_pct": -2.9
-      },
-      "nifty": {
-       "last": 25607.2,
-       "chg_1m_pct": 12.6
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 3,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #20 in the NIFTY 500 (the original entry rule: top 20)"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "neutral",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 69"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 39.8x on the live price",
-       "1.0x the industry median P/E of 40x",
-       "ROE 21%",
-       "earnings growth 33%",
-       "revenue growth 24%",
-       "debt/equity 0.3"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": []
-   },
-   "ceo": {
-    "decision": "DECLINE",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #20 (the back-tested rule)"
-    ],
-    "against": [
-     "industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic"
-    ],
-    "noted": [],
-    "sector": "Drug Manufacturers - Specialty & Generic",
-    "memo": "DECLINE EMCURE (medium term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic.",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "ASAHIINDIA-2026-11-27-s",
-   "sym": "ASAHIINDIA",
-   "name": "Asahi India Glass Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-11-27",
-   "entry_time": "after close",
-   "entry_price": 1158.2,
-   "entry_rank": 137,
-   "mom_pct": 15.9,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1143.25,
-   "entry_hi": 1167.55,
-   "stop": 1102.05,
-   "target": 1298.55,
-   "days": 15,
-   "r": 2.5,
-   "status": "watch",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 16.55,
-       "chg_1m_pct": 0.9
-      },
-      "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -2.3
-      },
-      "brent": {
-       "last": 92.14,
-       "chg_1m_pct": -20.1
-      },
-      "sp500": {
-       "last": 7182.78,
-       "chg_1m_pct": -7.0
-      },
-      "us10y": {
-       "last": 4.85,
-       "chg_1m_pct": -2.9
-      },
-      "nifty": {
-       "last": 25607.2,
-       "chg_1m_pct": 12.6
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 17.5,
-      "stop": 59.5,
-      "open": 23.0
-     },
-     "baseline": {
-      "target": 15.8,
-      "stop": 59.6,
-      "open": 24.6
-     },
-     "edge_vs_baseline": 0.043,
-     "past": {
-      "sessions": 229,
-      "target": 32,
-      "stop": 115,
-      "neither": 82
-     },
-     "verdict": "close to a coin flip",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 9,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 66",
-       "21% rise in 10 sessions, then a 5-session pause within 1.5x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 53.8x on the live price",
-       "1.4x the industry median P/E of 40x",
-       "ROE 14%",
-       "earnings growth 196%",
-       "revenue growth 38%",
-       "debt/equity 0.5"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": []
-   },
-   "ceo": {
-    "decision": "DECLINE",
-    "conviction": "Medium",
-    "for": [
-     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [
-     "sector limit: already 7 live ideas in Consumer Cyclical",
-     "industry limit: already 4 live ideas in Auto Parts"
-    ],
-    "noted": [],
-    "sector": "Auto Parts",
-    "memo": "DECLINE ASAHIINDIA (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical; industry limit: already 4 live ideas in Auto Parts.",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "PNB-2026-11-27-s",
+   "id": "PNB-2026-11-30-s",
    "sym": "PNB",
    "name": "Punjab National Bank",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-11-27",
+   "entry_date": "2026-11-30",
    "entry_time": "after close",
-   "entry_price": 146.5,
-   "entry_rank": 92,
-   "mom_pct": 23.2,
+   "entry_price": 149.5,
+   "entry_rank": 98,
+   "mom_pct": 23.0,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 144.4,
-   "entry_hi": 147.8,
-   "stop": 138.6,
-   "target": 166.2,
+   "entry_lo": 147.35,
+   "entry_hi": 150.85,
+   "stop": 141.55,
+   "target": 169.45,
    "days": 15,
    "r": 2.5,
    "status": "watch",
@@ -358,10 +33,8 @@
     "bull": [
      "fresh daily setup: bull_flag",
      "price above a rising 50/200-day structure",
-     "MACD above signal",
      "within 10% of the 52-week high",
-     "fundamentals supportive",
-     "positive headline flags"
+     "fundamentals supportive"
     ],
     "bear": [],
     "lean": "bull",
@@ -370,48 +43,48 @@
      "reasons": [],
      "data": {
       "india_vix": {
-       "last": 16.55,
-       "chg_1m_pct": 0.9
+       "last": 16.16,
+       "chg_1m_pct": -0.6
       },
       "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -2.3
+       "last": 92.32,
+       "chg_1m_pct": -3.0
       },
       "brent": {
-       "last": 92.14,
-       "chg_1m_pct": -20.1
+       "last": 88.77,
+       "chg_1m_pct": -22.7
       },
       "sp500": {
-       "last": 7182.78,
-       "chg_1m_pct": -7.0
+       "last": 7297.49,
+       "chg_1m_pct": -5.8
       },
       "us10y": {
-       "last": 4.85,
-       "chg_1m_pct": -2.9
+       "last": 4.94,
+       "chg_1m_pct": -2.2
       },
       "nifty": {
-       "last": 25607.2,
-       "chg_1m_pct": 12.6
+       "last": 26150.55,
+       "chg_1m_pct": 15.2
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 5.8,
-      "stop": 43.0,
-      "open": 51.2
+      "target": 6.5,
+      "stop": 41.9,
+      "open": 51.6
      },
      "baseline": {
-      "target": 5.5,
-      "stop": 43.3,
-      "open": 51.2
+      "target": 5.1,
+      "stop": 45.1,
+      "open": 49.8
      },
-     "edge_vs_baseline": 0.01,
+     "edge_vs_baseline": 0.067,
      "past": {
-      "sessions": 229,
+      "sessions": 227,
       "target": 7,
-      "stop": 107,
-      "neither": 115
+      "stop": 109,
+      "neither": 111
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -427,7 +100,7 @@
    },
    "judge": {
     "verdict": "APPROVE",
-    "score": 8,
+    "score": 7,
     "rules": [
      {
       "points": 2,
@@ -444,10 +117,6 @@
      {
       "points": 1,
       "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
      },
      {
       "points": 1,
@@ -471,22 +140,22 @@
     "by": "coded judge v3 (no AI)"
    },
    "committee": {
-    "agreement": "analysts agree (supportive)",
+    "agreement": "mixed views",
     "macro": "calm",
     "analysts": {
      "technical": {
-      "stance": "bullish",
+      "stance": "neutral",
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 66",
-       "18% rise in 10 sessions, then a 3-session pause within 1.1x ATR"
+       "RSI 69",
+       "18% rise in 10 sessions, then a 4-session pause within 1.1x ATR"
       ]
      },
      "fundamentals": {
       "stance": "supportive",
       "points": [
-       "P/E 7.4x on the live price",
+       "P/E 7.6x on the live price",
        "0.6x the industry median P/E of 12x",
        "ROE 15%",
        "earnings growth 15%",
@@ -494,24 +163,19 @@
       ]
      },
      "news": {
-      "stance": "positive flags",
-      "points": [
-       "acquisition"
-      ]
+      "stance": "quiet",
+      "points": []
      }
     },
     "news": [
-     "Deutsche Bank, India's PNB sign deal to finance Indian corporate acquisitions - Reuters",
-     "PNB Shares in Focus Today After Bank Signs MoU With Deutsche Bank for Acquisition Financing - Kotak Neo",
-     "SBI, PNB, Bank of Baroda: PSBs in focus as lenders report record asset quality; advances grow 15% in 5 years -",
-     "Punjab National Bank Valuation Shifts to Fair Amid Market Volatility - MarketsMojo"
+     "Punjab National Bank changes RTA to KFin Technologies from July 15 - scanx.trade"
     ]
    },
    "ceo": {
     "decision": "DECLINE",
-    "conviction": "Medium",
+    "conviction": "Low",
     "for": [
-     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
     ],
     "against": [
      "sector limit: already 6 live ideas in Financial Services"
@@ -520,30 +184,30 @@
      "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
     ],
     "sector": "Banks - Regional",
-    "memo": "DECLINE PNB (short term, conviction Medium). Reasons against: sector limit: already 6 live ideas in Financial Services. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "memo": "DECLINE PNB (short term, conviction Low). Reasons against: sector limit: already 6 live ideas in Financial Services. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   },
   {
-   "id": "IREDA-2026-11-27-s",
+   "id": "IREDA-2026-11-30-s",
    "sym": "IREDA",
    "name": "Indian Renewable Energy Development Agency Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-11-27",
+   "entry_date": "2026-11-30",
    "entry_time": "after close",
-   "entry_price": 125.59,
-   "entry_rank": 315,
-   "mom_pct": -14.2,
+   "entry_price": 128.21,
+   "entry_rank": 304,
+   "mom_pct": -11.8,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 123.25,
-   "entry_hi": 127.05,
-   "stop": 116.8,
-   "target": 147.55,
+   "entry_lo": 125.8,
+   "entry_hi": 129.7,
+   "stop": 119.15,
+   "target": 150.9,
    "days": 15,
    "r": 2.5,
    "status": "watch",
@@ -555,7 +219,8 @@
    "review": {
     "bull": [
      "fresh daily setup: bull_flag",
-     "MACD above signal"
+     "MACD above signal",
+     "positive headline flags"
     ],
     "bear": [
      "volatile (daily ATR 4.7%)",
@@ -567,48 +232,48 @@
      "reasons": [],
      "data": {
       "india_vix": {
-       "last": 16.55,
-       "chg_1m_pct": 0.9
+       "last": 16.16,
+       "chg_1m_pct": -0.6
       },
       "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -2.3
+       "last": 92.32,
+       "chg_1m_pct": -3.0
       },
       "brent": {
-       "last": 92.14,
-       "chg_1m_pct": -20.1
+       "last": 88.77,
+       "chg_1m_pct": -22.7
       },
       "sp500": {
-       "last": 7182.78,
-       "chg_1m_pct": -7.0
+       "last": 7297.49,
+       "chg_1m_pct": -5.8
       },
       "us10y": {
-       "last": 4.85,
-       "chg_1m_pct": -2.9
+       "last": 4.94,
+       "chg_1m_pct": -2.2
       },
       "nifty": {
-       "last": 25607.2,
-       "chg_1m_pct": 12.6
+       "last": 26150.55,
+       "chg_1m_pct": 15.2
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 7.0,
-      "stop": 43.0,
-      "open": 50.0
+      "target": 7.5,
+      "stop": 39.0,
+      "open": 53.5
      },
      "baseline": {
-      "target": 5.7,
-      "stop": 43.0,
+      "target": 5.9,
+      "stop": 42.7,
       "open": 51.4
      },
-     "edge_vs_baseline": 0.032,
+     "edge_vs_baseline": 0.077,
      "past": {
-      "sessions": 229,
-      "target": 16,
+      "sessions": 227,
+      "target": 15,
       "stop": 117,
-      "neither": 96
+      "neither": 95
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -668,19 +333,191 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 62",
-       "19% rise in 10 sessions, then a 3-session pause within 1.4x ATR"
+       "RSI 65",
+       "19% rise in 10 sessions, then a 4-session pause within 1.4x ATR"
       ]
      },
      "fundamentals": {
       "stance": "concerning",
       "points": [
-       "P/E 17.9x on the live price",
-       "1.1x the industry median P/E of 16x",
+       "P/E 18.3x on the live price",
+       "1.2x the industry median P/E of 16x",
        "ROE 14%",
        "earnings growth -1%",
        "revenue growth -1%",
        "debt/equity 5.7"
+      ]
+     },
+     "news": {
+      "stance": "positive flags",
+      "points": [
+       "dividend"
+      ]
+     }
+    },
+    "news": [
+     "IREDA schedules 39th AGM for September 29 to approve FY26 final dividend - scanx.trade",
+     "IREDA fined ₹12.58 lakh by NSE, BSE for board compliance lapse - scanx.trade",
+     "IREDA Board to Review QIP Fundraising Plans on December 4 - Sahi",
+     "IREDA board to meet Dec 4 to consider QIP fund raise - scanx.trade"
+    ]
+   }
+  },
+  {
+   "id": "ABREL-2026-11-30-s",
+   "sym": "ABREL",
+   "name": "Aditya Birla Real Estate Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-11-30",
+   "entry_time": "after close",
+   "entry_price": 1294.8,
+   "entry_rank": 390,
+   "mom_pct": -28.2,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 1273.15,
+   "entry_hi": 1308.35,
+   "stop": 1213.65,
+   "target": 1497.75,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "MACD above signal"
+    ],
+    "bear": [
+     "volatile (daily ATR 4.2%)",
+     "fundamentals concerning"
+    ],
+    "lean": "balanced",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 16.16,
+       "chg_1m_pct": -0.6
+      },
+      "usd_inr": {
+       "last": 92.32,
+       "chg_1m_pct": -3.0
+      },
+      "brent": {
+       "last": 88.77,
+       "chg_1m_pct": -22.7
+      },
+      "sp500": {
+       "last": 7297.49,
+       "chg_1m_pct": -5.8
+      },
+      "us10y": {
+       "last": 4.94,
+       "chg_1m_pct": -2.2
+      },
+      "nifty": {
+       "last": 26150.55,
+       "chg_1m_pct": 15.2
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 14.1,
+      "stop": 53.6,
+      "open": 32.3
+     },
+     "baseline": {
+      "target": 12.8,
+      "stop": 55.7,
+      "open": 31.6
+     },
+     "edge_vs_baseline": 0.054,
+     "past": {
+      "sessions": 227,
+      "target": 37,
+      "stop": 143,
+      "neither": 47
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "WATCH",
+    "score": 4,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     },
+     {
+      "points": -1,
+      "rule": "fundamentals concerning"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 68",
+       "19% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "concerning",
+      "points": [
+       "loss-making over the last 12 months",
+       "ROE -3%",
+       "revenue growth 743% (low-base effect, not scored)",
+       "debt/equity 0.8"
       ]
      },
      "news": {
@@ -1969,6 +1806,229 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "results": [
+    {
+     "sym": "PNB",
+     "verdict": "APPROVE",
+     "score": 7,
+     "why": []
+    },
+    {
+     "sym": "IREDA",
+     "verdict": "WATCH",
+     "score": 4,
+     "why": []
+    },
+    {
+     "sym": "ABREL",
+     "verdict": "WATCH",
+     "score": 4,
+     "why": []
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FEDERALBNK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SHYAMMETL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ACMESOLAR",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "MOTHERSON",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RADICO",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BHEL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -2718,6 +2778,15 @@
    "decision": "DECLINE",
    "conviction": "Medium",
    "memo": "DECLINE PNB (short term, conviction Medium). Reasons against: sector limit: already 6 live ideas in Financial Services. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)."
+  },
+  {
+   "date": "2026-11-30",
+   "time": "05:11 PM",
+   "sym": "PNB",
+   "id": "PNB-2026-11-30-s",
+   "decision": "DECLINE",
+   "conviction": "Low",
+   "memo": "DECLINE PNB (short term, conviction Low). Reasons against: sector limit: already 6 live ideas in Financial Services. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)."
   }
  ],
  "open_log": [
