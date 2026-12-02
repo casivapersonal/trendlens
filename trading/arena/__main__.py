@@ -305,7 +305,15 @@ def _fill_bars(cfg, pub, now=None) -> list:
         fe = make_live_feed(cfg); fetch = lambda syms: _history(fe, syms)
     except Exception as e:
         logging.getLogger("arena").warning("no price feed for chart bars: %s", e); fetch = None
-    got = ideas.ensure_bars(pub, fetch)
+    import tempfile
+    skip_f = Path(tempfile.gettempdir()) / f"trendlens_nobars_{now_ist().date().isoformat()}.json"     # review fix: no 2-year download every 5 minutes
+    try: skip = set(json.loads(skip_f.read_text()))                                                   # for a stock the feed never returns
+    except Exception: skip = set()
+    n0 = len(skip)
+    got = ideas.ensure_bars(pub, fetch, no_fetch=skip)
+    if len(skip) != n0:
+        try: skip_f.write_text(json.dumps(sorted(skip)))
+        except Exception: pass
     if got:
         print("chart bars added for:", ", ".join(got))
         if now is not None: ideas._publish(pub, now)
@@ -397,15 +405,19 @@ def cmd_ideas(a, cfg):
         sched = [q for q in ideas.pending()["queue"] if q["status"] == "scheduled for open"]
         if not sched: print("nothing scheduled for the open"); return
         at_override = None
-        if a.force:
-            # MANUAL run (--force): check the LIVE price right now instead of the 9:30 candle. Inside the entry range -> posted at the live price
-            # (reward-to-risk is re-checked at that price); outside -> not posted. Used to post ideas the scheduled run missed.
+        late_t = cfg["ideas"].get("open_post_late_after", "10:30"); late = now.time() >= _dt.time(int(late_t[:2]), int(late_t[3:5]))
+        if a.force or late:
+            # LATE run (Dec 2026 review fix: the loop started after open_post_late_after) or MANUAL run (--force): the 9:30 price is hours old
+            # and nobody could still enter at it, so check the LIVE price now: inside the entry range -> posted at the live price with the real time
+            # (reward-to-risk is re-checked at that price); outside, or past the stop or target -> not posted.
+            if late and not a.force: print(f"late check ({now:%H:%M}, after {late_t}): using the live price, not the {at} candle")
             from . import universe as uni
             sys.path.insert(0, str(uni.REPO / "pipeline")); import core
             lq = core.quotes([q["sym"] for q in sched])
             opens = {q["sym"]: (lq.get(q["sym"]) or {}).get("p") for q in sched}
             print("live prices:", {s: o for s, o in opens.items()})
-            at_override = now.strftime("%H:%M"); final = True
+            at_override = now.strftime("%H:%M")
+            final = a.force or now.time() >= _dt.time(14, 55)     # late automatic run: a stock with no live price yet is retried next cycle (until 14:55)
         else:
             bars = ii.many_5m([q["sym"] for q in sched]); today_bars = {s: [x for x in bb if x["t"].date() == now.date()] for s, bb in bars.items()}
             if not any(today_bars.values()): print("no 5-minute data for today yet (holiday or feed delay): the ideas stay scheduled"); return

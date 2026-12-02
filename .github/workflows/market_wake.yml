@@ -25,18 +25,23 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "nse/holidays.csv", sparse-checkout-cone-mode: false }
+        with: { sparse-checkout: "nse/holidays.csv\ntrading/config.toml", sparse-checkout-cone-mode: false }
       - name: Sleep until 09:05 IST on the next trading day (or hand over to a new run)
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
           python3 - <<'PY' > plan.txt
-          import csv, datetime as dt
+          import csv, re, sys, datetime as dt
           IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
           now = dt.datetime.now(IST)
-          try: hol = {r["DATE"].strip() for r in csv.DictReader(open("nse/holidays.csv"))}
-          except Exception: hol = set()
+          hol = set()
+          try: hol |= {r["DATE"].strip() for r in csv.DictReader(open("nse/holidays.csv"))}
+          except Exception as e: print("warning: nse/holidays.csv not read:", e, file=sys.stderr)
+          try:     # extra holidays in config.toml (the market loop's gate reads both)
+              m = re.search(r"^holidays\s*=\s*\[(.*?)\]", open("trading/config.toml").read(), re.M | re.S)
+              if m: hol |= set(re.findall(r"\d{4}-\d{2}-\d{2}", m.group(1)))
+          except Exception as e: print("warning: trading/config.toml holidays not read:", e, file=sys.stderr)
           trading = lambda d: d.weekday() < 5 and d.isoformat() not in hol
           d = now.date()
           # in market hours on a trading day: start the loop now (a run already going keeps going; this one waits in its queue)
@@ -45,7 +50,8 @@ jobs:
           start = lambda day: dt.datetime.combine(day, dt.time(9, 5), IST)
           while not (trading(d) and start(d) > now): d += dt.timedelta(days=1)
           wait = int((start(d) - now).total_seconds())
-          print(("loop" if wait <= 5 * 3600 + 40 * 60 else "wake"), min(wait, 5 * 3600 + 25 * 60), d.isoformat())
+          if wait <= 5 * 3600 + 25 * 60: print("loop", wait, d.isoformat())
+          else: print("wake", 5 * 3600 + 25 * 60, d.isoformat())
           PY
           cat plan.txt; read what secs day < plan.txt
           echo "now $(TZ=Asia/Kolkata date '+%F %H:%M') IST; next market day ${day:-today}; sleeping ${secs}s, then: $what"

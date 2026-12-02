@@ -51,6 +51,16 @@ class BarsBackfill(unittest.TestCase):
             self.assertEqual(ideas.ensure_bars(pub, lambda s: self.fail("fetched"), history(t, {})), [])
 
 
+    def test_failed_download_is_not_repeated_the_same_day(self):
+        with tempfile.TemporaryDirectory() as t:
+            pub = self.pub(); calls = []; skip = set()
+            def fetch(syms): calls.append(list(syms)); return {}
+            ideas.ensure_bars(pub, fetch, history(t, {}), no_fetch=skip)
+            self.assertEqual(skip, {"INTRA", "MOMX", "OLDI"})
+            ideas.ensure_bars(pub, fetch, history(t, {}), no_fetch=skip)
+            self.assertEqual(len(calls), 1)                                        # second cycle: nothing downloaded again
+
+
 class EnteredState(unittest.TestCase):
     def test_entered_idea_never_says_waiting(self):
         i = {"entry_lo": 1371.7, "entry_hi": 1408.7, "stop": 1099.85, "entry_price": 1377.2, "filled": {"price": 1377.2}}

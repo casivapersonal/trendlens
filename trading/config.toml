@@ -102,6 +102,7 @@ max_live = 20                  # MOMENTUM slots (the back-test holds 20: enter a
 post_at_open = true            # Nov 2026: ideas chosen on the evening scan are POSTED the next morning, only if the price is inside the entry range (outside = not posted). false = the old rule: posted at the 16:15 scan, filled at the next session's open
 open_post_at = "09:30"         # the check and the entry price: the open of this five-minute candle (09:15 = the very first print, too jumpy). Intraday ideas keep their own 9:20 entry
 open_post_until = "10:00"      # if the opening price cannot be read by this time, the idea is not posted
+open_post_late_after = "10:30" # Dec 2026: a market loop that GitHub started late checks the LIVE price after this time (inside the range -> posted at that price), never the stale 9:30 price
 # max_new_per_day removed Nov 2026: no daily cap on new setup ideas (momentum fills its free slots by rank, as in the back-test)
 reentry_block = false          # audit fix #2, TESTED Nov 2026 and NOT adopted: blocking re-entry after a stop until the rank resets lowered CAGR (2011-19: 18.3% vs 20.4%; 2020-26: 44.0% vs 46.3%)
 entry_rank = 20                # momentum rank that earns judge points (the original TrendLens entry rule)
