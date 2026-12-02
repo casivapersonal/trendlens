@@ -474,6 +474,11 @@ header{background:rgba(255,255,255,.94)}
 }
 .slim .sep2{margin:0 6px}
 @media (max-width:980px){.idea .perf{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:4px 14px}.idea .perf .sep{display:none}}
+
+/* footer: links and the sign-out button on one line, navy like the rest of the chrome */
+.sitefoot nav{align-items:center}
+.sitefoot a,.sitefoot button{display:inline-flex;align-items:center;min-height:36px;padding:0;line-height:1.2;color:var(--brand)!important;font:600 13.5px Inter,system-ui,sans-serif;vertical-align:middle}
+.sitefoot a:hover,.sitefoot button:hover{color:var(--accent)!important;text-decoration:underline}
 </style>
 </head>
 <body class="v-ideas">
@@ -1287,32 +1292,33 @@ async function buildPdf(o){
   const{jsPDF}=await loadJsPDF();const doc=new jsPDF({unit:'pt',format:'a4'});const W=595,M=40,BOT=790;let y=0;
   const need=h=>{if(y+h>BOT){doc.addPage();y=56}};   // page break instead of running off the page
   const rs=v=>(o.m==='US'?'$':'Rs. ')+fmtN(v);
-  doc.setFillColor(11,110,110);doc.rect(0,0,W,64,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text('TrendLens',M,30);
+  doc.setFillColor(30,58,138);doc.rect(0,0,W,64,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text('TrendLens',M,30);
   doc.setFont('helvetica','normal');doc.setFontSize(10);doc.text('Technical Analysis Note',M,47);doc.text(`Generated ${dstr(TODAY)}`,W-M,47,{align:'right'});
-  y=96;doc.setTextColor(16,32,31);doc.setFont('helvetica','bold');doc.setFontSize(17);doc.text(`${o.label}  |  ${o.term==='momentum'?'Momentum pick':(o.view>0?'Bullish':'Bearish')+' view'}`,M,y);
-  y+=16;doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(95,107,106);
+  y=96;doc.setTextColor(15,23,42);doc.setFont('helvetica','bold');doc.setFontSize(17);doc.text(`${o.label}  |  ${o.term==='momentum'?'Momentum pick':(o.view>0?'Bullish':'Bearish')+' view'}`,M,y);
+  y+=16;doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(71,85,105);
   doc.text(`${o.sub}   |   Posted ${fD(o.posted)}, ${String(o.time).replace(/ IST$/,'')} IST   |   ${TERMS[o.term][0]} (${TERMS[o.term][1]})`,M,y);
   y+=18;const cells=[['Entry price',rs(o.entry)],['Entry range',`${fmtN(o.lo)}-${fmtN(o.hi)}`],['Stop-loss',o.stop==null?'--':rs(o.stop)],o.term==='momentum'?['Exit rule','Rank > #'+MOM.rules.exit_rank]:['Target',rs(o.tgt)],o.term==='momentum'?['Entry rank','#'+o.rank+' of '+o.uni]:o.term==='medium'?['Exit rule','Rank > #'+(MOM.rules.exit_rank||50)+' or stop']:['Back-test win rate',BT[o.m]?.[o.term]?BT[o.m][o.term][0]+'%':'not validated']];
   if(!ADMIN)cells.splice(3,2,[o.term==='momentum'?'Exit':'Target',o.tgt==null?(exitLvl(o)&&exitLvl(o)!=='At stop-loss'?'Close below '+rs(o.exitPx):'Exit signal'):rs(o.tgt)],o.term==='medium'?['Exit level',exitLvl(o)?(exitLvl(o)==='At stop-loss'?'At stop-loss':'Close below '+rs(o.exitPx)):'Exit signal']:['Time frame',o.maxDays?o.maxDays+' sessions':TERMS[o.term][1]]);
-  const cw=(W-2*M)/cells.length;doc.setDrawColor(216,230,227);doc.setFillColor(243,239,231);doc.roundedRect(M,y,W-2*M,50,6,6,'FD');
-  cells.forEach(([k,v],i)=>{doc.setFontSize(8.5);doc.setTextColor(95,107,106);doc.text(k,M+10+i*cw,y+18);doc.setFontSize(10.5);doc.setFont('helvetica','bold');doc.setTextColor(16,32,31);doc.text(v,M+10+i*cw,y+36);doc.setFont('helvetica','normal')});
+  const cw=(W-2*M)/cells.length;doc.setDrawColor(226,232,240);doc.setFillColor(241,245,249);doc.roundedRect(M,y,W-2*M,50,6,6,'FD');
+  cells.forEach(([k,v],i)=>{doc.setFontSize(8.5);doc.setTextColor(71,85,105);doc.text(k,M+10+i*cw,y+18);doc.setFont('helvetica','bold');doc.setTextColor(15,23,42);let fs=10.5;doc.setFontSize(fs);while(fs>8&&doc.getTextWidth(v)>cw-16){fs-=0.5;doc.setFontSize(fs)}   /* fit the box: shrink, then wrap to two lines */
+    if(doc.getTextWidth(v)>cw-16){const L2=doc.splitTextToSize(v,cw-16).slice(0,2);doc.text(L2[0],M+10+i*cw,y+31);if(L2[1])doc.text(L2[1],M+10+i*cw,y+42)}else doc.text(v,M+10+i*cw,y+36);doc.setFont('helvetica','normal')});
   y+=66;const cv=document.createElement('canvas');cv.width=1030;cv.height=400;const g=cv.getContext('2d');g.scale(2,2);drawMini(g,515,200,o);
   doc.addImage(cv.toDataURL('image/png'),'PNG',M,y,W-2*M,(W-2*M)*200/515);y+=(W-2*M)*200/515+8;
-  doc.setFontSize(8);doc.setTextColor(95,107,106);doc.text(`Daily candles. Dashed lines: target (green) and stop-loss (red); shaded band: entry range${o.opt?'; levels shown on the underlying':''}.`,M,y);
-  y+=24;need(40);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.setTextColor(16,32,31);doc.text('Rationale',M,y);y+=8;
-  doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(36,48,47);
-  for(const p of whyPoints(o,true)){const lines=doc.splitTextToSize(String(p).replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/₹/g,'Rs. ').replace(/×/g,'x').replace(/±/g,'+/-').replace(/[−–—]/g,'-').replace(/[^\x00-\xFF]/g,''),W-2*M-14);need(14+lines.length*12.5);doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(36,48,47);y+=14;doc.text('•',M,y);doc.text(lines,M+12,y);y+=(lines.length-1)*12.5}
-  if(ADMIN){  y+=24;need(60);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.setTextColor(16,32,31);doc.text('Indicator snapshot at posting',M,y);y+=16;
-  doc.setFontSize(8.5);doc.setTextColor(95,107,106);['Indicator','Reading','Score impact'].forEach((h,k)=>doc.text(h,M+[0,250,420][k],y));y+=6;doc.setDrawColor(231,232,240);doc.line(M,y,W-M,y);
+  doc.setFontSize(8);doc.setTextColor(71,85,105);doc.text(`Daily candles. Dashed lines: target (green) and stop-loss (red); shaded band: entry range${o.opt?'; levels shown on the underlying':''}.`,M,y);
+  y+=24;need(40);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.setTextColor(15,23,42);doc.text('Rationale',M,y);y+=8;
+  doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(30,41,59);
+  for(const p of whyPoints(o,true)){const lines=doc.splitTextToSize(String(p).replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/₹/g,'Rs. ').replace(/×/g,'x').replace(/±/g,'+/-').replace(/[−–—]/g,'-').replace(/[^\x00-\xFF]/g,''),W-2*M-14);need(14+lines.length*12.5);doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(30,41,59);y+=14;doc.text('•',M,y);doc.text(lines,M+12,y);y+=(lines.length-1)*12.5}
+  if(ADMIN){  y+=24;need(60);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.setTextColor(15,23,42);doc.text('Indicator snapshot at posting',M,y);y+=16;
+  doc.setFontSize(8.5);doc.setTextColor(71,85,105);['Indicator','Reading','Score impact'].forEach((h,k)=>doc.text(h,M+[0,250,420][k],y));y+=6;doc.setDrawColor(226,232,240);doc.line(M,y,W-M,y);
   doc.setFont('helvetica','normal');doc.setFontSize(9.5);
-  for(const k of Object.keys(W_)){const v=o.comp.p[k];need(15);y+=15;doc.setTextColor(16,32,31);doc.text(LABELS[k][0],M,y);
-    const rd=readTxt(v);doc.setTextColor(...(v>0.15?[31,122,63]:v<-0.15?[180,35,24]:[95,107,106]));doc.text(rd,M+250,y);
+  for(const k of Object.keys(W_)){const v=o.comp.p[k];need(15);y+=15;doc.setTextColor(15,23,42);doc.text(LABELS[k][0],M,y);
+    const rd=readTxt(v);doc.setTextColor(...(v>0.15?[21,128,61]:v<-0.15?[220,38,38]:[71,85,105]));doc.text(rd,M+250,y);
     const imp=Math.round(W_[k]*v);doc.text((imp>0?'+':'')+imp,M+420,y)}
-  need(20);y+=15;doc.setDrawColor(231,232,240);doc.line(M,y-9,W-M,y-9);doc.setFont('helvetica','bold');doc.setTextColor(16,32,31);doc.text('Composite score',M,y+3);doc.text((o.score>0?'+':'')+o.score+' / 100',M+420,y+3);}
-  y+=26;need(60);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.text('Current status',M,y);y+=15;doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(36,48,47);
+  need(20);y+=15;doc.setDrawColor(226,232,240);doc.line(M,y-9,W-M,y-9);doc.setFont('helvetica','bold');doc.setTextColor(15,23,42);doc.text('Composite score',M,y+3);doc.text((o.score>0?'+':'')+o.score+' / 100',M+420,y+3);}
+  y+=26;need(60);doc.setFont('helvetica','bold');doc.setFontSize(12.5);doc.text('Current status',M,y);y+=15;doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.setTextColor(30,41,59);
   {const sl=doc.splitTextToSize(o.status==='live'?(o.term==='momentum'?`Live. Last price ${rs(o.cur)}; change so far ${pct(o.chgSoFar)}; ${o.n500!=null?'NIFTY 500':'NIFTY 50'} over the same period ${pct(o.n500!=null?o.n500:o.nifty)}.${ADMIN?` Rank today #${o.rank_now}; exit alert below #${MOM.rules.exit_rank}.`:''}`:`Live. Last price ${rs(o.cur)}; change so far ${pct(o.chgSoFar)}; potential left ${pct(o.potLeft)}.`):`Closed: ${STATUS[o.status][0]} on ${dstr(o.x.bars[o.exitI].t)} at ${rs(o.exitPx)}. Result ${pct(o.ret)}.`,W-2*M);need(sl.length*12.5+6);doc.text(sl,M,y);y+=sl.length*12.5}
-  doc.setFontSize(7.3);const dl=doc.splitTextToSize('Disclaimer: This note is generated automatically from technical indicators for educational and informational purposes only. It is not investment advice or a recommendation to buy, sell or hold any security, derivative or commodity. TrendLens is not a SEBI-registered Investment Adviser or Research Analyst. Past performance does not guarantee future results. Trading in equities, F&O and commodities involves substantial risk of loss. Consult a SEBI-registered adviser before investing.',W-2*M);y+=30;need(dl.length*9+14);doc.setDrawColor(216,218,229);doc.line(M,y-12,W-M,y-12);doc.setTextColor(95,107,106);doc.text(dl,M,y);
-  const np=doc.getNumberOfPages();for(let pg=1;pg<=np;pg++){doc.setPage(pg);doc.setFontSize(7.5);doc.setTextColor(140,150,149);doc.text(`TrendLens · ${o.label} · page ${pg} of ${np}`,W-M,825,{align:'right'})}
+  doc.setFontSize(7.3);const dl=doc.splitTextToSize('Disclaimer: This note is generated automatically from technical indicators for educational and informational purposes only. It is not investment advice or a recommendation to buy, sell or hold any security, derivative or commodity. TrendLens is not a SEBI-registered Investment Adviser or Research Analyst. Past performance does not guarantee future results. Trading in equities, F&O and commodities involves substantial risk of loss. Consult a SEBI-registered adviser before investing.',W-2*M);y+=30;need(dl.length*9+14);doc.setDrawColor(203,213,225);doc.line(M,y-12,W-M,y-12);doc.setTextColor(71,85,105);doc.text(dl,M,y);
+  const np=doc.getNumberOfPages();for(let pg=1;pg<=np;pg++){doc.setPage(pg);doc.setFontSize(7.5);doc.setTextColor(100,116,139);doc.text(`TrendLens · ${o.label} · page ${pg} of ${np}`,W-M,825,{align:'right'})}
   return doc.output('blob');
 }
 const W_=W;
