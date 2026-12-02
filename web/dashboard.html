@@ -6,8 +6,8 @@
 <title>TrendLens · Expectation vs actual</title>
 <meta name="robots" content="noindex">
 <style>
-:root{--bg:#fbfaf7;--card:#fff;--ink:#10201f;--muted:#5f6b6a;--line:#e4e8e6;--grid:#eceeed;--brand:#0b6e6e;--brand-soft:#e8f2f1;
-  --pos3:#184f95;--pos2:#2a78d6;--pos1:#86b6ef;--mid:#c9c8c2;--neg1:#f0a3a2;--neg2:#e34948;--neg3:#a8282a;--track:#e9e7e1}
+:root{--bg:#f5f7fa;--card:#fff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--grid:#eef1f5;--brand:#1e3a8a;--brand-soft:#eef2ff;
+  --pos3:#1e3a8a;--pos2:#2563eb;--pos1:#93c5fd;--mid:#cbd5e1;--neg1:#fca5a5;--neg2:#ef4444;--neg3:#b91c1c;--track:#e2e8f0}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
@@ -15,7 +15,7 @@ header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px
 header h1{font-size:20px;margin:0}
 header .sub{color:var(--muted);font-size:13px}
 header a{margin-left:auto;color:var(--brand);font-weight:600;text-decoration:none}
-.lead{color:#24302f;font-size:14px;line-height:1.55;margin:8px 0 16px;max-width:820px}
+.lead{color:#1e293b;font-size:14px;line-height:1.55;margin:8px 0 16px;max-width:820px}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
 .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
 .seg button{border:0;background:none;padding:7px 12px;border-radius:8px;font:600 13px inherit;font-family:inherit;color:var(--muted);cursor:pointer;min-height:34px}
@@ -38,12 +38,12 @@ table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:ta
 th{text-align:left;color:var(--muted);font-weight:600;font-size:12px;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
 th.num,td.num{text-align:right}
 td{padding:8px;border-bottom:1px solid var(--grid);white-space:nowrap}
-tr:hover td{background:#faf9f6}
+tr:hover td{background:#f8fafc}
 .tw{overflow-x:auto}
 .chip{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid var(--line);color:var(--ink);background:#fff}
 .chip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
-.up{color:#1c5cab}.dn{color:#b42424}
-.tip{position:fixed;pointer-events:none;background:#10201f;color:#fff;font-size:12px;line-height:1.5;padding:8px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.18);display:none;z-index:9;max-width:260px}
+.up{color:#15803d}.dn{color:#dc2626}
+.tip{position:fixed;pointer-events:none;background:#0f172a;color:#fff;font-size:12px;line-height:1.5;padding:8px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.18);display:none;z-index:9;max-width:260px}
 .mbar{display:flex;gap:2px;height:34px}.mseg{border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:600;min-width:18px;overflow:hidden}
 #range svg{min-width:560px}#range{overflow-x:auto}
 .empty{color:var(--muted);text-align:center;padding:28px 8px}
@@ -51,7 +51,7 @@ tr:hover td{background:#faf9f6}
 @media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
-<body data-palette="#2a78d6,#e34948">
+<body data-palette="#2563eb,#ef4444">
 <div class="wrap">
   <header><h1>Expectation vs actual</h1><span class="sub" id="asof">Loading…</span><a href="/" id="backlink">← TrendLens</a></header>
   <p class="lead" id="lead">How each idea is doing against what the CEO expected when it was posted: the target above (a guide only for momentum ideas, which are not closed there), the stop-loss below.</p>
@@ -155,7 +155,7 @@ function tiles(V){
 function mix(V){
   if(!V.length){$('#mix').innerHTML='<div class="empty">No ideas match these filters.</div>';return}
   const n={};ORDER.forEach(k=>n[k]=V.filter(r=>r.cls===k).length);
-  const bar=ORDER.filter(k=>n[k]).map(k=>`<div class="mseg" style="flex:${n[k]};background:${CLS[k][1]};color:${k==='met'||k==='ahead'||k==='risk'?'#fff':'#10201f'}" data-tip="${esc(CLS[k][0])}: ${n[k]} idea${n[k]>1?'s':''} (${Math.round(n[k]/V.length*100)}%)">${n[k]}</div>`).join('');
+  const bar=ORDER.filter(k=>n[k]).map(k=>`<div class="mseg" style="flex:${n[k]};background:${CLS[k][1]};color:${k==='met'||k==='ahead'||k==='risk'?'#fff':'#0f172a'}" data-tip="${esc(CLS[k][0])}: ${n[k]} idea${n[k]>1?'s':''} (${Math.round(n[k]/V.length*100)}%)">${n[k]}</div>`).join('');
   $('#mix').innerHTML=`<div class="mbar" role="img" aria-label="Outcome mix">${bar}</div><div class="legend">${ORDER.filter(k=>n[k]).map(k=>`<span><i style="background:${CLS[k][1]}"></i>${CLS[k][0]} · ${n[k]}</span>`).join('')}</div>`;
 }
 
@@ -167,7 +167,7 @@ function range(V){
   const L=120,Rr=70,W=700,row=28,top=26,H=top+R.length*row+8,X=v=>L+(v-lo)/(hi-lo)*(W-L-Rr);
   const step=(hi-lo)>80?20:(hi-lo)>40?10:5,ticks=[];for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)ticks.push(v);
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Expected range versus actual result per idea">`;
-  ticks.forEach(v=>{s+=`<line x1="${X(v)}" x2="${X(v)}" y1="${top-6}" y2="${H-4}" stroke="${v===0?'#9aa3a2':'var(--grid)'}" stroke-width="${v===0?1.25:1}"/><text x="${X(v)}" y="14" text-anchor="middle" font-size="11" fill="var(--muted)">${v>0?'+':''}${v}%</text>`});
+  ticks.forEach(v=>{s+=`<line x1="${X(v)}" x2="${X(v)}" y1="${top-6}" y2="${H-4}" stroke="${v===0?'#94a3b8':'var(--grid)'}" stroke-width="${v===0?1.25:1}"/><text x="${X(v)}" y="14" text-anchor="middle" font-size="11" fill="var(--muted)">${v>0?'+':''}${v}%</text>`});
   R.forEach((r,i)=>{const y=top+i*row+row/2,a=r.actual,col=a==null?'var(--mid)':a>=0?'var(--pos2)':'var(--neg2)';
     const tip=`${r.sym} · ${r.st}${r.st==='closed'&&r.reason?' ('+pubR(r.reason)+')':''}<br>Expected: target ${pc(r.expT)}, stop ${pc(r.expS)}<br>Actual: ${r.cls==='ne'?'not entered':pc(a)} · progress ${pc(r.progress,1)}<br>Best ${pc(r.best)} · worst ${pc(r.worst)}`;
     s+=`<g data-tip="${esc(tip)}"><rect x="0" y="${y-row/2}" width="${W}" height="${row}" fill="transparent"/>`+
@@ -176,7 +176,7 @@ function range(V){
       `<line x1="${X(r.expT)}" x2="${X(r.expT)}" y1="${y-7}" y2="${y+7}" stroke="var(--pos3)" stroke-width="2"/><line x1="${X(r.expS)}" x2="${X(r.expS)}" y1="${y-7}" y2="${y+7}" stroke="var(--neg3)" stroke-width="2"/>`+
       (r.best!=null&&r.worst!=null?`<line x1="${X(r.worst)}" x2="${X(r.best)}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="1.5" opacity=".55"/>`:'')+
       (a!=null?`<circle cx="${X(a)}" cy="${y}" r="5.5" fill="${col}" stroke="#fff" stroke-width="2"/>`:`<text x="${X(0)}" y="${y+4}" text-anchor="middle" font-size="11" fill="var(--muted)">not entered</text>`)+
-      `<text x="${W-Rr+10}" y="${y+4}" font-size="12" font-weight="600" class="${a>=0?'up':'dn'}" fill="${a==null?'var(--muted)':a>=0?'#1c5cab':'#b42424'}">${a==null?'—':pc(a)}</text></g>`});
+      `<text x="${W-Rr+10}" y="${y+4}" font-size="12" font-weight="600" class="${a>=0?'up':'dn'}" fill="${a==null?'var(--muted)':a>=0?'#15803d':'#dc2626'}">${a==null?'—':pc(a)}</text></g>`});
   s+='</svg>';
   $('#range').innerHTML=s+`<div class="legend"><span><i style="background:var(--track)"></i>Expected range</span><span><i style="background:var(--pos3);width:3px"></i>Target</span><span><i style="background:var(--neg3);width:3px"></i>Stop-loss</span><span><i class="dot" style="background:var(--pos2)"></i>Gain</span><span><i class="dot" style="background:var(--neg2)"></i>Loss</span></div>`;
 }
@@ -188,7 +188,7 @@ function hist(V){
   if(!E.length){$('#hist').innerHTML='<div class="empty">None of these ideas has a result yet.</div>';return}
   const c=B.map(b=>E.filter(r=>b[2](r.progress)).length),mx=Math.max(1,...c),W=420,H=300,bw=(W-20)/B.length,top=20,base=H-44;
   let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Distribution of progress toward target">`;
-  s+=`<line x1="10" x2="${W-10}" y1="${base}" y2="${base}" stroke="#9aa3a2"/>`;
+  s+=`<line x1="10" x2="${W-10}" y1="${base}" y2="${base}" stroke="#94a3b8"/>`;
   B.forEach((b,i)=>{const h=c[i]/mx*(base-top-14),x=10+i*bw+6,w=bw-12;
     s+=`<g data-tip="${esc(b[0]+' ('+b[1]+'): '+c[i]+' idea'+(c[i]===1?'':'s'))}"><rect x="${x-4}" y="${top}" width="${w+8}" height="${base-top}" fill="transparent"/>`+(c[i]?`<path d="M${x} ${base}V${base-h+4}a4 4 0 0 1 4 -4h${w-8}a4 4 0 0 1 4 4V${base}z" fill="${b[3]}"/>`:'')+
       `<text x="${x+w/2}" y="${base-h-6}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${c[i]||''}</text>`+

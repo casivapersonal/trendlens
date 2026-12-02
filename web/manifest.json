@@ -3,8 +3,8 @@
  "short_name": "TrendLens",
  "start_url": "/",
  "display": "standalone",
- "background_color": "#fbfaf7",
- "theme_color": "#0b6e6e",
+ "background_color": "#f5f7fa",
+ "theme_color": "#1e3a8a",
  "icons": [
   {
    "src": "/icon-192.png",
