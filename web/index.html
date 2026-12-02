@@ -1291,11 +1291,13 @@ function buildMomentum(){
   const idx=(x,d)=>{let k=x.ds.indexOf(d);if(k<0)k=x.ds.findIndex(z=>z>d);return k<0?x.ds.length-1:k};
   // Dec 2026: an idea whose chart bars are missing from picks.json used to be skipped (DEEPAKFERT 2 Dec hidden ~1 hour, PHOENIXLTD intraday
   // 1 Dec hidden all day). It now shows with a minimal two-point price series until the backend adds the bars.
-  const stub=(sym,px,prev,d)=>{if(by[sym])return by[sym];px=+px||+prev;prev=+prev||px;if(!px)return null;d=d||MOM.asof;
-    const t=new Date(d+'T00:00:00'),bars=[{t:new Date(t-864e5),o:prev,h:prev,l:prev,c:prev,v:0},{t,o:px,h:px,l:px,c:px,v:0}];
+  // stub(sym, price, previous price, first date, last date, keep): bars[0] sits on the idea's own entry / signal date, so "Entry range: the close of …"
+  // names the right day; a closed idea's stub is not shared with a live idea of the same stock (keep=false).
+  const stub=(sym,px,prev,d0,d,keep=true)=>{if(by[sym]&&(keep||!by[sym].stub))return by[sym];px=+px||+prev;prev=+prev||px;if(!px)return null;d=d||MOM.asof;d0=d0&&d0<d?d0:d;
+    const t=new Date(d+'T00:00:00'),t0=d0<d?new Date(d0+'T00:00:00'):new Date(t-864e5),bars=[{t:t0,o:prev,h:prev,l:prev,c:prev,v:0},{t,o:px,h:px,l:px,c:px,v:0}];
     let a;try{a=analyse(bars)}catch(err){a={A:[0,0],score:[null,null],comp:[null,null],ev:[]}}
-    return by[sym]={m:'REAL',sym,name:'NSE equity',bars,ds:['0000-00-00',d],a,px,chg:(px/prev-1)*100,score:a.score[1],last:null,fresh:false,stub:true}};
-  const mk=(e,closed)=>{const x=by[e.sym]||stub(e.sym,closed?e.exit_price:(e.price_now||e.entry_price),e.signal_close||e.entry_price,closed?e.exit_date:MOM.asof);if(!x)return;const i=idx(x,e.entry_date),A=x.a.A[i]||0,n=x.bars.length-1;
+    const x={m:'REAL',sym,name:'NSE equity',bars,ds:[d0<d?d0:'0000-00-00',d],a,px,chg:(px/prev-1)*100,score:a.score[1],last:null,fresh:false,stub:true};if(keep)by[sym]=x;return x};
+  const mk=(e,closed)=>{const x=(by[e.sym]&&!(closed&&by[e.sym].stub)?by[e.sym]:null)||stub(e.sym,closed?e.exit_price:(e.price_now||e.entry_price),(e.posted===istDate()&&e.signal_close)||(closed?e.entry_price:(e.price_now||e.entry_price)),e.entry_date,closed?e.exit_date:MOM.asof,!closed);if(!x)return;const i=idx(x,e.entry_date),A=x.a.A[i]||0,n=x.bars.length-1;
     const nw=!!e.term&&e.term!=='momentum'; // posted after a decision-maker approved it: carries its own entry range, stop-loss, target and time frame
     const o={seg:'MOM',m:'REAL',x,term:nw?e.term:'momentum',dir:1,view:1,i,entry:e.entry_price,lo:nw?e.entry_lo:e.entry_price-0.4*A,hi:nw?e.entry_hi:e.entry_price+0.4*A,stop:nw?e.stop:null,tgt:nw?e.target:null,rr:null,atr:A,
       judge:e.judge,committee:e.committee,approvedBy:e.approved_by,ceo:e.ceo||null,ceoExit:e.ceo_exit||null,approvedAt:e.approved_at,maxDays:e.days,rmult:e.r,exitSig:e.exit_signal||null,rankExit:e.rank_exit||null,exitPx:e.exit_px_est||null,exitPxDate:e.exit_px_date||null,review:e.review||null,sizing:e.size||null,riskChk:e.risk||null,entryState:e.entry_state||null,stopAdvice:e.stop_advice||null,stopRule:e.stop_rule||null,lastDay:!!e.last_day,hardStop:e.hard_stop||null,belowStop:!!e.below_stop,
@@ -1306,7 +1308,7 @@ function buildMomentum(){
     IDEAS.push(o)};
   MOM.live.forEach(e=>mk(e,false));MOM.closed.forEach(e=>mk(e,true));
   const ib=MOM.intraday;
-  if(ib){const mkI=(e,kind)=>{const x=by[e.sym]||(kind==='watch'?null:stub(e.sym,kind==='live'?(e.price_now??e.entry_price):(e.exit_price??e.entry_price),e.prev_close||e.entry_price,e.date));if(!x)return;const n=x.bars.length-1,cond=kind==='watch',i=cond?n:idx(x,e.date);
+  if(ib){const mkI=(e,kind)=>{const x=(by[e.sym]&&!(kind==='closed'&&by[e.sym].stub)?by[e.sym]:null)||(kind==='watch'?null:stub(e.sym,kind==='live'?(e.price_now??e.entry_price):(e.exit_price??e.entry_price),e.prev_close||e.entry_price,null,e.date,kind==='live'));if(!x)return;const n=x.bars.length-1,cond=kind==='watch',i=cond?n:idx(x,e.date);
       const o={seg:'MOM',m:'REAL',x,term:'intraday',dir:-1,view:-1,i,score:x.a.score[i],comp:x.a.comp[i],judge:null,ceo:e.ceo||null,approvedBy:cond?null:'CEO',intra:e,cond,label:e.sym,sub:'NSE F&O'};
       if(cond){const w=ib.watch||{};o.entry=e.prev_close;o.lo=e.trigger_lo;o.hi=e.trigger_hi;o.stop=Math.round((e.trigger_lo+e.stop_dist)*20)/20;o.tgt=Math.round((e.trigger_lo-e.target_dist)*20)/20;
         o.id='INT_W_'+e.sym+'_'+w.for;o.posted=new Date((w.built||'').slice(0,10)+'T00:00:00');o.time=w.built?w.built.slice(11,16)+' IST':'after close';o.forDay=w.for;o.basis=x.ds[n];
