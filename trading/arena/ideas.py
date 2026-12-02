@@ -95,12 +95,13 @@ def update_bars(pub: dict, frames: dict) -> None:
 HISTORY = REPO / "web" / "history.json"
 
 
-def ensure_bars(pub: dict, fetch=None, history_path: Path | None = None) -> list[str]:
+def ensure_bars(pub: dict, fetch=None, history_path: Path | None = None, no_fetch: set | None = None) -> list[str]:
     """Dec 2026 fix: the website draws an idea only if picks.json has chart bars for its stock, so an idea posted while the price
     download failed stayed invisible until the next data refresh (DEEPAKFERT 2 Dec: posted 09:53, shown after 10:44; PHOENIXLTD
     intraday 1 Dec: shown only in the evening, as closed). Fills the gaps for live ideas (momentum, setup and intraday) and recently
     closed ones: first `fetch(syms) -> {sym: daily DataFrame}`, then the closes in web/history.json (open = high = low = close) so the
-    card always appears. Returns the symbols it filled; changes `pub` in place (the caller publishes)."""
+    card always appears. Returns the symbols it filled; changes `pub` in place (the caller publishes). `no_fetch`: symbols not to download
+    again (the download already failed today); the symbols whose download fails are added to it."""
     bars = pub.setdefault("bars", {})
     ib = pub.get("intraday") if isinstance(pub.get("intraday"), dict) else None
     ibars = ib.setdefault("bars", {}) if ib is not None else {}
@@ -110,13 +111,14 @@ def ensure_bars(pub: dict, fetch=None, history_path: Path | None = None) -> list
     miss_i = [s for s in dict.fromkeys(want_i) if not bars.get(s) and not ibars.get(s)]
     missing = list(dict.fromkeys(miss_m + miss_i))
     if not missing: return []
-    got = {}
-    if fetch is not None:
+    got = {}; ask = [s for s in missing if s not in (no_fetch or ())]
+    if fetch is not None and ask:
         try:
-            for s, d in (fetch(missing) or {}).items():
+            for s, d in (fetch(ask) or {}).items():
                 if d is not None and not getattr(d, "empty", True): got[s] = ohlc_rows(d)
         except Exception:
             pass
+        if no_fetch is not None: no_fetch.update(s for s in ask if s not in got)
     left = [s for s in missing if s not in got]
     if left:
         h = _load(history_path or HISTORY, {})

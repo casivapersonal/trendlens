@@ -46,21 +46,24 @@ jobs:
           git config user.name "trendlens-bot"; git config user.email "trendlens-bot@users.noreply.github.com"
           git add web/picks.json; git diff --cached --quiet || (git commit -qm "Holiday note" && (git push -q || (git pull -q --rebase && git push -q)))
       - name: Every 5 minutes until 15:35 IST
+        id: loop
         if: steps.gate.outputs.go == '1'
         run: |
           git config user.name "trendlens-bot"; git config user.email "trendlens-bot@users.noreply.github.com"
           started=$(date +%s); end=$(TZ=Asia/Kolkata date -d "15:35" +%s)
           while :; do
             now=$(date +%s)
-            if [ "$now" -ge "$end" ] || [ $((now - started)) -ge 21000 ]; then echo "loop done"; break; fi
+            if [ "$now" -ge "$end" ]; then echo "loop done"; break; fi
+            # review fix: stop with a safe margin under GitHub's 6-hour job limit and tell the hand-over step to start the next run
+            if [ $((now - started)) -ge 20400 ]; then echo "time limit: handing over"; echo "limit=1" >> "$GITHUB_OUTPUT"; break; fi
             hm=$((10#$(TZ=Asia/Kolkata date +%H%M)))
             if [ "$hm" -ge 915 ]; then
               echo "::group::cycle $(TZ=Asia/Kolkata date +%H:%M) IST"
               git fetch -q origin main && git reset -q --hard origin/main
               (cd trading && python -m arena intraday run) || echo "intraday step failed"
-              # from 9:30: post last evening's ideas if the 9:30 price was inside the entry range. Dec 2026: no longer only before 10:05: a loop that
-              # GitHub started late (10:18 on 1 Dec, 10:26 on 2 Dec) skipped this step and the ideas were never posted. A late run still checks
-              # the 9:30 candle (as the intraday segment does with its 9:20 candle); the card shows the real posting time.
+              # from 9:30: post last evening's ideas if the price is inside the entry range. Dec 2026: no longer only before 10:05: a loop that
+              # GitHub started late (10:18 on 1 Dec, 10:26 on 2 Dec) skipped this step and the ideas were never posted. Until open_post_late_after
+              # (10:30) the 9:30 candle decides; after that the LIVE price must be inside the range and becomes the entry (see arena ideas open).
               if [ "$hm" -lt 1500 ]; then (cd trading && python -m arena ideas open) || echo "open-check step failed"; fi
               (cd trading && python -m arena ideas intraday) || echo "live-prices step failed"
               if [ $(( 10#$(TZ=Asia/Kolkata date +%M) % 10 )) -lt 5 ]; then (cd pipeline && python live_screen.py ../web/picks.json ../web/history.json) || echo "screener failed"; fi
@@ -75,11 +78,15 @@ jobs:
             s=$(( 300 - $(date +%s) % 300 + 25 )); sleep "$s"      # about 25 s after each 5-minute mark (the candle is complete)
           done
       - name: Hand over (next loop run before the close, else the overnight wake-up chain)
-        if: ${{ always() && steps.gate.outputs.go == '1' }}
+        # review fix: never after a cancel (a cancel must stop the loop), and a new loop run only when this one stopped on the time limit
+        # (a failed setup step must not start a failing run again and again)
+        if: ${{ !cancelled() && steps.gate.outputs.go == '1' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ steps.loop.outputs.limit }}
         run: |
           hm=$((10#$(TZ=Asia/Kolkata date +%H%M)))
-          # Dec 2026: a run started at 09:05 reaches GitHub's 6-hour limit at about 14:55; do not leave 15:15 (intraday square-off) to a schedule
-          if [ "$hm" -lt 1530 ]; then gh workflow run market_loop.yml -R "$GITHUB_REPOSITORY" --ref main && echo "next loop run started"
-          else gh workflow run market_wake.yml -R "$GITHUB_REPOSITORY" --ref main && echo "wake-up chain started for the next trading day"; fi
+          # a run started at 09:05 reaches the time limit at about 14:45; do not leave 15:15 (intraday square-off) to a schedule
+          if [ "$LIMIT" = "1" ] && [ "$hm" -lt 1530 ]; then gh workflow run market_loop.yml -R "$GITHUB_REPOSITORY" --ref main && echo "next loop run started"
+          elif [ "$hm" -ge 1530 ]; then gh workflow run market_wake.yml -R "$GITHUB_REPOSITORY" --ref main && echo "wake-up chain started for the next trading day"
+          else echo "loop ended early without reaching the time limit: no hand-over (the backup schedules carry on)"; fi
