@@ -38,6 +38,10 @@ def entry_state(idea: dict, price: float | None = None) -> str:
     p = float(price if price is not None else idea.get("price_now") or idea["entry_price"])
     lo, hi, stop = idea.get("entry_lo"), idea.get("entry_hi"), idea.get("stop")
     if stop and p <= stop: return "invalidated: price is at or below the stop level"
+    f = idea.get("filled") or {}
+    if f.get("price"):           # already entered: "waiting" would read as if nobody is in yet (SHYAMMETL 2 Dec showed "waiting" all day after its 9:30 entry)
+        where = "above" if hi and p > hi else "below" if lo and p < lo else "inside"
+        return f"entered at {float(f['price']):,.2f}; price now {where} the entry range"
     if hi and p > hi: return "waiting: above the entry range (do not chase; a pullback into the range is the entry)"
     if lo and p < lo: return "waiting: below the entry range (let it recover into the range first)"
     return "triggered: price is inside the entry range"

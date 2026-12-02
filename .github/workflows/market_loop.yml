@@ -2,7 +2,8 @@ name: Market hours loop
 # One long run per trading day that checks every 5 minutes from 09:15 to 15:35 IST: intraday ideas (9:20 entries, stop / target / 15:15),
 # live prices for momentum and bull-flag ideas, and the live screener (every 10 minutes). It replaces the 5-minute schedules of
 # intraday.yml and warnings.yml, which GitHub often skipped (23 Nov: 6 of about 75 runs fired; 24 Nov: none before 9:30).
-# Many start times below: whichever fires first runs the day; later triggers wait in the queue and exit at once after 15:35.
+# Dec 2026: GitHub ran these schedules up to 2 hours late (first run 10:18 IST on 1 Dec, 10:26 on 2 Dec), so market_wake.yml now starts
+# this loop at 09:05 IST; the schedules below are only a backup. Many start times below: whichever fires first runs the day; later triggers wait in the queue and exit at once after 15:35.
 # A run stops itself after 5h50m (GitHub's 6-hour limit); the next queued trigger carries on.
 on:
   schedule:
@@ -10,6 +11,7 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write          # Dec 2026: to start the next loop run / the overnight wake-up chain (market_wake.yml)
 concurrency:
   group: market-loop
   cancel-in-progress: false
@@ -56,7 +58,10 @@ jobs:
               echo "::group::cycle $(TZ=Asia/Kolkata date +%H:%M) IST"
               git fetch -q origin main && git reset -q --hard origin/main
               (cd trading && python -m arena intraday run) || echo "intraday step failed"
-              if [ "$hm" -lt 1005 ]; then (cd trading && python -m arena ideas open) || echo "open-check step failed"; fi   # from 9:30: post last evening's ideas if the price is inside the entry range (retries until 10:00)
+              # from 9:30: post last evening's ideas if the 9:30 price was inside the entry range. Dec 2026: no longer only before 10:05: a loop that
+              # GitHub started late (10:18 on 1 Dec, 10:26 on 2 Dec) skipped this step and the ideas were never posted. A late run still checks
+              # the 9:30 candle (as the intraday segment does with its 9:20 candle); the card shows the real posting time.
+              if [ "$hm" -lt 1500 ]; then (cd trading && python -m arena ideas open) || echo "open-check step failed"; fi
               (cd trading && python -m arena ideas intraday) || echo "live-prices step failed"
               if [ $(( 10#$(TZ=Asia/Kolkata date +%M) % 10 )) -lt 5 ]; then (cd pipeline && python live_screen.py ../web/picks.json ../web/history.json) || echo "screener failed"; fi
               if [ -n "$VAPID_PRIVATE_KEY" ] && [ -n "$UPSTASH_REDIS_REST_URL" ]; then (cd pipeline && python notify.py ../web/picks.json) || true; fi
@@ -69,3 +74,12 @@ jobs:
             fi
             s=$(( 300 - $(date +%s) % 300 + 25 )); sleep "$s"      # about 25 s after each 5-minute mark (the candle is complete)
           done
+      - name: Hand over (next loop run before the close, else the overnight wake-up chain)
+        if: ${{ always() && steps.gate.outputs.go == '1' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          hm=$((10#$(TZ=Asia/Kolkata date +%H%M)))
+          # Dec 2026: a run started at 09:05 reaches GitHub's 6-hour limit at about 14:55; do not leave 15:15 (intraday square-off) to a schedule
+          if [ "$hm" -lt 1530 ]; then gh workflow run market_loop.yml -R "$GITHUB_REPOSITORY" --ref main && echo "next loop run started"
+          else gh workflow run market_wake.yml -R "$GITHUB_REPOSITORY" --ref main && echo "wake-up chain started for the next trading day"; fi

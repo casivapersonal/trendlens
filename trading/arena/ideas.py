@@ -92,6 +92,45 @@ def update_bars(pub: dict, frames: dict) -> None:
         if d is not None and not d.empty: pub["bars"][s] = ohlc_rows(d)
 
 
+HISTORY = REPO / "web" / "history.json"
+
+
+def ensure_bars(pub: dict, fetch=None, history_path: Path | None = None) -> list[str]:
+    """Dec 2026 fix: the website draws an idea only if picks.json has chart bars for its stock, so an idea posted while the price
+    download failed stayed invisible until the next data refresh (DEEPAKFERT 2 Dec: posted 09:53, shown after 10:44; PHOENIXLTD
+    intraday 1 Dec: shown only in the evening, as closed). Fills the gaps for live ideas (momentum, setup and intraday) and recently
+    closed ones: first `fetch(syms) -> {sym: daily DataFrame}`, then the closes in web/history.json (open = high = low = close) so the
+    card always appears. Returns the symbols it filled; changes `pub` in place (the caller publishes)."""
+    bars = pub.setdefault("bars", {})
+    ib = pub.get("intraday") if isinstance(pub.get("intraday"), dict) else None
+    ibars = ib.setdefault("bars", {}) if ib is not None else {}
+    want_m = [i["sym"] for i in pub.get("live", [])] + [c["sym"] for c in pub.get("closed", [])[:60]]
+    want_i = ([i["sym"] for i in ib.get("live", [])] + [c["sym"] for c in ib.get("closed", [])[:40]]) if ib is not None else []
+    miss_m = [s for s in dict.fromkeys(want_m) if not bars.get(s)]
+    miss_i = [s for s in dict.fromkeys(want_i) if not bars.get(s) and not ibars.get(s)]
+    missing = list(dict.fromkeys(miss_m + miss_i))
+    if not missing: return []
+    got = {}
+    if fetch is not None:
+        try:
+            for s, d in (fetch(missing) or {}).items():
+                if d is not None and not getattr(d, "empty", True): got[s] = ohlc_rows(d)
+        except Exception:
+            pass
+    left = [s for s in missing if s not in got]
+    if left:
+        h = _load(history_path or HISTORY, {})
+        ds, cl = h.get("dates") or [], h.get("closes") or {}
+        for s in left:
+            c = cl.get(s) or []
+            rows = [[dt, x, x, x, x, 0] for dt, x in zip(ds[-len(c):] if c else [], c) if x]
+            if len(rows) >= 2: got[s] = rows
+    for s, rows in got.items():
+        if s in miss_m: bars[s] = rows
+        if s in miss_i and s not in miss_m: ibars[s] = rows[-200:]
+    return sorted(got)
+
+
 # ---------------------------------------------------------------- levels
 def levels(close: float, atr: float, term: str, cfg: dict) -> dict:
     ic = cfg["ideas"]; k = ic[f"{term}_stop_atr"]; r = ic[f"{term}_r"]
@@ -257,6 +296,7 @@ def approve(idea_id: str, by: str, now: datetime, pending_path: Path | None = No
     if open_px is not None:          # posted at the open: the entry IS the opening price, filled the same moment (levels were re-checked by post_at_open)
         o = round(float(open_px), 2)
         idea.update(signal_close=q["entry_price"], entry_price=o, entry_time=(q.get("open_check") or {}).get("label", "at the open"), price_now=o, filled={"price": o, "date": now.date().isoformat(), "time": now.strftime("%H:%M")})
+        idea["entry_state"] = review.entry_state(idea, o)
     pen["queue"] = [x for x in pen["queue"] if x["id"] != idea_id]
     pub["live"].insert(0, idea)
     pub["recent_alerts"] = ([{"type": "entry", "sym": idea["sym"], "date": now.date().isoformat(), "time": now.strftime("%I:%M %p"), "price": idea["entry_price"],
