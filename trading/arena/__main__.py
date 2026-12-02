@@ -297,6 +297,21 @@ def _history(feed, syms, period="2y"):
     return out
 
 
+def _fill_bars(cfg, pub, now=None) -> list:
+    """Chart bars for any live or recent idea that has none (the website hides an idea without bars). Publishes when `now` is given."""
+    from . import ideas
+    try:
+        from .feeds import make_live_feed
+        fe = make_live_feed(cfg); fetch = lambda syms: _history(fe, syms)
+    except Exception as e:
+        logging.getLogger("arena").warning("no price feed for chart bars: %s", e); fetch = None
+    got = ideas.ensure_bars(pub, fetch)
+    if got:
+        print("chart bars added for:", ", ".join(got))
+        if now is not None: ideas._publish(pub, now)
+    return got
+
+
 def market_open_ist(now) -> bool:
     import datetime as _dt
     return now.weekday() < 5 and _dt.time(9, 15) <= now.time() <= _dt.time(15, 30)
@@ -370,6 +385,7 @@ def cmd_ideas(a, cfg):
         # Nov 2026: with post_at_open they are then POSTED by `ideas open` at the next opening price (only inside the entry range);
         # this run only marks entries and flags stop / target exits on live prices.
         print("entries and exits checked; new ideas are chosen only by the evening scan on closing prices and posted at the open")
+        _fill_bars(cfg, ideas.public(), now)          # every cycle: fills any gap the posting step's price download left
     elif a.action == "open":
         # from open_post_at (09:30) (market loop): post the ideas the CEO chose last evening if the price then is inside the entry range; outside = not posted
         import datetime as _dt
@@ -399,6 +415,7 @@ def cmd_ideas(a, cfg):
         from .feeds import make_live_feed
         fe = make_live_feed(cfg)
         for r in ideas.post_at_open(cfg, now, opens, frames=_history(fe, [q["sym"] for q in sched]), prev_session=ii._prev_session(now.date().isoformat()), final=final, at_override=at_override): print(r["decision"], r["memo"])
+        _fill_bars(cfg, ideas.public(), now)          # a posted idea is shown only once picks.json has its chart bars
     elif a.action == "monitor":
         from .feeds import make_live_feed
         pub = ideas.public(); live = [i["sym"] for i in pub["live"]]
@@ -473,6 +490,8 @@ def cmd_intraday(a, cfg):
     if day.get("waiting"): print("waiting for the 9:15 / 9:20 candles of: " + ", ".join(day["waiting"]))
     for x in day.get("candidates", []) if posted else []: print(f"  {x['decision']:<8} {x['sym']:<12} gap {x['gap_pct']:+.1f}%  score {x['score']}")
     for x in ii.monitor(cfg, pub, now): print(f"CLOSED  {x['sym']:<12} {x['reason']} at {x['exit_price']}  net {x['net_pct']}")
+    if posted or any(not (pub.get("bars", {}).get(i["sym"]) or ii.book(pub).get("bars", {}).get(i["sym"])) for i in ii.book(pub)["live"]):
+        _fill_bars(cfg, pub)                          # an intraday idea posted at 9:20 was hidden until the evening prep added its bars (PHOENIXLTD, 1 Dec)
     ideas._publish(pub, now)
     b = pub["intraday"]; print(f"intraday live {len(b['live'])}, closed {len(b['closed'])}, stats {b['stats']}")
 

@@ -1,0 +1,57 @@
+name: Market wake-up
+# Dec 2026: GitHub fired the market loop's 08:32 IST schedule at 10:18 IST on 1 Dec and 10:26 IST on 2 Dec, so the 9:30 open check never ran
+# (ideas scheduled for the open were not posted unless the loop was started by hand) and intraday ideas were posted late.
+# This workflow does not rely on GitHub's morning schedule: each run sleeps (at most ~5.5 hours, under GitHub's 6-hour limit) and then
+# starts the next run, until 09:05 IST on the next NSE trading day, when it starts the market loop itself. workflow_dispatch runs started
+# with the workflow token are allowed to start other runs, and the repo is public, so the waiting minutes cost nothing.
+# The chain is (re)started by the market loop when it ends, by the evening Trade ideas run, and by the backup schedules below.
+# Only one wake-up run is ever kept: a new one cancels the one that is waiting (they all compute the same start time).
+on:
+  schedule:
+    - cron: "47 14 * * *"       # 20:17 IST  backup starts of the chain (GitHub may run these late; any one of them is enough)
+    - cron: "47 19 * * *"       # 01:17 IST
+    - cron: "17 0 * * *"        # 05:47 IST
+    - cron: "17 2 * * 1-5"      # 07:47 IST
+  workflow_dispatch: {}
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: market-wake
+  cancel-in-progress: true
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "nse/holidays.csv", sparse-checkout-cone-mode: false }
+      - name: Sleep until 09:05 IST on the next trading day (or hand over to a new run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY' > plan.txt
+          import csv, datetime as dt
+          IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+          now = dt.datetime.now(IST)
+          try: hol = {r["DATE"].strip() for r in csv.DictReader(open("nse/holidays.csv"))}
+          except Exception: hol = set()
+          trading = lambda d: d.weekday() < 5 and d.isoformat() not in hol
+          d = now.date()
+          # in market hours on a trading day: start the loop now (a run already going keeps going; this one waits in its queue)
+          if trading(d) and dt.time(9, 0) <= now.time() < dt.time(15, 20):
+              print("loop 0"); raise SystemExit
+          start = lambda day: dt.datetime.combine(day, dt.time(9, 5), IST)
+          while not (trading(d) and start(d) > now): d += dt.timedelta(days=1)
+          wait = int((start(d) - now).total_seconds())
+          print(("loop" if wait <= 5 * 3600 + 40 * 60 else "wake"), min(wait, 5 * 3600 + 25 * 60), d.isoformat())
+          PY
+          cat plan.txt; read what secs day < plan.txt
+          echo "now $(TZ=Asia/Kolkata date '+%F %H:%M') IST; next market day ${day:-today}; sleeping ${secs}s, then: $what"
+          sleep "$secs"
+          if [ "$what" = loop ]; then
+            gh workflow run market_loop.yml -R "$REPO" --ref main && echo "market loop started at $(TZ=Asia/Kolkata date +%H:%M) IST"
+          else
+            gh workflow run market_wake.yml -R "$REPO" --ref main && echo "handed over to the next wake-up run"
+          fi

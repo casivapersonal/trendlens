@@ -25,6 +25,7 @@ on:
         required: false
 permissions:
   contents: write
+  actions: write          # to (re)start the overnight wake-up chain that starts tomorrow's market loop at 09:05 IST
 concurrency:
   group: repo-write
   cancel-in-progress: false
@@ -100,3 +101,9 @@ jobs:
             done
             [ "$ok" = 1 ] || { echo "push failed after 4 tries"; exit 1; }
           fi
+      - name: Start the wake-up chain for tomorrow's market loop (market_wake.yml)
+        if: ${{ always() && (github.event_name == 'schedule' || github.event.inputs.action == 'scan') }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run market_wake.yml -R "$GITHUB_REPOSITORY" --ref main
