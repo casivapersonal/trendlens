@@ -489,6 +489,8 @@ header{background:rgba(255,255,255,.94)}
 .idea .perf .sep{display:none}
 @container (min-width:360px){.idea .perf{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.idea .ihm{margin-left:46px}}
+.wstrip .more{display:inline;font:inherit;font-weight:700;color:inherit;text-decoration:underline;padding:0 2px;min-height:0;cursor:pointer}
+.wstrip .more:hover{opacity:.8}
 </style>
 </head>
 <body class="v-ideas">
@@ -1258,7 +1260,7 @@ function warnings(o){
   return W.sort((p,q)=>(p.lvl==='red'?0:1)-(q.lvl==='red'?0:1));
 }
 function warnStrip(o){const W=warnings(o);if(!W.length)return'';const w=W[0];
-  return`<div class="wstrip ${w.lvl}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span>${EH(w.t)}${W.length>1?` <b>+${W.length-1} more</b>`:''}</span></div>`}
+  return`<div class="wstrip ${w.lvl}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span>${EH(w.t)}${W.length>1?` <button type="button" class="more" data-act="about" aria-label="Show all ${W.length} warnings">+${W.length-1} more</button>`:''}</span></div>`}
 let MO=null;
 function openAbout(o){
   MO=o;const fn=`${o.label.replace(/[^A-Za-z0-9]+/g,'_')}_TA_${o.posted.toLocaleDateString('en-GB').replace(/\//g,'')}${o.time.replace(/\D/g,'')}.pdf`;
