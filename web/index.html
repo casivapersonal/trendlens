@@ -1245,7 +1245,7 @@ function warnings(o){
   if(o.status!=='live'||o.term==='intraday')return[];
   const W=[],x=o.x,a=x.a,b=x.bars,n=b.length-1,vd=o.view;
   const sg=o.exitSig||(o.rankExit?{reason:o.rankExit.reason,date:o.rankExit.date}:null);
-  if(sg)W.push({lvl:'red',t:`Exit signal: ${pubReason(sg.reason)}${sg.price?' at '+fmt(sg.price,'IN'):''}${sg.date?' on '+sg.date:''}. ${sg.awaiting?'The stock is at its lower circuit: the CEO closes it at the next price it can actually be sold at.':'The CEO closes it on its next check.'}`});
+  if(sg)W.push({lvl:'red',t:`Exit signal: ${pubReason(sg.reason)}${sg.price?' at '+fmt(sg.price,'IN'):''}${sg.date?' on '+sg.date:''}. ${sg.awaiting?(/next session|next open/.test(sg.note||'')?'It closed below the stop-loss, so it is sold at the next session\'s open; the CEO records the close after that session.':/circuit/.test((sg.note||'')+(sg.reason||''))?'The stock is at its lower circuit: the CEO closes it at the next price it can actually be sold at.':EH(sg.note||'The CEO closes it at the next tradable price.')):'The CEO closes it on its next check.'}`});
   if(o.stopAdvice&&!sg)W.push({lvl:'amber',t:`1R reached: consider moving the stop-loss to ${fmt(o.stopAdvice.move_stop_to,'IN')}.`});
   const lastOpp=a.ev.filter(z=>z.i>o.i&&(z.type==='bull'||z.type==='bear')).pop();
   if(a.state===(vd>0?'bear':'bull'))W.push({lvl:'red',t:`Indicators turned ${vd>0?'bearish':'bullish'} on ${dstr(b[lastOpp?.i??n].t)}${ADMIN?` (score ${x.score>0?'+':''}${x.score})`:''}. The original view no longer has technical support.`});
