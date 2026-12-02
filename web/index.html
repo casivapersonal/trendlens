@@ -479,6 +479,16 @@ header{background:rgba(255,255,255,.94)}
 .sitefoot nav{align-items:center}
 .sitefoot a,.sitefoot button{display:inline-flex;align-items:center;min-height:36px;padding:0;line-height:1.2;color:var(--brand)!important;font:600 13.5px Inter,system-ui,sans-serif;vertical-align:middle}
 .sitefoot a:hover,.sitefoot button:hover{color:var(--accent)!important;text-decoration:underline}
+
+/* consistent cards (Dec 2026): the posted line has its own row; the progress box is a fixed 2-column grid with equal-width digits,
+   so every card at the same width looks the same whatever the numbers (AETHER wrapped, KALYANKJIL did not) */
+.idea{container-type:inline-size}
+.idea .ihm{margin:-4px 0 0 52px}
+.idea .perf{display:grid;grid-template-columns:1fr;gap:4px 12px;font-variant-numeric:tabular-nums}
+.idea .perf>span{white-space:nowrap}
+.idea .perf .sep{display:none}
+@container (min-width:360px){.idea .perf{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.idea .ihm{margin-left:46px}}
 </style>
 </head>
 <body class="v-ideas">
@@ -1106,7 +1116,8 @@ function cardHTML(o){
   const px=live?`<div class="p">${money(o,o.cur)}</div><div class="c ${d>=0?'up':'dn'}">${d>=0?'+':'−'}${fmtN(Math.abs(d))} (${pct(dp)})</div>`:`<div class="p">${money(o,o.exitPx)}</div><div class="c" style="color:var(--muted)">closed price</div>`;
   return`<article class="idea ${live?'':'closed'}" data-id="${o.id}">
     <div class="ih">${mono(o)}<div class="ihn"><div class="ihs"><b>${o.label}</b><span class="vchip ${o.view>0?'bull':'bear'}">${o.term==='momentum'?'Momentum':o.view>0?'Bullish':'Bearish'}</span><span class="tag">${ICON.clock} ${TERMS[o.term][0]}</span></div>
-      <div class="ihm">${o.sub} · ${o.term==='momentum'?'Entry alert':'Posted'} ${fD(o.posted)}, ${o.time}${tags}</div></div><div class="ihp tabular">${px}</div></div>
+      </div><div class="ihp tabular">${px}</div></div>
+    <div class="ihm">${o.sub} · ${o.term==='momentum'?'Entry alert':'Posted'} ${fD(o.posted)}, ${o.time}${tags}</div>
     ${perfHTML(o)}${warnStrip(o)}${lvlsHTML(o)}${o.ceo&&ADMIN?`<div class="memo"><b>CEO · ${EH(o.ceo.conviction)} conviction:</b> ${(o.ceo.for||[]).slice(0,3).map(EH).join(' · ')||EH(o.ceo.memo)}</div>`:''}
     <div class="iact"><button class="ib ${IS.saved.has(o.id)?'on':''}" data-act="save" title="Bookmark" aria-label="Bookmark idea">${IS.saved.has(o.id)?ICON.bookOn:ICON.book}</button><button class="ib" data-act="copy" title="Copy summary" aria-label="Copy idea summary">${ICON.link}</button>${ADMIN&&(o.judge||o.term==='intraday')?`<span class="adm">${btBox(o).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()}</span>`:''}<span class="sp"></span><button class="b2" data-act="chart">${ICON.chart} Chart</button><button class="b2 pri" data-act="about">About trade</button></div>
   </article>`;
