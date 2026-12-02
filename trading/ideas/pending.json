@@ -2,145 +2,6 @@
  "asof": "2026-12-01",
  "queue": [
   {
-   "id": "SHYAMMETL-2026-12-01-m",
-   "sym": "SHYAMMETL",
-   "name": "Shyam Metalics and Energy Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-12-01",
-   "entry_time": "after close",
-   "entry_price": 1390.2,
-   "entry_rank": 20,
-   "mom_pct": 67.2,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1371.7,
-   "entry_hi": 1408.7,
-   "stop": 1112.85,
-   "target": 1944.95,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #20",
-     "price above a rising 50/200-day structure",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 15.77,
-       "chg_1m_pct": 4.3
-      },
-      "usd_inr": {
-       "last": 92.39,
-       "chg_1m_pct": -2.7
-      },
-      "brent": {
-       "last": 89.9,
-       "chg_1m_pct": -23.6
-      },
-      "sp500": {
-       "last": 7344.73,
-       "chg_1m_pct": -4.9
-      },
-      "us10y": {
-       "last": 4.92,
-       "chg_1m_pct": -1.3
-      },
-      "nifty": {
-       "last": 25893.25,
-       "chg_1m_pct": 12.9
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 3,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #20 in the NIFTY 500 (the original entry rule: top 20)"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "neutral",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 74"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 28.5x on the live price",
-       "1.1x the industry median P/E of 26x",
-       "ROE 11%",
-       "earnings growth 96%",
-       "revenue growth 34%",
-       "debt/equity 0.1"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Shyam Metalics and Energy announces ESG rating of 58 - Business Upturn"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #20 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Steel",
-    "memo": "POST SHYAMMETL (medium term, conviction Low). Case: momentum rank #20 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "PNB-2026-12-01-s",
    "sym": "PNB",
    "name": "Punjab National Bank",
@@ -325,194 +186,6 @@
     ],
     "sector": "Banks - Regional",
     "memo": "DECLINE PNB (short term, conviction Low). Reasons against: sector limit: already 6 live ideas in Financial Services. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "DEEPAKFERT-2026-12-01-s",
-   "sym": "DEEPAKFERT",
-   "name": "Deepak Fertilisers And Petrochemicals Corporation Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-01",
-   "entry_time": "after close",
-   "entry_price": 1519.3,
-   "entry_rank": 205,
-   "mom_pct": 5.8,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1493.75,
-   "entry_hi": 1535.25,
-   "stop": 1423.5,
-   "target": 1758.8,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [
-     "volatile (daily ATR 4.2%)"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 15.77,
-       "chg_1m_pct": 4.3
-      },
-      "usd_inr": {
-       "last": 92.39,
-       "chg_1m_pct": -2.7
-      },
-      "brent": {
-       "last": 89.9,
-       "chg_1m_pct": -23.6
-      },
-      "sp500": {
-       "last": 7344.73,
-       "chg_1m_pct": -4.9
-      },
-      "us10y": {
-       "last": 4.92,
-       "chg_1m_pct": -1.3
-      },
-      "nifty": {
-       "last": 25893.25,
-       "chg_1m_pct": 12.9
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 14.7,
-      "stop": 53.5,
-      "open": 31.8
-     },
-     "baseline": {
-      "target": 15.4,
-      "stop": 54.9,
-      "open": 29.6
-     },
-     "edge_vs_baseline": -0.003,
-     "past": {
-      "sessions": 228,
-      "target": 23,
-      "stop": 135,
-      "neither": 70
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 7,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 69",
-       "15% rise in 10 sessions, then a 3-session pause within 1.4x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 16.5x on the live price",
-       "0.5x the sector median P/E of 31x",
-       "ROE 15%",
-       "earnings growth 85%",
-       "revenue growth 11%",
-       "debt/equity 0.7"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Deepak Fertilisers (NSE:DEEPAKFERT): What Is the Special Window for Physical Securities Transfer? - Kalkine In"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Chemicals",
-    "memo": "POST DEEPAKFERT (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   },
@@ -3741,6 +3414,34 @@
    "open": 12181.0,
    "decision": "POSTED",
    "memo": "CRAFTSMAN was at 12181.00 at 09:30, inside the entry range 11825.15-12184.85: posted, entry 12181.00, stop 9483.15, target 17576.7."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:53",
+   "sym": "SHYAMMETL",
+   "id": "SHYAMMETL-2026-12-01-m",
+   "term": "medium",
+   "range": [
+    1371.7,
+    1408.7
+   ],
+   "open": 1377.199951171875,
+   "decision": "POSTED",
+   "memo": "SHYAMMETL was at 1377.20 at 09:30, inside the entry range 1371.70-1408.70: posted, entry 1377.20, stop 1099.85, target 1931.9."
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:53",
+   "sym": "DEEPAKFERT",
+   "id": "DEEPAKFERT-2026-12-01-s",
+   "term": "short",
+   "range": [
+    1493.75,
+    1535.25
+   ],
+   "open": 1517.0999755859375,
+   "decision": "POSTED",
+   "memo": "DEEPAKFERT was at 1517.10 at 09:30, inside the entry range 1493.75-1535.25: posted, entry 1517.10, stop 1423.5, target 1758.8."
   }
  ]
 }
