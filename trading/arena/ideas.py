@@ -493,6 +493,24 @@ def monitor(cfg: dict, frames: dict, now: datetime, public_path: Path | None = N
     return signals
 
 
+def exit_at_open(opens: dict, now: datetime, public_path: Path | None = None) -> list[dict]:
+    """Dec 2026: an idea that CLOSED below its stop is sold at the next session's open. That open is known from 09:15, but the exit was
+    recorded only by the 16:15 run, so the card stayed "live" all day at yesterday's price (CHOLAFIN, 3 Dec). `opens` = {sym: today's 09:15
+    candle open} (a candle with high = low, locked at a circuit, is left for the 16:15 run). Sets the exit signal to that open so the CEO
+    closes it in the same cycle: same price and date the 16:15 replay would give."""
+    pub = public(public_path); out = []; today = now.date().isoformat()
+    for i in pub["live"]:
+        sg = i.get("exit_signal") or {}
+        if not (sg.get("awaiting") and "next session" in (sg.get("note") or "") and (sg.get("date") or today) < today): continue
+        o = opens.get(i["sym"])
+        if not o: continue
+        i["exit_signal"] = {"reason": sg["reason"], "price": round(float(o), 2), "date": today, "time": "09:15",
+                            "note": f"closed below the stop on {sg['date']}: exited at the next open"}
+        i["price_now"] = round(float(o), 2); out.append({"sym": i["sym"], **i["exit_signal"]})
+    if out: _publish(pub, now, public_path)
+    return out
+
+
 # ---------------------------------------------------------------- intraday: live prices every 5 minutes in market hours
 def _at_circuit(p: float, pc: float | None) -> bool:
     """Price sitting on a typical NSE lower band (-2, -5, -10 or -20% from the previous close): a stop there may not be sellable."""

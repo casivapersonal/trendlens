@@ -383,6 +383,15 @@ def cmd_ideas(a, cfg):
         if jump: print("held for review (one-day move above 35%, possible corporate action):", ", ".join(jump))
         print(f"live prices for {len(prices)} stocks ({len(q) - len(prices)} stale or held)")
         if market_open_ist(now):                   # a forced test outside market hours must not mark entries or exits on stale prices
+            wait = [i["sym"] for i in pub["live"] if (i.get("exit_signal") or {}).get("awaiting")
+                    and "next session" in (i["exit_signal"].get("note") or "") and i["exit_signal"].get("date", "") < now.date().isoformat()]
+            if wait and now.time() >= _dt.time(9, 20):        # closed below the stop yesterday: sell at today's 09:15 open now, not at 16:15
+                from . import intraday_ideas as ii
+                opens = {}
+                for s_, bb in ii.many_5m(wait).items():
+                    tb = [x for x in bb if x["t"].date() == now.date()]
+                    if tb and tb[0]["t"].strftime("%H:%M") == "09:15" and tb[0]["h"] > tb[0]["l"]: opens[s_] = tb[0]["o"]
+                for g in ideas.exit_at_open(opens, now): print("EXIT AT OPEN", g)
             pcs = {s: v.get("pc") for s, v in q.items() if v}
             for g in ideas.monitor_live(cfg, prices, now, prev_close=pcs): print("EXIT SIGNAL", g)
         else: print("market closed: entries and exits are not checked on a forced run")
