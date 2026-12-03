@@ -1,26 +1,26 @@
 {
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "queue": [
   {
-   "id": "ABREL-2026-12-02-s",
+   "id": "ABREL-2026-12-03-s",
    "sym": "ABREL",
    "name": "Aditya Birla Real Estate Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-02",
+   "entry_date": "2026-12-03",
    "entry_time": "after close",
-   "entry_price": 1307.2,
-   "entry_rank": 375,
-   "mom_pct": -24.8,
+   "entry_price": 1320.3,
+   "entry_rank": 365,
+   "mom_pct": -22.9,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 1284.85,
-   "entry_hi": 1321.15,
-   "stop": 1223.4,
-   "target": 1516.65,
+   "entry_lo": 1301.25,
+   "entry_hi": 1332.2,
+   "stop": 1248.85,
+   "target": 1498.9,
    "days": 15,
    "r": 2.5,
    "status": "watch",
@@ -35,7 +35,6 @@
      "MACD above signal"
     ],
     "bear": [
-     "volatile (daily ATR 4.3%)",
      "fundamentals concerning"
     ],
     "lean": "balanced",
@@ -44,48 +43,48 @@
      "reasons": [],
      "data": {
       "india_vix": {
-       "last": 16.09,
-       "chg_1m_pct": 5.2
+       "last": 15.31,
+       "chg_1m_pct": -1.2
       },
       "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -1.8
+       "last": 92.96,
+       "chg_1m_pct": -1.9
       },
       "brent": {
-       "last": 96.34,
-       "chg_1m_pct": -8.0
+       "last": 91.04,
+       "chg_1m_pct": -12.1
       },
       "sp500": {
-       "last": 7404.2,
-       "chg_1m_pct": -2.3
+       "last": 7401.26,
+       "chg_1m_pct": -1.9
       },
       "us10y": {
-       "last": 5.05,
-       "chg_1m_pct": 2.5
+       "last": 5.08,
+       "chg_1m_pct": 3.7
       },
       "nifty": {
-       "last": 25670.0,
-       "chg_1m_pct": 11.4
+       "last": 25648.5,
+       "chg_1m_pct": 9.4
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 13.3,
-      "stop": 52.6,
-      "open": 34.1
+      "target": 17.9,
+      "stop": 62.1,
+      "open": 20.0
      },
      "baseline": {
-      "target": 12.3,
-      "stop": 54.0,
-      "open": 33.7
+      "target": 18.4,
+      "stop": 60.6,
+      "open": 20.9
      },
-     "edge_vs_baseline": 0.039,
+     "edge_vs_baseline": -0.027,
      "past": {
       "sessions": 229,
-      "target": 36,
-      "stop": 143,
-      "neither": 50
+      "target": 49,
+      "stop": 153,
+      "neither": 27
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -145,8 +144,8 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 69",
-       "18% rise in 10 sessions, then a 4-session pause within 1.2x ATR"
+       "RSI 70",
+       "18% rise in 10 sessions, then a 5-session pause within 1.4x ATR"
       ]
      },
      "fundamentals": {
@@ -167,25 +166,25 @@
    }
   },
   {
-   "id": "POLICYBZR-2026-12-02-s",
+   "id": "POLICYBZR-2026-12-03-s",
    "sym": "POLICYBZR",
    "name": "PB Fintech Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-02",
+   "entry_date": "2026-12-03",
    "entry_time": "after close",
-   "entry_price": 1200.7,
-   "entry_rank": 380,
-   "mom_pct": -33.7,
+   "entry_price": 1205.0,
+   "entry_rank": 375,
+   "mom_pct": -32.4,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 1177.0,
-   "entry_hi": 1215.5,
-   "stop": 1111.8,
-   "target": 1422.95,
+   "entry_lo": 1181.8,
+   "entry_hi": 1219.5,
+   "stop": 1118.0,
+   "target": 1422.5,
    "days": 15,
    "r": 2.5,
    "status": "watch",
@@ -201,7 +200,7 @@
     ],
     "bear": [
      "below the 200-day average",
-     "volatile (daily ATR 4.9%)"
+     "volatile (daily ATR 4.8%)"
     ],
     "lean": "balanced",
     "economic": {
@@ -209,48 +208,48 @@
      "reasons": [],
      "data": {
       "india_vix": {
-       "last": 16.09,
-       "chg_1m_pct": 5.2
+       "last": 15.31,
+       "chg_1m_pct": -1.2
       },
       "usd_inr": {
-       "last": 92.98,
-       "chg_1m_pct": -1.8
+       "last": 92.96,
+       "chg_1m_pct": -1.9
       },
       "brent": {
-       "last": 96.34,
-       "chg_1m_pct": -8.0
+       "last": 91.04,
+       "chg_1m_pct": -12.1
       },
       "sp500": {
-       "last": 7404.2,
-       "chg_1m_pct": -2.3
+       "last": 7401.26,
+       "chg_1m_pct": -1.9
       },
       "us10y": {
-       "last": 5.05,
-       "chg_1m_pct": 2.5
+       "last": 5.08,
+       "chg_1m_pct": 3.7
       },
       "nifty": {
-       "last": 25670.0,
-       "chg_1m_pct": 11.4
+       "last": 25648.5,
+       "chg_1m_pct": 9.4
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 8.5,
-      "stop": 44.0,
-      "open": 47.6
+      "target": 10.2,
+      "stop": 44.5,
+      "open": 45.2
      },
      "baseline": {
       "target": 8.6,
-      "stop": 46.8,
-      "open": 44.6
+      "stop": 48.2,
+      "open": 43.1
      },
-     "edge_vs_baseline": 0.025,
+     "edge_vs_baseline": 0.077,
      "past": {
       "sessions": 228,
-      "target": 8,
-      "stop": 91,
-      "neither": 129
+      "target": 9,
+      "stop": 95,
+      "neither": 124
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -303,14 +302,14 @@
        "price above 50-day average",
        "price below 200-day average",
        "RSI 62",
-       "20% rise in 10 sessions, then a 4-session pause within 1.2x ATR"
+       "20% rise in 10 sessions, then a 5-session pause within 1.2x ATR"
       ]
      },
      "fundamentals": {
       "stance": "mixed",
       "points": [
-       "P/E 69.3x on the live price",
-       "3.7x the sector median P/E of 19x",
+       "P/E 69.6x on the live price",
+       "3.8x the sector median P/E of 19x",
        "ROE 11%",
        "earnings growth 43%",
        "revenue growth 35%",
@@ -2231,6 +2230,239 @@
     },
     {
      "sym": "ABB",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "results": [
+    {
+     "sym": "ABREL",
+     "verdict": "WATCH",
+     "score": 4,
+     "why": []
+    },
+    {
+     "sym": "POLICYBZR",
+     "verdict": "WATCH",
+     "score": 4,
+     "why": []
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GESHIP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BHEL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "IGIL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PTCIL",
      "verdict": "REJECT",
      "score": 0,
      "why": [
