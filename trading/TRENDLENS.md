@@ -80,8 +80,8 @@ It uses `core.momentum_score`, the same function as the live ranking. Known bias
 | 19 | 6x ATR momentum stop tested | about neutral (21.2% vs 22.5% with caps; 45.4% vs 45.7%); kept as crash protection |
 | 20 | No RSI penalty on strength setups | done |
 
-Momentum back-test with the live rules (stop + caps), after costs: 2011-19 21.2% a year (max fall -28.1%), 2020-26 45.4% (-37.9%);
-NIFTY 500 price index 7.9% and 13.8%.
+Momentum back-test with the live rules (stop + caps), after costs: 2011-19 20.6% a year (max fall -28.4%), 2020-26 47.7% (-36.1%);
+NIFTY 500 price index 7.9% and 13.7%.
 
 ## Stop rule study (Nov 2026)
 
