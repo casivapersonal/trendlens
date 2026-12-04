@@ -6,7 +6,7 @@ Usage: python pipeline/update_picks.py web/picks.json web/history.json
 """
 import json, os, sys, datetime as dt
 import pandas as pd, numpy as np, yfinance as yf
-from core import fill_last_close, MIN_TURNOVER_CR, MIN_PRICE, UNIVERSE, STATS, ENTRY_RANK, EXIT_RANK, ist_now, market_open, ranks_now, refresh_live, rank_exit_flags, load_nse, rank_exit_prices, RANK_EXIT_TERMS
+from core import repair_prices, fill_last_close, MIN_TURNOVER_CR, MIN_PRICE, UNIVERSE, STATS, ENTRY_RANK, EXIT_RANK, ist_now, market_open, ranks_now, refresh_live, rank_exit_flags, load_nse, rank_exit_prices, RANK_EXIT_TERMS
 
 PICKS, HIST = sys.argv[1], sys.argv[2]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -28,7 +28,8 @@ for t, x in raw.items():
     if len(x) >= 200: frames[t] = x
 D = {t[:-3]: x for t, x in frames.items() if t.endswith(".NS")}
 C = pd.DataFrame({s: x["Close"] for s, x in D.items()}).sort_index()
-cov = C.notna().sum(axis=1); C = C[cov >= 0.5 * cov.max()]     # 0.9 dropped whole days when Yahoo served a partial close
+cov = C.notna().sum(axis=1); C = C[cov >= 0.5 * cov.max()]
+C, _o, _h, _l, _fix = repair_prices(C, C, C, C); print("price repairs (spikes / unadjusted splits):", len(_fix), _fix[:10])     # 0.9 dropped whole days when Yahoo served a partial close
 TV = pd.DataFrame({s: x["Close"] * x["Volume"] for s, x in D.items()}).reindex(C.index)
 C = C.ffill(limit=5).where(C.notna().cumsum() > 0)
 liq = TV.rolling(126, min_periods=100).median().iloc[-1]

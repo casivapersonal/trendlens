@@ -63,6 +63,27 @@ def quotes(syms):
     with ThreadPoolExecutor(16) as ex:
         return {s: q for s, q in ex.map(quote, syms) if q}
 
+def repair_prices(close, opn, high, low):
+    """Fix two Yahoo artefacts in DataFrames (dates x symbols). (1) One-bar spikes (close moves > +50% / < -40% and is back within 25% the
+    next bar, e.g. Muhurat prints): that bar is flattened to the prior close. (2) Unadjusted splits / demergers (open gaps below 0.55x or
+    above 1.8x the prior close and stays there): earlier prices are scaled by the gap, as a vendor does on the ex-date.
+    Returns (close, open, high, low, notes). Pass the close frame four times when only closes are available."""
+    prev = close.ffill().shift(); nxt = close.bfill().shift(-1); a, b = close / prev, nxt / prev
+    spike = ((a > 1.5) | (a < 0.6)) & (b > 0.8) & (b < 1.25)
+    notes = [(d.date().isoformat(), s, "spike") for d, s in spike.stack()[lambda x: x].index]
+    close, opn, high, low = (x.mask(spike, prev) for x in (close, opn, high, low))
+    g = opn / close.ffill().shift(); ev = (g < 0.55) | (g > 1.8)
+    notes += [(d.date().isoformat(), s, f"gap x{g.at[d, s]:.2f}") for d, s in ev.stack()[lambda x: x].index]
+    f = g.where(ev, 1.0).iloc[::-1].cumprod().shift(fill_value=1.0).iloc[::-1]     # product of all LATER gaps
+    return (*[x * f for x in (close, opn, high, low)], sorted(notes))
+
+
+def drop_thin_sessions(close):
+    """Drop sessions a download only half-covers: a missing close there wipes a stock's 12-month rank and forces a false exit."""
+    n = close.notna().sum(axis=1)
+    return close[n >= 0.9 * n.rolling(20, min_periods=1).median()]
+
+
 def momentum_score(past, price):
     """THE momentum score, shared by the live ranking and pipeline/backtest.py (audit fix #9: one function, no drift).
     past: daily closes up to the previous session (None allowed for missing days); price: today's price.
