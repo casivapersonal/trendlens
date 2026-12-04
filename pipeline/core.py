@@ -8,8 +8,8 @@ UNIVERSE_LABEL = "NIFTY 500"
 MIN_TURNOVER_CR, MIN_PRICE = 10, 50     # ranked only if 20-day median traded value >= Rs 10 cr a day and price >= Rs 50 (Nov 2026 audit)
 STATS = {"rule": "NIFTY 500 stocks ranked by 12-month return divided by 12-month volatility. Enter at the top 20 (next open), exit below #50, 6x ATR safety stop, at most 3 per industry and 6 per broad sector. Re-tested Nov 2026 with pipeline/backtest.py: liquidity floor scaled to the market level, Indian delivery charges and 0.1% slippage each side. The stock list is today's NIFTY 500, so stocks dropped or delisted since are missing, which flatters the results. Live, stocks on NSE ASM/GSM surveillance are skipped; the back-test cannot apply that (no free historical lists). Realistic expectation: about 18-25% a year, with drops of 30-40%",
          "realistic": "18-25% a year, with drops of 30-40%", "source": "web/backtest.json", "benchmark": "NIFTY 500 (price index)", "periods": [
-    {"period": "2011–2019", "cagr": 21.2, "nifty": 7.9, "maxdd": -28.1, "trades": 495, "win": 47.9, "avg_win": 31.4, "avg_loss": -10.0, "med_days": 44},
-    {"period": "2020–2026", "cagr": 45.4, "nifty": 13.8, "maxdd": -37.9, "trades": 341, "win": 50.4, "avg_win": 55.6, "avg_loss": -12.7, "med_days": 67}]}
+    {"period": "2011–2019", "cagr": 20.6, "nifty": 7.9, "maxdd": -28.4, "trades": 508, "win": 47.2, "avg_win": 30.8, "avg_loss": -10.1, "med_days": 42},
+    {"period": "2020–2026", "cagr": 47.7, "nifty": 13.7, "maxdd": -36.1, "trades": 333, "win": 48.9, "avg_win": 58.1, "avg_loss": -12.5, "med_days": 68}]}
 
 def ist_now():
     return dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30)
