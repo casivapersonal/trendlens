@@ -51,6 +51,10 @@ def panel(data):
     idx = data["^NSEI"].dropna(subset=["close"]).index
     syms = sorted(k[:-3] for k, v in data.items() if k.endswith(".NS") and v is not None and len(v) > 300)
     P = {f: pd.DataFrame({s: data[s + ".NS"][f].reindex(idx) for s in syms}) for f in ("open", "high", "low", "close", "volume")}
+    keep = core.drop_thin_sessions(P["close"]).index           # sessions a cached download only half-covers
+    P = {f: x.loc[keep] for f, x in P.items()}; idx = keep
+    P["close"], P["open"], P["high"], P["low"], notes = core.repair_prices(P["close"], P["open"], P["high"], P["low"])
+    print(f"price repairs (spikes / unadjusted splits): {len(notes)}")
     return idx, syms, P
 
 
