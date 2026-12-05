@@ -352,7 +352,7 @@ def cmd_ideas(a, cfg):
         ranks, moms = _momentum_ranks()
         extra = [x for x, r in ranks.items() if r <= cfg["ideas"].get("entry_rank", 20) and x not in sl.frames]
         for x, d in _history(feed, extra, "2y").items():
-            if d is not None and not d.empty and len(d) > 30: sl.frames[x] = d; sl.setups[x] = daily_setups(d, cfg["ideas"].get("setups"))
+            if d is not None and not d.empty and len(d) > 30: sl.frames[x] = d; sl.setups[x] = daily_setups(d, cfg["ideas"].get("setups"), cfg["ideas"].get("flag_near_high"))
         pen = ideas.scan(cfg, sl, Committee(cfg), now, ranks=ranks, moms=moms)
         for q in pen["queue"]:
             print(f"{q['status']:<18} {q['id']:<26} score {q['judge']['score']:>2}  entry {q['entry_lo']}-{q['entry_hi']}  stop {q['stop']}  target {q['target']}  {q['term']}")

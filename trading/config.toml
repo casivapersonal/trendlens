@@ -112,6 +112,7 @@ watch_score = 4                # judge score for WATCH
 max_atr_pct = 7                # too volatile for ATR-based levels above this daily ATR %
 news_hard_reject = true        # serious headline flags (fraud, SEBI order, auditor resigns...) veto a SETUP idea; on a momentum idea they are a warning only (keyword hits are not confirmed facts)
 setups = ["bull_flag"]         # setups that become ideas. Back-tested Nov 2026 after costs: bull flag +0.07R a trade (95% range +0.02 to +0.13, 2,588 trades); 20-day breakout -0.08R (dropped)
+flag_near_high = -0.05        # Dec 2026: post a bull flag only when the close is within 5% of its 252-day high (AlgoLens pooled study; weak evidence, 6 of 11 years; the live paper log compares it with all flags)
 results_skip = true            # setup ideas are skipped when company results fall inside the holding period (needs nse/ results calendar)
 entry_atr = 0.4                # entry range = close +/- this x ATR
 short_days = 15                # trading days

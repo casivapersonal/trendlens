@@ -27,10 +27,11 @@ SETUPS_ENABLED = ("bull_flag",)   # Nov 2026 setup back-test (pipeline/backtest.
 # information only and no longer become ideas. Override with [ideas] setups = ["bull_flag", "breakout20"] in config.toml.
 
 
-def daily_setups(d: pd.DataFrame, enabled=None) -> list[dict]:
+def daily_setups(d: pd.DataFrame, enabled=None, flag_near_high=None) -> list[dict]:
     """Definitions (audit fix #18, back-tested): breakout = close above the prior 20-day high on volume above 1.5x the 50-day average;
     bull flag = a rise of 15%+ over 10 sessions, then a 3-10 session pause whose high-low range is under 1.5x ATR(14), close above
-    the 20-day average."""
+    the 20-day average. flag_near_high (e.g. -0.05): a flag is posted only if the close is within that fraction of the 252-day high
+    (Dec 2026 pooled study in AlgoLens, results/flag_features.csv; tracked live there as a second arm, paper/flag_results.csv)."""
     c, h, l, v = d["close"], d["high"], d["low"], d["volume"]
     enabled = SETUPS_ENABLED if enabled is None else enabled
     out = []
@@ -45,6 +46,8 @@ def daily_setups(d: pd.DataFrame, enabled=None) -> list[dict]:
             rng = float(h.iloc[-k:].max() - l.iloc[-k:].min()); base = len(d) - 1 - k
             run = float(c.iloc[base] / c.iloc[base - 10] - 1)
             if rng < 1.5 * atr and run >= 0.15 and c.iloc[-1] > c.iloc[-20:].mean():
+                if flag_near_high is not None:
+                    if len(d) < 252 or float(c.iloc[-1] / c.iloc[-252:].max() - 1) < flag_near_high: break
                 out.append({"setup": "bull_flag", "why": f"{run*100:.0f}% rise in 10 sessions, then a {k}-session pause within {rng/atr:.1f}x ATR"}); break
     # oversold bounce removed (Nov 2026 audit): it bets against the trend the rest of the system follows
     return out
@@ -90,7 +93,7 @@ class Shortlister:
         for s, d in frames.items():
             if d is None or d.empty or not liquid(d, self.cfg):
                 continue
-            rows.append((s, daily_setups(d, self.cfg.get("ideas", {}).get("setups")), momentum(d), float(d["close"].iloc[-1] > d["close"].iloc[-50:].mean())))
+            rows.append((s, daily_setups(d, self.cfg.get("ideas", {}).get("setups"), self.cfg.get("ideas", {}).get("flag_near_high")), momentum(d), float(d["close"].iloc[-1] > d["close"].iloc[-50:].mean())))
         if not rows:
             return fallback
         moms = sorted(m for _, _, m, _ in rows if m is not None)
