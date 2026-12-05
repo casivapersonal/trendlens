@@ -97,3 +97,11 @@ Code: `trading/arena/intraday_ideas.py`, `python -m arena intraday prep|run`, se
 - **Evidence.** 5-minute data 2014-2026 (old F&O archive for 2014-21, Hugging Face Upstox data for 2022-26), Indian intraday charges + 0.10% slippage each side: +0.61% a trade in 2014-21 (367 trades), +0.34% in 2022-26 (714 trades), profitable in 4 of 5 years in both. Exit test: no other exit (fixed % stops, gap-fill targets, early exits, trailing) beat 1 ATR / 2R / 15:15 in both periods. Late-entry test: +0.34% at 9:20, +0.16% at 9:30, +0.04% at 10:00, so the setups are published the evening before. The fixed 1.5% / 3% defaults in `[risk]` belong only to the switched-off real-time arena engine.
 - **Flow.** 16:15 IST "Trade ideas" run: `intraday prep` closes anything still open, refreshes the F&O list (NSE, else Upstox), builds conditional setups for the next session (judge: results due up to the next session, NSE surveillance, serious news, stop > 8%), writes daily bars for the cards. 09:20 onwards (`intraday.yml`): `intraday run` waits until 10:00 for the 9:15 and 9:20 candles, the CEO posts the triggered ones with the 9:20 open as entry, then stop / target / 15:15 exits every 5 minutes (until 16:00 so a late run still books the 15:15 candle). No price data = no result counted.
 - **Website.** Intraday ideas use the same idea cards, About-trade pop-up, chart and PDF as the other ideas, in their own section of Live and Closed ideas and under the "Intraday" filter; the Scorecard has an Intraday filter (shorts, after costs).
+
+## Walk-forward check and rule lock (Dec 2026)
+
+Tested in AlgoLens (private) on the point-in-time Nifty 500, one calendar year at a time, costs on, against the Nifty 50. Gates were fixed before the run.
+The current rule beat the index in 7 of 11 years (2016-2026) with a mean excess of +16.8 points and a median of +17.2, but 2018 was 24 points behind
+(-20.9% vs +3.2%), so the "no year more than 15 points behind" gate FAILED and the rule is not promoted on that evidence. Choosing a variant each year from earlier
+years scored 17.2% a year against 25.0% for the fixed rule, so no tuning is used. Early years are flattered (past members with no price data).
+`web/rule_lock.json` freezes the momentum score and its constants; `trading/tests/test_rule_lock.py` fails if they change without a re-issued lock.
