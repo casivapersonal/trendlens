@@ -251,8 +251,16 @@ function glossary(q) {
 // ---------- finding one or more stocks ----------
 const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function findStocks(q, universe, F) {
-  q = String(q).replace(/&/g, ' and ');
-  const set = new Set(universe), low = q.toLowerCase(), found = [], used = [];
+  q = String(q);
+  const set = new Set(universe), found = [], used = [];
+  // symbols that contain "&" (M&M, ARE&M, GVT&D) are typed as is: match them before "&" is turned into "and"
+  for (const s of universe) {
+    if (!s.includes('&')) continue;
+    const re = new RegExp('(^|[^A-Za-z0-9&])(' + reEsc(s) + ')($|[^A-Za-z0-9&])', 'gi'); let m;
+    while ((m = re.exec(q))) { const st = m.index + m[1].length; found.push({ sym: s, pos: st }); q = q.slice(0, st) + ' '.repeat(s.length) + q.slice(st + s.length); }
+  }
+  q = q.replace(/&/g, ' and ');
+  const low = q.toLowerCase();
   const free = (a, b) => !used.some(([x, y]) => a < y && b > x);
   // full multi-word company names first ("ITC Hotels" is one company, not ITC plus a hotel stock)
   if (F && F.stocks) {
