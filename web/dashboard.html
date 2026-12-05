@@ -25,6 +25,8 @@ header a{margin-left:auto;color:var(--brand);font-weight:600;text-decoration:non
 .tile .k{font-size:12.5px;color:var(--muted);font-weight:600}
 .tile .v{font-size:28px;font-weight:700;margin:4px 0 2px;font-variant-numeric:tabular-nums}
 .tile .s{font-size:12px;color:var(--muted);line-height:1.4}
+.evr{border-bottom:1px solid var(--line);padding:9px 0}.evr .l{font-weight:600;font-size:13px;margin-bottom:4px}.evr .v{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}.evr .v small{display:block;color:var(--muted);font-size:11.5px}
+.evnote{font-size:12.5px;color:var(--muted);line-height:1.55;margin:6px 0 0}.evfp{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--brand)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
 .card h2{font-size:15px;margin:0 0 2px}
 .card .hint{font-size:12.5px;color:var(--muted);margin:0 0 12px;line-height:1.45}
@@ -60,6 +62,7 @@ tr:hover td{background:#f8fafc}
     <div class="seg" id="fTerm" role="group" aria-label="Term"><button data-v="all" class="on" aria-pressed="true">All terms</button><button data-v="medium" aria-pressed="false">Momentum</button><button data-v="short" aria-pressed="false">Short term</button><button data-v="intraday" aria-pressed="false">Intraday</button></div>
   </div>
   <div class="tiles" id="tiles"></div>
+  <div class="card" id="evcard"><h2>How much to trust the momentum rule</h2><p class="hint">The rule is fixed and its code is fingerprinted, so it cannot be changed quietly after results come in. Three views of the same rule, from flattering to strict.</p><div id="ev">Loading…</div></div>
   <div class="card"><h2>Outcome mix</h2><p class="hint">Each idea placed by how far it has moved from its entry toward its target (or toward its stop-loss).</p><div id="mix"></div></div>
   <div class="grid2">
     <div class="card"><h2>Each idea: expected range vs actual</h2><p class="hint">Grey track = the expectation, from stop-loss (left) to target (right). Dot = result now (live) or at exit (closed). Thin line = the best and worst it traded since entry.</p><div id="range"></div></div>
@@ -230,6 +233,21 @@ async function livePrices(){
   try{const r=await fetch('api/quotes?s='+encodeURIComponent(syms.join(',')),{cache:'no-store'});if(!r.ok)return;const j=await r.json();
     let ch=false;[...(P.live||[]),...IL].forEach(e=>{const q=j.quotes&&j.quotes[e.sym];if(q&&q.p){e.price_now=q.p;ch=true}});if(ch){build();render();$('#asof').textContent='Live prices · '+new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST'}}catch(e){}
 }
+
+async function evidence(){
+  const el=document.getElementById('ev');
+  try{
+    const [bt,lock]=await Promise.all([fetch('backtest.json',{cache:'no-store'}).then(r=>r.json()),fetch('rule_lock.json',{cache:'no-store'}).then(r=>r.json())]);
+    const g=Object.keys(bt.variants).find(k=>k.startsWith('G.')),a=bt.variants[g]['2011-2019'],b=bt.variants[g]['2020-2026'],n=bt.benchmark;
+    const f=x=>(x>0?'+':'')+x+'%';
+    el.innerHTML=`<div class="evr"><div class="l">1. Back-test on today's index list (flattering)</div><div class="v"><div>${f(a.cagr)} a year<small>2011-19</small></div><div>${f(b.cagr)} a year<small>2020-26</small></div></div></div>
+      <div class="evr"><div class="l">2. Back-test on the index list at each date (stricter)</div><div class="v"><div>about +10% a year<small>2016-19</small></div><div>about +24-29% a year<small>2020-26</small></div></div></div>
+      <div class="evr"><div class="l">NIFTY 500 index, for comparison</div><div class="v"><div>${f(n['2011-2019']['NIFTY 500 (price)'])} a year<small>2011-19</small></div><div>${f(n['2020-2026']['NIFTY 500 (price)'])} a year<small>2020-26</small></div></div></div>
+      <p class="evnote"><b>Year by year (view 2, 2016-2026):</b> the rule beat the NIFTY 50 in 7 of 11 years. It lost money in 2016, 2018 and 2025, and its worst year (2018) was 24 points behind the index. Falls of 30-40% have happened (${b.maxdd}% in 2020-26). Even view 2 is slightly flattering, because some past index members have no price data. Back-tests are not a promise.</p>
+      <p class="evnote"><b>Rule fixed:</b> top ${lock.rule.entry_rank} in, below #${lock.rule.exit_rank} out, ${lock.rule.medium_stop_atr}x ATR stop, minimum turnover Rs ${lock.rule.min_turnover_cr} crore a day. Fingerprint of the ranking code: <span class="evfp">${lock.momentum_score_sha256.slice(0,12)}</span>. A test fails if it changes without a visible re-issue.</p>`;
+  }catch(e){el.textContent='Evidence could not be loaded. Reload to try again.'}
+}
+evidence();
 (async()=>{
   try{const r=await fetch('picks.json',{cache:'no-store'});if(!r.ok)throw 0;P=await r.json()}catch(e){$('#asof').textContent='Could not load ideas. Reload to try again.';return}
   $('#asof').textContent='Data as of '+(P.updated_ist||P.asof||'');
