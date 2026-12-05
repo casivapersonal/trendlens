@@ -1,0 +1,10 @@
+{
+ "rule": {
+  "entry_rank": 20,
+  "exit_rank": 50,
+  "min_turnover_cr": 10,
+  "min_price": 50,
+  "medium_stop_atr": 6
+ },
+ "momentum_score_sha256": "8a27658d1f8aa284f1fbe5acae1c57d7c62a2fef9c13530de5e4bf02dc67222e"
+}
