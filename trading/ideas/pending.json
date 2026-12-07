@@ -1,29 +1,164 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "queue": [
   {
-   "id": "ITCHOTELS-2026-12-04-s",
-   "sym": "ITCHOTELS",
-   "name": "ITC Hotels Limited",
+   "id": "ANTHEM-2026-12-07-m",
+   "sym": "ANTHEM",
+   "name": "Anthem Biosciences Limited",
+   "view": "Bullish view",
+   "term": "medium",
+   "entry_date": "2026-12-07",
+   "entry_time": "after close",
+   "entry_price": 1101.6,
+   "entry_rank": 19,
+   "mom_pct": 74.6,
+   "fill_rule": "next_open",
+   "breakout_level": null,
+   "stop_rule": "touch",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 1088.6,
+   "entry_hi": 1114.6,
+   "stop": 906.45,
+   "target": 1491.85,
+   "days": 60,
+   "r": 2.0,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "momentum rank #19",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "RSI 81: stretched"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 15.06,
+       "chg_1m_pct": -0.9
+      },
+      "usd_inr": {
+       "last": 92.71,
+       "chg_1m_pct": -1.8
+      },
+      "brent": {
+       "last": 92.24,
+       "chg_1m_pct": -6.2
+      },
+      "sp500": {
+       "last": 7297.07,
+       "chg_1m_pct": -5.1
+      },
+      "us10y": {
+       "last": 5.02,
+       "chg_1m_pct": 2.6
+      },
+      "nifty": {
+       "last": 25921.2,
+       "chg_1m_pct": 8.2
+      }
+     }
+    },
+    "time_machine": null,
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 2,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "momentum rank #19 in the NIFTY 500 (the original entry rule: top 20)"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 81"
+      ]
+     },
+     "fundamentals": {
+      "stance": "mixed",
+      "points": [
+       "P/E 101.8x on the live price",
+       "2.0x the sector median P/E of 50x",
+       "ROE 20%",
+       "earnings growth 22%",
+       "revenue growth 8%",
+       "debt/equity 0.0"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": []
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "momentum rank #19 (the back-tested rule)"
+    ],
+    "against": [],
+    "noted": [],
+    "sector": "Biotechnology",
+    "memo": "POST ANTHEM (medium term, conviction Low). Case: momentum rank #19 (the back-tested rule).",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "ACE-2026-12-07-s",
+   "sym": "ACE",
+   "name": "Action Construction Equipment Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-04",
+   "entry_date": "2026-12-07",
    "entry_time": "after close",
-   "entry_price": 198.64,
-   "entry_rank": 250,
-   "mom_pct": -3.6,
+   "entry_price": 1343.3,
+   "entry_rank": 75,
+   "mom_pct": 38.1,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 196.1,
-   "entry_hi": 200.25,
-   "stop": 189.15,
-   "target": 222.45,
+   "entry_lo": 1327.35,
+   "entry_hi": 1353.25,
+   "stop": 1283.45,
+   "target": 1492.9,
    "days": 15,
    "r": 2.5,
-   "status": "watch",
+   "status": "scheduled for open",
    "entry_state": "triggered: price is inside the entry range",
    "risk": {
     "verdict": "PASS",
@@ -45,49 +180,49 @@
      "data": {
       "india_vix": {
        "last": 15.06,
-       "chg_1m_pct": -4.2
+       "chg_1m_pct": -0.9
       },
       "usd_inr": {
-       "last": 92.97,
-       "chg_1m_pct": -1.6
+       "last": 92.71,
+       "chg_1m_pct": -1.8
       },
       "brent": {
-       "last": 90.87,
-       "chg_1m_pct": -4.0
+       "last": 92.24,
+       "chg_1m_pct": -6.2
       },
       "sp500": {
-       "last": 7405.98,
-       "chg_1m_pct": -2.2
+       "last": 7297.07,
+       "chg_1m_pct": -5.1
       },
       "us10y": {
-       "last": 5.08,
-       "chg_1m_pct": 2.5
+       "last": 5.02,
+       "chg_1m_pct": 2.6
       },
       "nifty": {
-       "last": 25698.9,
-       "chg_1m_pct": 7.9
+       "last": 25921.2,
+       "chg_1m_pct": 8.2
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 15.3,
-      "stop": 57.0,
-      "open": 27.7
+      "target": 19.8,
+      "stop": 63.7,
+      "open": 16.5
      },
      "baseline": {
-      "target": 14.2,
-      "stop": 56.2,
-      "open": 29.5
+      "target": 19.4,
+      "stop": 63.1,
+      "open": 17.5
      },
-     "edge_vs_baseline": 0.02,
+     "edge_vs_baseline": 0.004,
      "past": {
-      "sessions": 189,
-      "target": 32,
-      "stop": 88,
-      "neither": 69
+      "sessions": 227,
+      "target": 34,
+      "stop": 157,
+      "neither": 36
      },
-     "verdict": "close to a coin flip",
+     "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
     },
     "proof": {
@@ -101,7 +236,7 @@
    },
    "judge": {
     "verdict": "APPROVE",
-    "score": 9,
+    "score": 8,
     "rules": [
      {
       "points": 2,
@@ -132,6 +267,10 @@
       "rule": "within 10% of the 52-week high"
      },
      {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     },
+     {
       "points": 1,
       "rule": "fundamentals supportive"
      }
@@ -149,19 +288,19 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 73",
-       "15% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
+       "RSI 72",
+       "15% rise in 10 sessions, then a 4-session pause within 1.4x ATR"
       ]
      },
      "fundamentals": {
       "stance": "supportive",
       "points": [
-       "P/E 44.3x on the live price",
-       "1.1x the sector median P/E of 40x",
-       "ROE 8%",
-       "earnings growth 50%",
-       "revenue growth 26%",
-       "debt/equity 0.0"
+       "P/E 31.3x on the live price",
+       "1.0x the industry median P/E of 31x",
+       "ROE 25%",
+       "earnings growth 82%",
+       "revenue growth 19%",
+       "debt/equity 0.1"
       ]
      },
      "news": {
@@ -169,50 +308,46 @@
       "points": []
      }
     },
-    "news": [
-     "ITC Limited declares no encumbrance on ITC Hotels shares in FY26 - scanx.trade",
-     "ITC Hotels Chairman Outlines Growth Vision - https://safariindia.com/",
-     "ITC Hotels Faces a New Chapter After BAT's Exit - Kalkine India"
-    ]
+    "news": []
    },
    "ceo": {
-    "decision": "DECLINE",
+    "decision": "POST",
     "conviction": "Medium",
     "for": [
-     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
     ],
-    "against": [
-     "sector limit: already 7 live ideas in Consumer Cyclical"
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
     ],
-    "noted": [],
-    "sector": "Resorts & Casinos",
-    "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical.",
+    "sector": "Farm & Heavy Construction Machinery",
+    "memo": "POST ACE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   },
   {
-   "id": "EIHOTEL-2026-12-04-s",
-   "sym": "EIHOTEL",
-   "name": "EIH Limited",
+   "id": "HAL-2026-12-07-s",
+   "sym": "HAL",
+   "name": "Hindustan Aeronautics Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-04",
+   "entry_date": "2026-12-07",
    "entry_time": "after close",
-   "entry_price": 351.25,
-   "entry_rank": 270,
-   "mom_pct": -5.9,
+   "entry_price": 5445.0,
+   "entry_rank": 113,
+   "mom_pct": 21.8,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 346.55,
-   "entry_hi": 354.2,
-   "stop": 333.55,
-   "target": 395.55,
+   "entry_lo": 5396.25,
+   "entry_hi": 5475.5,
+   "stop": 5262.1,
+   "target": 5902.2,
    "days": 15,
    "r": 2.5,
-   "status": "watch",
+   "status": "scheduled for open",
    "entry_state": "triggered: price is inside the entry range",
    "risk": {
     "verdict": "PASS",
@@ -221,7 +356,9 @@
    "review": {
     "bull": [
      "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
      "MACD above signal",
+     "within 10% of the 52-week high",
      "fundamentals supportive"
     ],
     "bear": [],
@@ -232,47 +369,47 @@
      "data": {
       "india_vix": {
        "last": 15.06,
-       "chg_1m_pct": -4.2
+       "chg_1m_pct": -0.9
       },
       "usd_inr": {
-       "last": 92.97,
-       "chg_1m_pct": -1.6
+       "last": 92.71,
+       "chg_1m_pct": -1.8
       },
       "brent": {
-       "last": 90.87,
-       "chg_1m_pct": -4.0
+       "last": 92.24,
+       "chg_1m_pct": -6.2
       },
       "sp500": {
-       "last": 7405.98,
-       "chg_1m_pct": -2.2
+       "last": 7297.07,
+       "chg_1m_pct": -5.1
       },
       "us10y": {
-       "last": 5.08,
-       "chg_1m_pct": 2.5
+       "last": 5.02,
+       "chg_1m_pct": 2.6
       },
       "nifty": {
-       "last": 25698.9,
-       "chg_1m_pct": 7.9
+       "last": 25921.2,
+       "chg_1m_pct": 8.2
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 16.6,
-      "stop": 54.8,
-      "open": 28.7
+      "target": 20.8,
+      "stop": 65.0,
+      "open": 14.2
      },
      "baseline": {
-      "target": 13.7,
-      "stop": 56.2,
-      "open": 30.1
+      "target": 24.7,
+      "stop": 60.9,
+      "open": 14.4
      },
-     "edge_vs_baseline": 0.087,
+     "edge_vs_baseline": -0.138,
      "past": {
-      "sessions": 229,
-      "target": 23,
-      "stop": 128,
-      "neither": 78
+      "sessions": 227,
+      "target": 52,
+      "stop": 135,
+      "neither": 40
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -288,7 +425,7 @@
    },
    "judge": {
     "verdict": "APPROVE",
-    "score": 6,
+    "score": 8,
     "rules": [
      {
       "points": 2,
@@ -304,11 +441,19 @@
      },
      {
       "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
       "rule": "MACD above signal"
      },
      {
       "points": 1,
       "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
      },
      {
       "points": -1,
@@ -332,19 +477,19 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 67",
-       "15% rise in 10 sessions, then a 3-session pause within 1.1x ATR"
+       "RSI 72",
+       "16% rise in 10 sessions, then a 3-session pause within 0.9x ATR"
       ]
      },
      "fundamentals": {
       "stance": "supportive",
       "points": [
-       "P/E 29.9x on the live price",
-       "0.7x the sector median P/E of 40x",
-       "ROE 15%",
-       "earnings growth 20%",
-       "revenue growth 16%",
-       "debt/equity 0.1"
+       "P/E 37.9x on the live price",
+       "0.8x the industry median P/E of 48x",
+       "ROE 24%",
+       "earnings growth 16%",
+       "revenue growth 15%",
+       "debt/equity 0.0"
       ]
      },
      "news": {
@@ -352,48 +497,51 @@
       "points": []
      }
     },
-    "news": []
+    "news": [
+     "Hindustan Aeronautics transfers two general managers finance on Dec 4 - scanx.trade",
+     "Nomura sees private capex revival in 2027, picks HAL, BEL and GE Vernova T&D; raises HAL target price... - Mon",
+     "HAL shares glimpses of Utility Helicopter UH-M, aircraft undergoes flight trials for Indian Navy - The Economi",
+     "HAL, BEL and Mazagon dock make SIPRI's global top 100 as World arms revenue hits a record $766 billion - Busin"
+    ]
    },
    "ceo": {
-    "decision": "DECLINE",
-    "conviction": "Low",
+    "decision": "POST",
+    "conviction": "Medium",
     "for": [
-     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; -1 Time Machine: past sessions lost money after charges: unfavourable"
+     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
     ],
-    "against": [
-     "sector limit: already 7 live ideas in Consumer Cyclical"
-    ],
+    "against": [],
     "noted": [
      "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
     ],
-    "sector": "Lodging",
-    "memo": "DECLINE EIHOTEL (short term, conviction Low). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "sector": "Aerospace & Defense",
+    "memo": "POST HAL (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   },
   {
-   "id": "POLICYBZR-2026-12-04-s",
-   "sym": "POLICYBZR",
-   "name": "PB Fintech Limited",
+   "id": "BEML-2026-12-07-s",
+   "sym": "BEML",
+   "name": "BEML Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-04",
+   "entry_date": "2026-12-07",
    "entry_time": "after close",
-   "entry_price": 1206.9,
-   "entry_rank": 376,
-   "mom_pct": -31.7,
+   "entry_price": 2435.4,
+   "entry_rank": 116,
+   "mom_pct": 31.0,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 1185.25,
-   "entry_hi": 1220.4,
-   "stop": 1125.75,
-   "target": 1409.75,
+   "entry_lo": 2397.35,
+   "entry_hi": 2459.2,
+   "stop": 2292.65,
+   "target": 2792.3,
    "days": 15,
    "r": 2.5,
-   "status": "watch",
+   "status": "scheduled for open",
    "entry_state": "triggered: price is inside the entry range",
    "risk": {
     "verdict": "PASS",
@@ -402,60 +550,59 @@
    "review": {
     "bull": [
      "fresh daily setup: bull_flag",
-     "MACD above signal"
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
     ],
-    "bear": [
-     "below the 200-day average",
-     "volatile (daily ATR 4.5%)"
-    ],
-    "lean": "balanced",
+    "bear": [],
+    "lean": "bull",
     "economic": {
      "stance": "calm",
      "reasons": [],
      "data": {
       "india_vix": {
        "last": 15.06,
-       "chg_1m_pct": -4.2
+       "chg_1m_pct": -0.9
       },
       "usd_inr": {
-       "last": 92.97,
-       "chg_1m_pct": -1.6
+       "last": 92.71,
+       "chg_1m_pct": -1.8
       },
       "brent": {
-       "last": 90.87,
-       "chg_1m_pct": -4.0
+       "last": 92.24,
+       "chg_1m_pct": -6.2
       },
       "sp500": {
-       "last": 7405.98,
-       "chg_1m_pct": -2.2
+       "last": 7297.07,
+       "chg_1m_pct": -5.1
       },
       "us10y": {
-       "last": 5.08,
-       "chg_1m_pct": 2.5
+       "last": 5.02,
+       "chg_1m_pct": 2.6
       },
       "nifty": {
-       "last": 25698.9,
-       "chg_1m_pct": 7.9
+       "last": 25921.2,
+       "chg_1m_pct": 8.2
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 11.7,
-      "stop": 48.2,
-      "open": 40.1
+      "target": 16.4,
+      "stop": 56.8,
+      "open": 26.9
      },
      "baseline": {
-      "target": 11.3,
-      "stop": 50.2,
-      "open": 38.5
+      "target": 18.2,
+      "stop": 56.4,
+      "open": 25.4
      },
-     "edge_vs_baseline": 0.03,
+     "edge_vs_baseline": -0.049,
      "past": {
-      "sessions": 228,
-      "target": 7,
-      "stop": 104,
-      "neither": 117
+      "sessions": 227,
+      "target": 37,
+      "stop": 133,
+      "neither": 57
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -470,166 +617,8 @@
     "decision_needed": "approve, reject or leave on watch"
    },
    "judge": {
-    "verdict": "WATCH",
-    "score": 4,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "neutral",
-      "points": [
-       "price above 50-day average",
-       "price below 200-day average",
-       "RSI 63",
-       "20% rise in 10 sessions, then a 6-session pause within 1.3x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 69.7x on the live price",
-       "3.7x the sector median P/E of 19x",
-       "ROE 11%",
-       "earnings growth 43%",
-       "revenue growth 35%",
-       "debt/equity 0.1"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": []
-   }
-  },
-  {
-   "id": "ABREL-2026-12-04-s",
-   "sym": "ABREL",
-   "name": "Aditya Birla Real Estate Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-04",
-   "entry_time": "after close",
-   "entry_price": 1298.1,
-   "entry_rank": 379,
-   "mom_pct": -25.0,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1279.25,
-   "entry_hi": 1309.85,
-   "stop": 1227.45,
-   "target": 1474.7,
-   "days": 15,
-   "r": 2.5,
-   "status": "watch",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "MACD above signal"
-    ],
-    "bear": [
-     "fundamentals concerning"
-    ],
-    "lean": "balanced",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 15.06,
-       "chg_1m_pct": -4.2
-      },
-      "usd_inr": {
-       "last": 92.97,
-       "chg_1m_pct": -1.6
-      },
-      "brent": {
-       "last": 90.87,
-       "chg_1m_pct": -4.0
-      },
-      "sp500": {
-       "last": 7405.98,
-       "chg_1m_pct": -2.2
-      },
-      "us10y": {
-       "last": 5.08,
-       "chg_1m_pct": 2.5
-      },
-      "nifty": {
-       "last": 25698.9,
-       "chg_1m_pct": 7.9
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 16.0,
-      "stop": 62.1,
-      "open": 21.9
-     },
-     "baseline": {
-      "target": 17.4,
-      "stop": 61.1,
-      "open": 21.5
-     },
-     "edge_vs_baseline": -0.045,
-     "past": {
-      "sessions": 229,
-      "target": 48,
-      "stop": 153,
-      "neither": 28
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "WATCH",
-    "score": 4,
+    "verdict": "APPROVE",
+    "score": 7,
     "rules": [
      {
       "points": 2,
@@ -645,6 +634,10 @@
      },
      {
       "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
       "rule": "MACD above signal"
      },
      {
@@ -652,12 +645,12 @@
       "rule": "RSI in the 50-75 trend zone"
      },
      {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
      },
      {
       "points": -1,
-      "rule": "fundamentals concerning"
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
      }
     ],
     "rejected_because": [],
@@ -673,17 +666,19 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 65",
-       "18% rise in 10 sessions, then a 6-session pause within 1.5x ATR"
+       "RSI 73",
+       "15% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
       ]
      },
      "fundamentals": {
-      "stance": "concerning",
+      "stance": "mixed",
       "points": [
-       "loss-making over the last 12 months",
-       "ROE -3%",
-       "revenue growth 743% (low-base effect, not scored)",
-       "debt/equity 0.8"
+       "P/E 35.0x on the live price",
+       "1.0x the industry median P/E of 34x",
+       "ROE 6%",
+       "earnings growth -31%",
+       "revenue growth 42%",
+       "debt/equity 0.2"
       ]
      },
      "news": {
@@ -691,7 +686,25 @@
       "points": []
      }
     },
-    "news": []
+    "news": [
+     "BEML Limited (BEML/INR) Earnings Date, Reports and Estimates - Traders Union",
+     "Govt extends additional charge of Director (Finance) to BEML CMD Shantanu Roy - PSU Watch",
+     "BEML begins Prototype Train Manufacturing for Chennai Metro Phase 2 Project - Metro Rail Today"
+    ]
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Conglomerates",
+    "memo": "POST BEML (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
    }
   }
  ],
@@ -3119,6 +3132,235 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "results": [
+    {
+     "sym": "ACE",
+     "verdict": "APPROVE",
+     "score": 8,
+     "why": []
+    },
+    {
+     "sym": "BEML",
+     "verdict": "APPROVE",
+     "score": 7,
+     "why": []
+    },
+    {
+     "sym": "HAL",
+     "verdict": "APPROVE",
+     "score": 8,
+     "why": []
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "APPROVE",
+     "score": 2,
+     "why": []
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GESHIP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FEDERALBNK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -3949,6 +4191,42 @@
    "decision": "DECLINE",
    "conviction": "Low",
    "memo": "DECLINE EIHOTEL (short term, conviction Low). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)."
+  },
+  {
+   "date": "2026-12-07",
+   "time": "05:10 PM",
+   "sym": "ANTHEM",
+   "id": "ANTHEM-2026-12-07-m",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST ANTHEM (medium term, conviction Low). Case: momentum rank #19 (the back-tested rule). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-07",
+   "time": "05:10 PM",
+   "sym": "ACE",
+   "id": "ACE-2026-12-07-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Medium",
+   "memo": "POST ACE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-07",
+   "time": "05:10 PM",
+   "sym": "HAL",
+   "id": "HAL-2026-12-07-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Medium",
+   "memo": "POST HAL (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-07",
+   "time": "05:10 PM",
+   "sym": "BEML",
+   "id": "BEML-2026-12-07-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST BEML (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
   }
  ],
  "open_log": [
