@@ -1,6 +1,534 @@
 {
- "asof": "2026-12-07",
- "queue": [],
+ "asof": "2026-12-08",
+ "queue": [
+  {
+   "id": "NAVINFLUOR-2026-12-08-m",
+   "sym": "NAVINFLUOR",
+   "name": "Navin Fluorine International Limited",
+   "view": "Bullish view",
+   "term": "medium",
+   "entry_date": "2026-12-08",
+   "entry_time": "after close",
+   "entry_price": 11410.0,
+   "entry_rank": 16,
+   "mom_pct": 99.4,
+   "fill_rule": "next_open",
+   "breakout_level": null,
+   "stop_rule": "touch",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 11277.55,
+   "entry_hi": 11542.45,
+   "stop": 9422.95,
+   "target": 15384.15,
+   "days": 60,
+   "r": 2.0,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "momentum rank #16",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [
+     "RSI 76: stretched"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.43,
+       "chg_1m_pct": -7.4
+      },
+      "usd_inr": {
+       "last": 92.53,
+       "chg_1m_pct": -1.5
+      },
+      "brent": {
+       "last": 90.65,
+       "chg_1m_pct": -7.8
+      },
+      "sp500": {
+       "last": 7222.54,
+       "chg_1m_pct": -1.8
+      },
+      "us10y": {
+       "last": 5.0,
+       "chg_1m_pct": 3.5
+      },
+      "nifty": {
+       "last": 25935.35,
+       "chg_1m_pct": 5.7
+      }
+     }
+    },
+    "time_machine": null,
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 3,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "momentum rank #16 in the NIFTY 500 (the original entry rule: top 20)"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 76"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 64.3x on the live price",
+       "2.1x the sector median P/E of 31x",
+       "ROE 23%",
+       "earnings growth 81%",
+       "revenue growth 57%",
+       "debt/equity 0.3"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Navin Fluorine Board to Consider Equity Share Split on Dec 11 - scanx.trade"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Low",
+    "for": [
+     "momentum rank #16 (the back-tested rule)"
+    ],
+    "against": [
+     "an idea on this stock was closed today; no re-entry the same day"
+    ],
+    "noted": [],
+    "sector": "Chemicals",
+    "memo": "DECLINE NAVINFLUOR (medium term, conviction Low). Reasons against: an idea on this stock was closed today; no re-entry the same day.",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "ITCHOTELS-2026-12-08-s",
+   "sym": "ITCHOTELS",
+   "name": "ITC Hotels Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-08",
+   "entry_time": "after close",
+   "entry_price": 198.58,
+   "entry_rank": 268,
+   "mom_pct": -5.5,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 196.05,
+   "entry_hi": 200.15,
+   "stop": 189.15,
+   "target": 222.2,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.43,
+       "chg_1m_pct": -7.4
+      },
+      "usd_inr": {
+       "last": 92.53,
+       "chg_1m_pct": -1.5
+      },
+      "brent": {
+       "last": 90.65,
+       "chg_1m_pct": -7.8
+      },
+      "sp500": {
+       "last": 7222.54,
+       "chg_1m_pct": -1.8
+      },
+      "us10y": {
+       "last": 5.0,
+       "chg_1m_pct": 3.5
+      },
+      "nifty": {
+       "last": 25935.35,
+       "chg_1m_pct": 5.7
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 15.3,
+      "stop": 57.4,
+      "open": 27.3
+     },
+     "baseline": {
+      "target": 15.4,
+      "stop": 53.8,
+      "open": 30.9
+     },
+     "edge_vs_baseline": -0.039,
+     "past": {
+      "sessions": 191,
+      "target": 32,
+      "stop": 88,
+      "neither": 71
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 9,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 71",
+       "15% rise in 10 sessions, then a 5-session pause within 1.5x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 44.1x on the live price",
+       "1.1x the sector median P/E of 41x",
+       "ROE 8%",
+       "earnings growth 50%",
+       "revenue growth 26%",
+       "debt/equity 0.0"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "ITC Hotels Chairman Outlines Growth Vision - https://safariindia.com/"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Medium",
+    "for": [
+     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [
+     "sector limit: already 7 live ideas in Consumer Cyclical"
+    ],
+    "noted": [],
+    "sector": "Resorts & Casinos",
+    "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical.",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "ANGELONE-2026-12-08-s",
+   "sym": "ANGELONE",
+   "name": "Angel One Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-08",
+   "entry_time": "after close",
+   "entry_price": 388.35,
+   "entry_rank": 76,
+   "mom_pct": 43.9,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 381.85,
+   "entry_hi": 392.4,
+   "stop": 364.0,
+   "target": 449.25,
+   "days": 15,
+   "r": 2.5,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [
+     "volatile (daily ATR 4.2%)"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.43,
+       "chg_1m_pct": -7.4
+      },
+      "usd_inr": {
+       "last": 92.53,
+       "chg_1m_pct": -1.5
+      },
+      "brent": {
+       "last": 90.65,
+       "chg_1m_pct": -7.8
+      },
+      "sp500": {
+       "last": 7222.54,
+       "chg_1m_pct": -1.8
+      },
+      "us10y": {
+       "last": 5.0,
+       "chg_1m_pct": 3.5
+      },
+      "nifty": {
+       "last": 25935.35,
+       "chg_1m_pct": 5.7
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 13.4,
+      "stop": 56.5,
+      "open": 30.1
+     },
+     "baseline": {
+      "target": 14.3,
+      "stop": 54.4,
+      "open": 31.2
+     },
+     "edge_vs_baseline": -0.044,
+     "past": {
+      "sessions": 228,
+      "target": 34,
+      "stop": 134,
+      "neither": 60
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 8,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 70",
+       "16% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 31.8x on the live price",
+       "1.0x the industry median P/E of 32x",
+       "ROE 18%",
+       "earnings growth 57%",
+       "revenue growth 15%",
+       "debt/equity 1.1"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Angel One schedules analyst and investor meetings for Dec 2026 - scanx.trade",
+     "Angel One orders rise 25% YoY to 146.88 Mn in November 2026 - scanx.trade",
+     "Angel One ANGELONE December 2026 Investor Meetings Schedule - Kalkine India",
+     "Angel One ANGELONE December 2026 Analyst Investor Meet Schedule - Kalkine India"
+    ]
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Medium",
+    "for": [
+     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Capital Markets",
+    "memo": "POST ANGELONE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  }
+ ],
  "log": [
   {
    "date": "2026-11-20",
@@ -2654,6 +3182,229 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "results": [
+    {
+     "sym": "ANGELONE",
+     "verdict": "APPROVE",
+     "score": 8,
+     "why": []
+    },
+    {
+     "sym": "ITCHOTELS",
+     "verdict": "APPROVE",
+     "score": 9,
+     "why": []
+    },
+    {
+     "sym": "NAVINFLUOR",
+     "verdict": "APPROVE",
+     "score": 3,
+     "why": []
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RADICO",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FEDERALBNK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 5,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage III) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -3520,6 +4271,33 @@
    "decision": "POST AT OPEN",
    "conviction": "Low",
    "memo": "POST BEML (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:08 PM",
+   "sym": "NAVINFLUOR",
+   "id": "NAVINFLUOR-2026-12-08-m",
+   "decision": "DECLINE",
+   "conviction": "Low",
+   "memo": "DECLINE NAVINFLUOR (medium term, conviction Low). Reasons against: an idea on this stock was closed today; no re-entry the same day."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:08 PM",
+   "sym": "ITCHOTELS",
+   "id": "ITCHOTELS-2026-12-08-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical."
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:08 PM",
+   "sym": "ANGELONE",
+   "id": "ANGELONE-2026-12-08-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Medium",
+   "memo": "POST ANGELONE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
   }
  ],
  "open_log": [
