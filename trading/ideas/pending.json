@@ -331,202 +331,6 @@
     "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical.",
     "by": "CEO (coded rules)"
    }
-  },
-  {
-   "id": "ANGELONE-2026-12-08-s",
-   "sym": "ANGELONE",
-   "name": "Angel One Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-08",
-   "entry_time": "after close",
-   "entry_price": 388.35,
-   "entry_rank": 76,
-   "mom_pct": 43.9,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 381.85,
-   "entry_hi": 392.4,
-   "stop": 364.0,
-   "target": 449.25,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [
-     "volatile (daily ATR 4.2%)"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.43,
-       "chg_1m_pct": -7.4
-      },
-      "usd_inr": {
-       "last": 92.53,
-       "chg_1m_pct": -1.5
-      },
-      "brent": {
-       "last": 90.65,
-       "chg_1m_pct": -7.8
-      },
-      "sp500": {
-       "last": 7222.54,
-       "chg_1m_pct": -1.8
-      },
-      "us10y": {
-       "last": 5.0,
-       "chg_1m_pct": 3.5
-      },
-      "nifty": {
-       "last": 25935.35,
-       "chg_1m_pct": 5.7
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 13.4,
-      "stop": 56.5,
-      "open": 30.1
-     },
-     "baseline": {
-      "target": 14.3,
-      "stop": 54.4,
-      "open": 31.2
-     },
-     "edge_vs_baseline": -0.044,
-     "past": {
-      "sessions": 228,
-      "target": 34,
-      "stop": 134,
-      "neither": 60
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 8,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 70",
-       "16% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 31.8x on the live price",
-       "1.0x the industry median P/E of 32x",
-       "ROE 18%",
-       "earnings growth 57%",
-       "revenue growth 15%",
-       "debt/equity 1.1"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Angel One schedules analyst and investor meetings for Dec 2026 - scanx.trade",
-     "Angel One orders rise 25% YoY to 146.88 Mn in November 2026 - scanx.trade",
-     "Angel One ANGELONE December 2026 Investor Meetings Schedule - Kalkine India",
-     "Angel One ANGELONE December 2026 Analyst Investor Meet Schedule - Kalkine India"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Medium",
-    "for": [
-     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Capital Markets",
-    "memo": "POST ANGELONE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
   }
  ],
  "log": [
@@ -4804,6 +4608,20 @@
    "open": 2504.699951171875,
    "decision": "NOT POSTED",
    "memo": "BEML not posted: the price at 09:30 was 2504.70, above the entry range 2397.35-2459.20."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:35",
+   "sym": "ANGELONE",
+   "id": "ANGELONE-2026-12-08-s",
+   "term": "short",
+   "range": [
+    381.85,
+    392.4
+   ],
+   "open": 398.1000061035156,
+   "decision": "NOT POSTED",
+   "memo": "ANGELONE not posted: the price at 09:30 was 398.10, above the entry range 381.85-392.40."
   }
  ]
 }
