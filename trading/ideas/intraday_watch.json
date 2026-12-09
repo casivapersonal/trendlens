@@ -1,24 +1,24 @@
 {
- "built": "2026-12-08T17:08+05:30",
- "last_close": "2026-12-08",
- "for": "2026-12-09",
+ "built": "2026-12-09T17:43+05:30",
+ "last_close": "2026-12-09",
+ "for": "2026-12-10",
  "stocks": {
-  "BANKINDIA": {
-   "close": 176.07,
-   "date": "2026-12-08",
-   "atr": 6.0729,
-   "sma50": 144.44,
-   "ret5": 0.0658,
-   "ext50": 0.219,
+  "BIOCON": {
+   "close": 394.45,
+   "date": "2026-12-09",
+   "atr": 9.5929,
+   "sma50": 359.82,
+   "ret5": 0.0799,
+   "ext50": 0.0962,
    "bo20": true,
-   "value_cr": 256.4,
+   "value_cr": 109.2,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 178.7,
-   "trigger_hi": 190.15,
-   "stop_dist": 6.07,
-   "target_dist": 12.15,
+   "trigger_lo": 400.35,
+   "trigger_hi": 426.0,
+   "stop_dist": 9.59,
+   "target_dist": 19.19,
    "judge": {
     "score": 1,
     "rules": [
@@ -32,51 +32,22 @@
     "by": "coded intraday judge"
    }
   },
-  "BHARATFORG": {
-   "close": 1967.2,
-   "date": "2026-12-08",
-   "atr": 60.9429,
-   "sma50": 1801.84,
-   "ret5": 0.081,
-   "ext50": 0.0918,
+  "ETERNAL": {
+   "close": 402.35,
+   "date": "2026-12-09",
+   "atr": 11.0643,
+   "sma50": 346.62,
+   "ret5": 0.077,
+   "ext50": 0.1608,
    "bo20": true,
-   "value_cr": 336.6,
+   "value_cr": 863.4,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 1996.7,
-   "trigger_hi": 2124.6,
-   "stop_dist": 60.94,
-   "target_dist": 121.89,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "DATAPATTNS": {
-   "close": 4812.0,
-   "date": "2026-12-08",
-   "atr": 179.1142,
-   "sma50": 4152.37,
-   "ret5": 0.0887,
-   "ext50": 0.1589,
-   "bo20": true,
-   "value_cr": 438.8,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 4884.2,
-   "trigger_hi": 5196.95,
-   "stop_dist": 179.11,
-   "target_dist": 358.23,
+   "trigger_lo": 408.4,
+   "trigger_hi": 434.55,
+   "stop_dist": 11.06,
+   "target_dist": 22.13,
    "judge": {
     "score": 1,
     "rules": [
@@ -91,28 +62,202 @@
    }
   },
   "FORCEMOT": {
-   "close": 24190.0,
-   "date": "2026-12-08",
-   "atr": 837.0,
-   "sma50": 18696.68,
-   "ret5": 0.1199,
-   "ext50": 0.2938,
-   "bo20": true,
-   "value_cr": 251.8,
+   "close": 24070.0,
+   "date": "2026-12-09",
+   "atr": 866.5714,
+   "sma50": 18835.24,
+   "ret5": 0.0592,
+   "ext50": 0.2779,
+   "bo20": false,
+   "value_cr": 264.3,
    "why": [
-    "29% above its 50-day average",
+    "28% above its 50-day average"
+   ],
+   "trigger_lo": 24431.05,
+   "trigger_hi": 25995.6,
+   "stop_dist": 866.57,
+   "target_dist": 1733.14,
+   "judge": {
+    "score": 2,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "28% above the 50-day average (strongest back-tested condition)"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "HCLTECH": {
+   "close": 1604.6,
+   "date": "2026-12-09",
+   "atr": 52.1714,
+   "sma50": 1367.7,
+   "ret5": 0.1503,
+   "ext50": 0.1732,
+   "bo20": true,
+   "value_cr": 541.5,
+   "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 24552.85,
-   "trigger_hi": 26125.2,
-   "stop_dist": 837.0,
-   "target_dist": 1674.0,
+   "trigger_lo": 1628.65,
+   "trigger_hi": 1732.95,
+   "stop_dist": 52.17,
+   "target_dist": 104.34,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "KPITTECH": {
+   "close": 588.0,
+   "date": "2026-12-09",
+   "atr": 19.5214,
+   "sma50": 525.1,
+   "ret5": 0.1406,
+   "ext50": 0.1198,
+   "bo20": true,
+   "value_cr": 115.2,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 596.8,
+   "trigger_hi": 635.05,
+   "stop_dist": 19.52,
+   "target_dist": 39.04,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "MAHABANK": {
+   "close": 105.7,
+   "date": "2026-12-09",
+   "atr": 3.79,
+   "sma50": 87.57,
+   "ret5": 0.0612,
+   "ext50": 0.207,
+   "bo20": true,
+   "value_cr": 246.6,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 107.3,
+   "trigger_hi": 114.15,
+   "stop_dist": 3.79,
+   "target_dist": 7.58,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "MOTILALOFS": {
+   "close": 1279.5,
+   "date": "2026-12-09",
+   "atr": 40.4,
+   "sma50": 1100.36,
+   "ret5": 0.0498,
+   "ext50": 0.1628,
+   "bo20": true,
+   "value_cr": 201.2,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 1298.7,
+   "trigger_hi": 1381.85,
+   "stop_dist": 40.4,
+   "target_dist": 80.8,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "NAUKRI": {
+   "close": 1300.0,
+   "date": "2026-12-09",
+   "atr": 37.7428,
+   "sma50": 1207.43,
+   "ret5": 0.0929,
+   "ext50": 0.0767,
+   "bo20": true,
+   "value_cr": 156.8,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 1319.5,
+   "trigger_hi": 1404.0,
+   "stop_dist": 37.74,
+   "target_dist": 75.49,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "NAVINFLUOR": {
+   "close": 11508.0,
+   "date": "2026-12-09",
+   "atr": 331.5714,
+   "sma50": 9190.44,
+   "ret5": 0.0548,
+   "ext50": 0.2522,
+   "bo20": true,
+   "value_cr": 259.4,
+   "why": [
+    "25% above its 50-day average",
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 11680.6,
+   "trigger_hi": 12428.65,
+   "stop_dist": 331.57,
+   "target_dist": 663.14,
    "judge": {
     "score": 3,
     "rules": [
      {
       "points": 2,
-      "rule": "29% above the 50-day average (strongest back-tested condition)"
+      "rule": "25% above the 50-day average (strongest back-tested condition)"
      },
      {
       "points": 1,
@@ -124,22 +269,22 @@
     "by": "coded intraday judge"
    }
   },
-  "FORTIS": {
-   "close": 885.8,
-   "date": "2026-12-08",
-   "atr": 26.875,
-   "sma50": 789.44,
-   "ret5": 0.0734,
-   "ext50": 0.1221,
+  "NYKAA": {
+   "close": 381.4,
+   "date": "2026-12-09",
+   "atr": 9.4714,
+   "sma50": 347.62,
+   "ret5": 0.0583,
+   "ext50": 0.0972,
    "bo20": true,
-   "value_cr": 170.3,
+   "value_cr": 182.2,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 899.1,
-   "trigger_hi": 956.65,
-   "stop_dist": 26.88,
-   "target_dist": 53.75,
+   "trigger_lo": 387.1,
+   "trigger_hi": 411.9,
+   "stop_dist": 9.47,
+   "target_dist": 18.94,
    "judge": {
     "score": 1,
     "rules": [
@@ -153,138 +298,22 @@
     "by": "coded intraday judge"
    }
   },
-  "HCLTECH": {
-   "close": 1555.0,
-   "date": "2026-12-08",
-   "atr": 49.6,
-   "sma50": 1360.48,
-   "ret5": 0.0847,
-   "ext50": 0.143,
+  "TATAELXSI": {
+   "close": 4180.0,
+   "date": "2026-12-09",
+   "atr": 155.3786,
+   "sma50": 3658.53,
+   "ret5": 0.09,
+   "ext50": 0.1425,
    "bo20": true,
-   "value_cr": 506.6,
+   "value_cr": 209.8,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 1578.3,
-   "trigger_hi": 1679.4,
-   "stop_dist": 49.6,
-   "target_dist": 99.2,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "HINDUNILVR": {
-   "close": 2253.3,
-   "date": "2026-12-08",
-   "atr": 56.6786,
-   "sma50": 1964.43,
-   "ret5": 0.0355,
-   "ext50": 0.1471,
-   "bo20": true,
-   "value_cr": 476.6,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 2287.1,
-   "trigger_hi": 2433.55,
-   "stop_dist": 56.68,
-   "target_dist": 113.36,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "INFY": {
-   "close": 1228.9,
-   "date": "2026-12-08",
-   "atr": 38.4,
-   "sma50": 1115.21,
-   "ret5": 0.0444,
-   "ext50": 0.1019,
-   "bo20": true,
-   "value_cr": 1284.0,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 1247.35,
-   "trigger_hi": 1327.2,
-   "stop_dist": 38.4,
-   "target_dist": 76.8,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "LTM": {
-   "close": 4546.8,
-   "date": "2026-12-08",
-   "atr": 141.7072,
-   "sma50": 4190.21,
-   "ret5": 0.0416,
-   "ext50": 0.0851,
-   "bo20": true,
-   "value_cr": 175.3,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 4615.0,
-   "trigger_hi": 4910.55,
-   "stop_dist": 141.71,
-   "target_dist": 283.41,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "SRF": {
-   "close": 2722.4,
-   "date": "2026-12-08",
-   "atr": 63.5571,
-   "sma50": 2479.62,
-   "ret5": 0.0518,
-   "ext50": 0.0979,
-   "bo20": true,
-   "value_cr": 79.3,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 2763.25,
-   "trigger_hi": 2940.2,
-   "stop_dist": 63.56,
-   "target_dist": 127.11,
+   "trigger_lo": 4242.7,
+   "trigger_hi": 4514.4,
+   "stop_dist": 155.38,
+   "target_dist": 310.76,
    "judge": {
     "score": 1,
     "rules": [

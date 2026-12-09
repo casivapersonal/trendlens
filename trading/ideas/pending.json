@@ -1,26 +1,26 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "queue": [
   {
-   "id": "ITCHOTELS-2026-12-08-s",
+   "id": "ITCHOTELS-2026-12-09-s",
    "sym": "ITCHOTELS",
    "name": "ITC Hotels Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-08",
+   "entry_date": "2026-12-09",
    "entry_time": "after close",
-   "entry_price": 198.58,
-   "entry_rank": 268,
-   "mom_pct": -5.5,
+   "entry_price": 199.63,
+   "entry_rank": 254,
+   "mom_pct": -3.7,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 196.05,
-   "entry_hi": 200.15,
-   "stop": 189.15,
-   "target": 222.2,
+   "entry_lo": 197.05,
+   "entry_hi": 201.25,
+   "stop": 189.9,
+   "target": 223.9,
    "days": 15,
    "r": 2.5,
    "status": "watch",
@@ -45,47 +45,47 @@
      "data": {
       "india_vix": {
        "last": 14.43,
-       "chg_1m_pct": -7.4
+       "chg_1m_pct": -17.4
       },
       "usd_inr": {
-       "last": 92.53,
+       "last": 92.52,
        "chg_1m_pct": -1.5
       },
       "brent": {
-       "last": 90.65,
-       "chg_1m_pct": -7.8
+       "last": 88.24,
+       "chg_1m_pct": -4.7
       },
       "sp500": {
-       "last": 7222.54,
-       "chg_1m_pct": -1.8
+       "last": 7257.08,
+       "chg_1m_pct": -1.6
       },
       "us10y": {
        "last": 5.0,
-       "chg_1m_pct": 3.5
+       "chg_1m_pct": 3.0
       },
       "nifty": {
-       "last": 25935.35,
-       "chg_1m_pct": 5.7
+       "last": 25963.35,
+       "chg_1m_pct": 3.7
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 15.3,
-      "stop": 57.4,
-      "open": 27.3
+      "target": 14.5,
+      "stop": 56.5,
+      "open": 29.0
      },
      "baseline": {
-      "target": 15.4,
-      "stop": 53.8,
-      "open": 30.9
+      "target": 13.3,
+      "stop": 53.6,
+      "open": 33.1
      },
-     "edge_vs_baseline": -0.039,
+     "edge_vs_baseline": 0.001,
      "past": {
-      "sessions": 191,
+      "sessions": 192,
       "target": 32,
-      "stop": 88,
-      "neither": 71
+      "stop": 85,
+      "neither": 75
      },
      "verdict": "close to a coin flip",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -149,14 +149,14 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 71",
-       "15% rise in 10 sessions, then a 5-session pause within 1.5x ATR"
+       "RSI 72",
+       "15% rise in 10 sessions, then a 6-session pause within 1.4x ATR"
       ]
      },
      "fundamentals": {
       "stance": "supportive",
       "points": [
-       "P/E 44.1x on the live price",
+       "P/E 44.4x on the live price",
        "1.1x the sector median P/E of 41x",
        "ROE 8%",
        "earnings growth 50%",
@@ -3065,6 +3065,233 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "results": [
+    {
+     "sym": "ITCHOTELS",
+     "verdict": "APPROVE",
+     "score": 9,
+     "why": []
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "APARINDS",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GESHIP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AZAD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FEDERALBNK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 5,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage III) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -3958,6 +4185,15 @@
    "decision": "POST AT OPEN",
    "conviction": "Medium",
    "memo": "POST ANGELONE (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-09",
+   "time": "05:43 PM",
+   "sym": "ITCHOTELS",
+   "id": "ITCHOTELS-2026-12-09-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical."
   }
  ],
  "open_log": [
