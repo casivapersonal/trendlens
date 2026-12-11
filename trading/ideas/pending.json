@@ -1,6 +1,368 @@
 {
- "asof": "2026-12-10",
- "queue": [],
+ "asof": "2026-12-11",
+ "queue": [
+  {
+   "id": "BOSCHLTD-2026-12-11-s",
+   "sym": "BOSCHLTD",
+   "name": "Bosch Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-11",
+   "entry_time": "after close",
+   "entry_price": 56900.0,
+   "entry_rank": 34,
+   "mom_pct": 56.2,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 56360.85,
+   "entry_hi": 57236.95,
+   "stop": 54878.2,
+   "target": 61954.45,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [
+     "RSI 77: stretched"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.85,
+       "chg_1m_pct": -15.5
+      },
+      "usd_inr": {
+       "last": 92.42,
+       "chg_1m_pct": -1.4
+      },
+      "brent": {
+       "last": 83.26,
+       "chg_1m_pct": -10.2
+      },
+      "sp500": {
+       "last": 7046.57,
+       "chg_1m_pct": -6.3
+      },
+      "us10y": {
+       "last": 4.93,
+       "chg_1m_pct": -1.1
+      },
+      "nifty": {
+       "last": 25921.8,
+       "chg_1m_pct": 2.6
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 17.1,
+      "stop": 57.9,
+      "open": 25.1
+     },
+     "baseline": {
+      "target": 16.7,
+      "stop": 56.2,
+      "open": 27.1
+     },
+     "edge_vs_baseline": -0.007,
+     "past": {
+      "sessions": 229,
+      "target": 43,
+      "stop": 117,
+      "neither": 69
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 8,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 77",
+       "16% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 60.7x on the live price",
+       "1.6x the industry median P/E of 39x",
+       "ROE 23%",
+       "earnings growth 52%",
+       "revenue growth 60%",
+       "debt/equity 0.0"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": []
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Medium",
+    "for": [
+     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high"
+    ],
+    "against": [
+     "sector limit: already 7 live ideas in Consumer Cyclical",
+     "industry limit: already 4 live ideas in Auto Parts"
+    ],
+    "noted": [],
+    "sector": "Auto Parts",
+    "memo": "DECLINE BOSCHLTD (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical; industry limit: already 4 live ideas in Auto Parts.",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "COHANCE-2026-12-11-s",
+   "sym": "COHANCE",
+   "name": "Cohance Lifesciences Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-11",
+   "entry_time": "after close",
+   "entry_price": 573.15,
+   "entry_rank": 213,
+   "mom_pct": 5.0,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 562.55,
+   "entry_hi": 579.75,
+   "stop": 533.45,
+   "target": 672.4,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "RSI 76: stretched",
+     "volatile (daily ATR 4.6%)",
+     "fundamentals concerning"
+    ],
+    "lean": "balanced",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.85,
+       "chg_1m_pct": -15.5
+      },
+      "usd_inr": {
+       "last": 92.42,
+       "chg_1m_pct": -1.4
+      },
+      "brent": {
+       "last": 83.26,
+       "chg_1m_pct": -10.2
+      },
+      "sp500": {
+       "last": 7046.57,
+       "chg_1m_pct": -6.3
+      },
+      "us10y": {
+       "last": 4.93,
+       "chg_1m_pct": -1.1
+      },
+      "nifty": {
+       "last": 25921.8,
+       "chg_1m_pct": 2.6
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 14.2,
+      "stop": 52.1,
+      "open": 33.6
+     },
+     "baseline": {
+      "target": 13.0,
+      "stop": 51.9,
+      "open": 35.0
+     },
+     "edge_vs_baseline": 0.028,
+     "past": {
+      "sessions": 229,
+      "target": 17,
+      "stop": 157,
+      "neither": 55
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "WATCH",
+    "score": 5,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     },
+     {
+      "points": -1,
+      "rule": "fundamentals concerning"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 76",
+       "17% rise in 10 sessions, then a 3-session pause within 1.4x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "concerning",
+      "points": [
+       "P/E 481.6x on the live price",
+       "11.9x the industry median P/E of 40x",
+       "ROE -0%",
+       "earnings growth -80%",
+       "revenue growth -14%",
+       "debt/equity 0.1"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Cohance Lifesciences gets Suryapet restart permission - Kalkine India",
+     "Cohance Lifesciences (NSE:COHANCE): Has TGPCB Revoked the Suryapet Plant Closure Order? - Kalkine India"
+    ]
+   }
+  }
+ ],
  "log": [
   {
    "date": "2026-11-20",
@@ -3333,6 +3695,231 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "results": [
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "APPROVE",
+     "score": 8,
+     "why": []
+    },
+    {
+     "sym": "COHANCE",
+     "verdict": "WATCH",
+     "score": 5,
+     "why": []
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SHRIPISTON",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BHEL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AZAD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 5,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage III) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -4235,6 +4822,15 @@
    "decision": "DECLINE",
    "conviction": "Medium",
    "memo": "DECLINE ITCHOTELS (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical."
+  },
+  {
+   "date": "2026-12-11",
+   "time": "05:32 PM",
+   "sym": "BOSCHLTD",
+   "id": "BOSCHLTD-2026-12-11-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE BOSCHLTD (short term, conviction Medium). Reasons against: sector limit: already 7 live ideas in Consumer Cyclical; industry limit: already 4 live ideas in Auto Parts."
   }
  ],
  "open_log": [

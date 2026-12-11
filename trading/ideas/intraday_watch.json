@@ -1,24 +1,53 @@
 {
- "built": "2026-12-10T17:46+05:30",
- "last_close": "2026-12-10",
- "for": "2026-12-11",
+ "built": "2026-12-11T17:33+05:30",
+ "last_close": "2026-12-11",
+ "for": "2026-12-14",
  "stocks": {
-  "BIOCON": {
-   "close": 401.3,
-   "date": "2026-12-10",
-   "atr": 10.0964,
-   "sma50": 360.21,
-   "ret5": 0.0594,
-   "ext50": 0.1141,
+  "FORCEMOT": {
+   "close": 24620.0,
+   "date": "2026-12-11",
+   "atr": 936.0,
+   "sma50": 19122.18,
+   "ret5": 0.073,
+   "ext50": 0.2875,
+   "bo20": false,
+   "value_cr": 266.8,
+   "why": [
+    "29% above its 50-day average"
+   ],
+   "trigger_lo": 24989.3,
+   "trigger_hi": 26589.6,
+   "stop_dist": 936.0,
+   "target_dist": 1872.0,
+   "judge": {
+    "score": 2,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "29% above the 50-day average (strongest back-tested condition)"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "INDIGO": {
+   "close": 5820.0,
+   "date": "2026-12-11",
+   "atr": 128.9714,
+   "sma50": 5198.15,
+   "ret5": 0.0461,
+   "ext50": 0.1196,
    "bo20": true,
-   "value_cr": 119.9,
+   "value_cr": 445.9,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 407.3,
-   "trigger_hi": 433.4,
-   "stop_dist": 10.1,
-   "target_dist": 20.19,
+   "trigger_lo": 5907.3,
+   "trigger_hi": 6285.6,
+   "stop_dist": 128.97,
+   "target_dist": 257.94,
    "judge": {
     "score": 1,
     "rules": [
@@ -32,28 +61,33 @@
     "by": "coded intraday judge"
    }
   },
-  "FORCEMOT": {
-   "close": 24215.0,
-   "date": "2026-12-10",
-   "atr": 875.7143,
-   "sma50": 18971.78,
-   "ret5": 0.0565,
-   "ext50": 0.2764,
-   "bo20": false,
-   "value_cr": 258.4,
+  "SWIGGY": {
+   "close": 217.23,
+   "date": "2026-12-11",
+   "atr": 10.8564,
+   "sma50": 200.64,
+   "ret5": 0.2248,
+   "ext50": 0.0827,
+   "bo20": true,
+   "value_cr": 797.9,
    "why": [
-    "28% above its 50-day average"
+    "up 22% in 5 sessions",
+    "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 24578.2,
-   "trigger_hi": 26152.2,
-   "stop_dist": 875.71,
-   "target_dist": 1751.43,
+   "trigger_lo": 220.5,
+   "trigger_hi": 234.6,
+   "stop_dist": 10.86,
+   "target_dist": 21.71,
    "judge": {
-    "score": 2,
+    "score": 3,
     "rules": [
      {
       "points": 2,
-      "rule": "28% above the 50-day average (strongest back-tested condition)"
+      "rule": "up 22% in 5 sessions"
+     },
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
      }
     ],
     "rejected_because": [],
