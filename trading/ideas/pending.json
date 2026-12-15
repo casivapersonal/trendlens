@@ -1,196 +1,6 @@
 {
  "asof": "2026-12-14",
- "queue": [
-  {
-   "id": "FLUOROCHEM-2026-12-14-s",
-   "sym": "FLUOROCHEM",
-   "name": "Gujarat Fluorochemicals Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-14",
-   "entry_time": "after close",
-   "entry_price": 5586.9,
-   "entry_rank": 30,
-   "mom_pct": 66.2,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 5508.95,
-   "entry_hi": 5635.6,
-   "stop": 5294.6,
-   "target": 6317.7,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.97,
-       "chg_1m_pct": -9.9
-      },
-      "usd_inr": {
-       "last": 92.17,
-       "chg_1m_pct": -2.0
-      },
-      "brent": {
-       "last": 85.52,
-       "chg_1m_pct": -10.7
-      },
-      "sp500": {
-       "last": 7066.17,
-       "chg_1m_pct": -7.3
-      },
-      "us10y": {
-       "last": 4.88,
-       "chg_1m_pct": -2.3
-      },
-      "nifty": {
-       "last": 25931.5,
-       "chg_1m_pct": 2.5
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 10.9,
-      "stop": 55.9,
-      "open": 33.2
-     },
-     "baseline": {
-      "target": 11.7,
-      "stop": 53.5,
-      "open": 34.8
-     },
-     "edge_vs_baseline": -0.044,
-     "past": {
-      "sessions": 227,
-      "target": 10,
-      "stop": 120,
-      "neither": 97
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 8,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 71",
-       "18% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 90.9x on the live price",
-       "1.7x the industry median P/E of 52x",
-       "ROE 8%",
-       "earnings growth 36%",
-       "revenue growth 46%",
-       "debt/equity 0.3"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": []
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Medium",
-    "for": [
-     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Specialty Chemicals",
-    "memo": "POST FLUOROCHEM (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  }
- ],
+ "queue": [],
  "log": [
   {
    "date": "2026-11-20",
@@ -5423,6 +5233,20 @@
    "open": 398.1000061035156,
    "decision": "NOT POSTED",
    "memo": "ANGELONE not posted: the price at 09:30 was 398.10, above the entry range 381.85-392.40."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:35",
+   "sym": "FLUOROCHEM",
+   "id": "FLUOROCHEM-2026-12-14-s",
+   "term": "short",
+   "range": [
+    5508.95,
+    5635.6
+   ],
+   "open": 5619.0,
+   "decision": "POSTED",
+   "memo": "FLUOROCHEM was at 5619.00 at 09:30, inside the entry range 5508.95-5635.60: posted, entry 5619.00, stop 5294.6, target 6317.7."
   }
  ]
 }
