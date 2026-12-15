@@ -1,6 +1,188 @@
 {
- "asof": "2026-12-14",
- "queue": [],
+ "asof": "2026-12-15",
+ "queue": [
+  {
+   "id": "BEML-2026-12-15-s",
+   "sym": "BEML",
+   "name": "BEML Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-15",
+   "entry_time": "after close",
+   "entry_price": 2370.8,
+   "entry_rank": 108,
+   "mom_pct": 35.5,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 2323.45,
+   "entry_hi": 2400.4,
+   "stop": 2193.2,
+   "target": 2814.85,
+   "days": 15,
+   "r": 2.5,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "volatile (daily ATR 5.0%)"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 14.24,
+       "chg_1m_pct": -8.1
+      },
+      "usd_inr": {
+       "last": 91.99,
+       "chg_1m_pct": -2.4
+      },
+      "brent": {
+       "last": 82.51,
+       "chg_1m_pct": -13.9
+      },
+      "sp500": {
+       "last": 6984.58,
+       "chg_1m_pct": -8.0
+      },
+      "us10y": {
+       "last": 4.86,
+       "chg_1m_pct": -4.8
+      },
+      "nifty": {
+       "last": 25900.6,
+       "chg_1m_pct": 3.0
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 11.2,
+      "stop": 46.8,
+      "open": 42.0
+     },
+     "baseline": {
+      "target": 9.9,
+      "stop": 46.2,
+      "open": 43.9
+     },
+     "edge_vs_baseline": 0.027,
+     "past": {
+      "sessions": 228,
+      "target": 32,
+      "stop": 114,
+      "neither": 82
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 6,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "neutral",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 60",
+       "18% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "mixed",
+      "points": [
+       "P/E 33.6x on the live price",
+       "1.0x the industry median P/E of 34x",
+       "ROE 6%",
+       "earnings growth -31%",
+       "revenue growth 42%",
+       "debt/equity 0.2"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": []
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
+    ],
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Conglomerates",
+    "memo": "POST BEML (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  }
+ ],
  "log": [
   {
    "date": "2026-11-20",
@@ -3793,6 +3975,233 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "results": [
+    {
+     "sym": "BEML",
+     "verdict": "APPROVE",
+     "score": 6,
+     "why": []
+    },
+    {
+     "sym": "SYRMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "INOXINDIA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BBOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SHRIPISTON",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "WOCKPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AZAD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SOLARINDS",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 5,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage III) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -4713,6 +5122,15 @@
    "decision": "POST AT OPEN",
    "conviction": "Medium",
    "memo": "POST FLUOROCHEM (short term, conviction Medium). Case: judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "05:37 PM",
+   "sym": "BEML",
+   "id": "BEML-2026-12-15-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST BEML (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
   }
  ],
  "open_log": [

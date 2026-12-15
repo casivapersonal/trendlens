@@ -1,24 +1,24 @@
 {
- "built": "2026-12-14T17:50+05:30",
- "last_close": "2026-12-14",
- "for": "2026-12-15",
+ "built": "2026-12-15T17:37+05:30",
+ "last_close": "2026-12-15",
+ "for": "2026-12-16",
  "stocks": {
-  "ANGELONE": {
-   "close": 406.0,
-   "date": "2026-12-14",
-   "atr": 15.3821,
-   "sma50": 330.24,
-   "ret5": 0.0559,
-   "ext50": 0.2294,
+  "BIOCON": {
+   "close": 421.0,
+   "date": "2026-12-15",
+   "atr": 10.9357,
+   "sma50": 362.54,
+   "ret5": 0.08,
+   "ext50": 0.1613,
    "bo20": true,
-   "value_cr": 551.3,
+   "value_cr": 142.1,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 412.1,
-   "trigger_hi": 438.5,
-   "stop_dist": 15.38,
-   "target_dist": 30.76,
+   "trigger_lo": 427.3,
+   "trigger_hi": 454.7,
+   "stop_dist": 10.94,
+   "target_dist": 21.87,
    "judge": {
     "score": 1,
     "rules": [
@@ -32,22 +32,22 @@
     "by": "coded intraday judge"
    }
   },
-  "BOSCHLTD": {
-   "close": 57700.0,
-   "date": "2026-12-14",
-   "atr": 1420.3571,
-   "sma50": 49044.0,
-   "ret5": 0.0249,
-   "ext50": 0.1765,
+  "COROMANDEL": {
+   "close": 2109.5,
+   "date": "2026-12-15",
+   "atr": 55.1214,
+   "sma50": 1867.28,
+   "ret5": 0.0548,
+   "ext50": 0.1297,
    "bo20": true,
-   "value_cr": 266.6,
+   "value_cr": 43.8,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 58565.5,
-   "trigger_hi": 62316.0,
-   "stop_dist": 1420.36,
-   "target_dist": 2840.71,
+   "trigger_lo": 2141.15,
+   "trigger_hi": 2278.25,
+   "stop_dist": 55.12,
+   "target_dist": 110.24,
    "judge": {
     "score": 1,
     "rules": [
@@ -62,32 +62,27 @@
    }
   },
   "FORCEMOT": {
-   "close": 25650.0,
-   "date": "2026-12-14",
-   "atr": 977.9286,
-   "sma50": 19297.08,
-   "ret5": 0.129,
-   "ext50": 0.3292,
-   "bo20": true,
-   "value_cr": 286.3,
+   "close": 25745.0,
+   "date": "2026-12-15",
+   "atr": 979.1429,
+   "sma50": 19470.9,
+   "ret5": 0.0643,
+   "ext50": 0.3222,
+   "bo20": false,
+   "value_cr": 292.8,
    "why": [
-    "33% above its 50-day average",
-    "closed at a 20-day high on heavy volume"
+    "32% above its 50-day average"
    ],
-   "trigger_lo": 26034.75,
-   "trigger_hi": 27702.0,
-   "stop_dist": 977.93,
-   "target_dist": 1955.86,
+   "trigger_lo": 26131.15,
+   "trigger_hi": 27804.6,
+   "stop_dist": 979.14,
+   "target_dist": 1958.29,
    "judge": {
-    "score": 3,
+    "score": 2,
     "rules": [
      {
       "points": 2,
-      "rule": "33% above the 50-day average (strongest back-tested condition)"
-     },
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
+      "rule": "32% above the 50-day average (strongest back-tested condition)"
      }
     ],
     "rejected_because": [],
@@ -95,22 +90,22 @@
     "by": "coded intraday judge"
    }
   },
-  "KFINTECH": {
-   "close": 1016.0,
-   "date": "2026-12-14",
-   "atr": 31.15,
-   "sma50": 910.3,
-   "ret5": 0.0453,
-   "ext50": 0.1161,
+  "GLENMARK": {
+   "close": 3083.1,
+   "date": "2026-12-15",
+   "atr": 99.3428,
+   "sma50": 2558.24,
+   "ret5": 0.0329,
+   "ext50": 0.2052,
    "bo20": true,
-   "value_cr": 110.7,
+   "value_cr": 221.2,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 1031.25,
-   "trigger_hi": 1097.3,
-   "stop_dist": 31.15,
-   "target_dist": 62.3,
+   "trigger_lo": 3129.35,
+   "trigger_hi": 3329.75,
+   "stop_dist": 99.34,
+   "target_dist": 198.69,
    "judge": {
     "score": 1,
     "rules": [
@@ -124,51 +119,22 @@
     "by": "coded intraday judge"
    }
   },
-  "NAVINFLUOR": {
-   "close": 11726.0,
-   "date": "2026-12-14",
-   "atr": 334.8214,
-   "sma50": 9377.05,
-   "ret5": 0.0613,
-   "ext50": 0.2505,
-   "bo20": false,
-   "value_cr": 229.0,
-   "why": [
-    "25% above its 50-day average"
-   ],
-   "trigger_lo": 11901.9,
-   "trigger_hi": 12664.1,
-   "stop_dist": 334.82,
-   "target_dist": 669.64,
-   "judge": {
-    "score": 2,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "25% above the 50-day average (strongest back-tested condition)"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "PIDILITIND": {
-   "close": 1644.7,
-   "date": "2026-12-14",
-   "atr": 37.0714,
-   "sma50": 1531.92,
-   "ret5": 0.0591,
-   "ext50": 0.0736,
+  "LT": {
+   "close": 4261.0,
+   "date": "2026-12-15",
+   "atr": 63.2928,
+   "sma50": 3956.0,
+   "ret5": 0.0243,
+   "ext50": 0.0771,
    "bo20": true,
-   "value_cr": 158.8,
+   "value_cr": 690.6,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 1669.35,
-   "trigger_hi": 1776.3,
-   "stop_dist": 37.07,
-   "target_dist": 74.14,
+   "trigger_lo": 4324.9,
+   "trigger_hi": 4601.9,
+   "stop_dist": 63.29,
+   "target_dist": 126.59,
    "judge": {
     "score": 1,
     "rules": [
@@ -183,27 +149,56 @@
    }
   },
   "SUNPHARMA": {
-   "close": 1991.0,
-   "date": "2026-12-14",
-   "atr": 43.4143,
-   "sma50": 1835.76,
-   "ret5": 0.0397,
-   "ext50": 0.0846,
+   "close": 2042.6,
+   "date": "2026-12-15",
+   "atr": 44.95,
+   "sma50": 1840.28,
+   "ret5": 0.0639,
+   "ext50": 0.1099,
    "bo20": true,
-   "value_cr": 407.3,
+   "value_cr": 434.3,
    "why": [
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 2020.85,
-   "trigger_hi": 2150.3,
-   "stop_dist": 43.41,
-   "target_dist": 86.83,
+   "trigger_lo": 2073.25,
+   "trigger_hi": 2206.0,
+   "stop_dist": 44.95,
+   "target_dist": 89.9,
    "judge": {
     "score": 1,
     "rules": [
      {
       "points": 1,
       "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "SWIGGY": {
+   "close": 216.02,
+   "date": "2026-12-15",
+   "atr": 12.8779,
+   "sma50": 198.97,
+   "ret5": 0.2365,
+   "ext50": 0.0857,
+   "bo20": false,
+   "value_cr": 1026.8,
+   "why": [
+    "up 24% in 5 sessions"
+   ],
+   "trigger_lo": 219.25,
+   "trigger_hi": 233.3,
+   "stop_dist": 12.88,
+   "target_dist": 25.76,
+   "judge": {
+    "score": 2,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "up 24% in 5 sessions"
      }
     ],
     "rejected_because": [],
