@@ -1,188 +1,6 @@
 {
  "asof": "2026-12-15",
- "queue": [
-  {
-   "id": "BEML-2026-12-15-s",
-   "sym": "BEML",
-   "name": "BEML Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-15",
-   "entry_time": "after close",
-   "entry_price": 2370.8,
-   "entry_rank": 108,
-   "mom_pct": 35.5,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 2323.45,
-   "entry_hi": 2400.4,
-   "stop": 2193.2,
-   "target": 2814.85,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "volatile (daily ATR 5.0%)"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.24,
-       "chg_1m_pct": -8.1
-      },
-      "usd_inr": {
-       "last": 91.99,
-       "chg_1m_pct": -2.4
-      },
-      "brent": {
-       "last": 82.51,
-       "chg_1m_pct": -13.9
-      },
-      "sp500": {
-       "last": 6984.58,
-       "chg_1m_pct": -8.0
-      },
-      "us10y": {
-       "last": 4.86,
-       "chg_1m_pct": -4.8
-      },
-      "nifty": {
-       "last": 25900.6,
-       "chg_1m_pct": 3.0
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 11.2,
-      "stop": 46.8,
-      "open": 42.0
-     },
-     "baseline": {
-      "target": 9.9,
-      "stop": 46.2,
-      "open": 43.9
-     },
-     "edge_vs_baseline": 0.027,
-     "past": {
-      "sessions": 228,
-      "target": 32,
-      "stop": 114,
-      "neither": 82
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 6,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "neutral",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 60",
-       "18% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 33.6x on the live price",
-       "1.0x the industry median P/E of 34x",
-       "ROE 6%",
-       "earnings growth -31%",
-       "revenue growth 42%",
-       "debt/equity 0.2"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": []
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Conglomerates",
-    "memo": "POST BEML (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  }
- ],
+ "queue": [],
  "log": [
   {
    "date": "2026-11-20",
@@ -5665,6 +5483,20 @@
    "open": 5619.0,
    "decision": "POSTED",
    "memo": "FLUOROCHEM was at 5619.00 at 09:30, inside the entry range 5508.95-5635.60: posted, entry 5619.00, stop 5294.6, target 6317.7."
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:35",
+   "sym": "BEML",
+   "id": "BEML-2026-12-15-s",
+   "term": "short",
+   "range": [
+    2323.45,
+    2400.4
+   ],
+   "open": 2386.89990234375,
+   "decision": "POSTED",
+   "memo": "BEML was at 2386.90 at 09:30, inside the entry range 2323.45-2400.40: posted, entry 2386.90, stop 2193.2, target 2814.85."
   }
  ]
 }
