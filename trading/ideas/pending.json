@@ -2,141 +2,6 @@
  "asof": "2026-12-16",
  "queue": [
   {
-   "id": "SYRMA-2026-12-16-m",
-   "sym": "SYRMA",
-   "name": "Syrma SGS Technology Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-12-16",
-   "entry_time": "after close",
-   "entry_price": 1595.0,
-   "entry_rank": 20,
-   "mom_pct": 114.8,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1570.85,
-   "entry_hi": 1619.15,
-   "stop": 1233.05,
-   "target": 2318.95,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #20",
-     "price above a rising 50/200-day structure",
-     "MACD above signal"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.58,
-       "chg_1m_pct": -6.0
-      },
-      "usd_inr": {
-       "last": 92.08,
-       "chg_1m_pct": -2.0
-      },
-      "brent": {
-       "last": 82.74,
-       "chg_1m_pct": -10.5
-      },
-      "sp500": {
-       "last": 6984.58,
-       "chg_1m_pct": -8.0
-      },
-      "us10y": {
-       "last": 4.86,
-       "chg_1m_pct": -4.8
-      },
-      "nifty": {
-       "last": 25666.7,
-       "chg_1m_pct": 2.1
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 2,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #20 in the NIFTY 500 (the original entry rule: top 20)"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 51"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 71.9x on the live price",
-       "2.2x the sector median P/E of 32x",
-       "ROE 15%",
-       "earnings growth 77%",
-       "revenue growth 74%",
-       "debt/equity 0.2"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Syrma SGS FY26 net profit rises 87% on strong revenue growth - scanx.trade",
-     "Syrma SGS revises FY27 growth guidance to 40-45%, targets $1 bn in FY28 - scanx.trade"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #20 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Electronic Components",
-    "memo": "POST SYRMA (medium term, conviction Low). Case: momentum rank #20 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "BOSCHLTD-2026-12-16-s",
    "sym": "BOSCHLTD",
    "name": "Bosch Limited",
@@ -319,195 +184,6 @@
     "noted": [],
     "sector": "Auto Parts",
     "memo": "DECLINE BOSCHLTD (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "CYIENT-2026-12-16-s",
-   "sym": "CYIENT",
-   "name": "Cyient Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-16",
-   "entry_time": "after close",
-   "entry_price": 1453.4,
-   "entry_rank": 123,
-   "mom_pct": 25.6,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1429.7,
-   "entry_hi": 1468.25,
-   "stop": 1364.45,
-   "target": 1675.8,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "volatile (daily ATR 4.1%)"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.58,
-       "chg_1m_pct": -6.0
-      },
-      "usd_inr": {
-       "last": 92.08,
-       "chg_1m_pct": -2.0
-      },
-      "brent": {
-       "last": 82.74,
-       "chg_1m_pct": -10.5
-      },
-      "sp500": {
-       "last": 6984.58,
-       "chg_1m_pct": -8.0
-      },
-      "us10y": {
-       "last": 4.86,
-       "chg_1m_pct": -4.8
-      },
-      "nifty": {
-       "last": 25666.7,
-       "chg_1m_pct": 2.1
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 10.4,
-      "stop": 44.0,
-      "open": 45.6
-     },
-     "baseline": {
-      "target": 9.3,
-      "stop": 49.2,
-      "open": 41.4
-     },
-     "edge_vs_baseline": 0.08,
-     "past": {
-      "sessions": 229,
-      "target": 5,
-      "stop": 113,
-      "neither": 111
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 7,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 69",
-       "24% rise in 10 sessions, then a 3-session pause within 1.5x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 42.8x on the live price",
-       "1.3x the industry median P/E of 33x",
-       "ROE 7%",
-       "earnings growth -0%",
-       "revenue growth 26%",
-       "debt/equity 0.5"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Cyient Recognized by Frost & Sullivan for Global Innovation Leadership in Intelligent Lifecycle Engineering | ",
-     "IT sector stocks today, December 15: Cyient falls 3.58%, Tanla Platforms slips 3.23%, Infosys down 1.43% - Bus"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Conglomerates",
-    "memo": "POST CYIENT (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   }
@@ -6258,6 +5934,34 @@
    "open": 2386.89990234375,
    "decision": "POSTED",
    "memo": "BEML was at 2386.90 at 09:30, inside the entry range 2323.45-2400.40: posted, entry 2386.90, stop 2193.2, target 2814.85."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:35",
+   "sym": "SYRMA",
+   "id": "SYRMA-2026-12-16-m",
+   "term": "medium",
+   "range": [
+    1570.85,
+    1619.15
+   ],
+   "open": 1623.5999755859375,
+   "decision": "NOT POSTED",
+   "memo": "SYRMA not posted: the price at 09:30 was 1623.60, above the entry range 1570.85-1619.15."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:35",
+   "sym": "CYIENT",
+   "id": "CYIENT-2026-12-16-s",
+   "term": "short",
+   "range": [
+    1429.7,
+    1468.25
+   ],
+   "open": 1435.800048828125,
+   "decision": "POSTED",
+   "memo": "CYIENT was at 1435.80 at 09:30, inside the entry range 1429.70-1468.25: posted, entry 1435.80, stop 1364.45, target 1675.8."
   }
  ]
 }
