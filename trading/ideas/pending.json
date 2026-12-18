@@ -2,288 +2,6 @@
  "asof": "2026-12-17",
  "queue": [
   {
-   "id": "INOXINDIA-2026-12-17-m",
-   "sym": "INOXINDIA",
-   "name": "INOX India Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-12-17",
-   "entry_time": "after close",
-   "entry_price": 2686.4,
-   "entry_rank": 19,
-   "mom_pct": 138.5,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 2642.6,
-   "entry_hi": 2730.2,
-   "stop": 2029.6,
-   "target": 3999.95,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #19",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [
-     "RSI 80: stretched",
-     "28% above the 50-day average: extended",
-     "up 17% in 5 days: chasing risk",
-     "volatile (daily ATR 4.1%)"
-    ],
-    "lean": "balanced",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.16,
-       "chg_1m_pct": -8.7
-      },
-      "usd_inr": {
-       "last": 92.09,
-       "chg_1m_pct": -1.5
-      },
-      "brent": {
-       "last": 86.06,
-       "chg_1m_pct": -7.6
-      },
-      "sp500": {
-       "last": 6974.08,
-       "chg_1m_pct": -6.0
-      },
-      "us10y": {
-       "last": 4.89,
-       "chg_1m_pct": -4.4
-      },
-      "nifty": {
-       "last": 25660.25,
-       "chg_1m_pct": 1.1
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 3,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #19 in the NIFTY 500 (the original entry rule: top 20)"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 80"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 93.8x on the live price",
-       "1.8x the industry median P/E of 53x",
-       "ROE 24%",
-       "earnings growth 9%",
-       "revenue growth 27%",
-       "debt/equity 0.0"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Inox India schedules virtual investor meet with Goldman Sachs for Dec 21 - scanx.trade",
-     "INOX India INOXINDIA Investor Meet Goldman Sachs Dec 2026 - Kalkine India"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #19 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Specialty Industrial Machinery",
-    "memo": "POST INOXINDIA (medium term, conviction Low). Case: momentum rank #19 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "SYRMA-2026-12-17-m",
-   "sym": "SYRMA",
-   "name": "Syrma SGS Technology Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-12-17",
-   "entry_time": "after close",
-   "entry_price": 1680.0,
-   "entry_rank": 20,
-   "mom_pct": 130.7,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1654.5,
-   "entry_hi": 1705.5,
-   "stop": 1297.4,
-   "target": 2445.15,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #20",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.16,
-       "chg_1m_pct": -8.7
-      },
-      "usd_inr": {
-       "last": 92.09,
-       "chg_1m_pct": -1.5
-      },
-      "brent": {
-       "last": 86.06,
-       "chg_1m_pct": -7.6
-      },
-      "sp500": {
-       "last": 6974.08,
-       "chg_1m_pct": -6.0
-      },
-      "us10y": {
-       "last": 4.89,
-       "chg_1m_pct": -4.4
-      },
-      "nifty": {
-       "last": 25660.25,
-       "chg_1m_pct": 1.1
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 2,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #20 in the NIFTY 500 (the original entry rule: top 20)"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 60"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 76.8x on the live price",
-       "2.5x the sector median P/E of 31x",
-       "ROE 15%",
-       "earnings growth 77%",
-       "revenue growth 74%",
-       "debt/equity 0.2"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Syrma SGS FY26 net profit rises 87% on strong revenue growth - scanx.trade",
-     "Syrma SGS revises FY27 growth guidance to 40-45%, targets $1 bn in FY28 - scanx.trade"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #20 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Electronic Components",
-    "memo": "POST SYRMA (medium term, conviction Low). Case: momentum rank #20 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "BOSCHLTD-2026-12-17-s",
    "sym": "BOSCHLTD",
    "name": "Bosch Limited",
@@ -463,189 +181,6 @@
     "noted": [],
     "sector": "Auto Parts",
     "memo": "DECLINE BOSCHLTD (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "FORCEMOT-2026-12-17-s",
-   "sym": "FORCEMOT",
-   "name": "Force Motors Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-17",
-   "entry_time": "after close",
-   "entry_price": 25190.0,
-   "entry_rank": 90,
-   "mom_pct": 46.8,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 24767.25,
-   "entry_hi": 25454.2,
-   "stop": 23604.7,
-   "target": 29153.2,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "RSI 78: stretched",
-     "27% above the 50-day average: extended",
-     "volatile (daily ATR 4.2%)"
-    ],
-    "lean": "balanced",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 14.16,
-       "chg_1m_pct": -8.7
-      },
-      "usd_inr": {
-       "last": 92.09,
-       "chg_1m_pct": -1.5
-      },
-      "brent": {
-       "last": 86.06,
-       "chg_1m_pct": -7.6
-      },
-      "sp500": {
-       "last": 6974.08,
-       "chg_1m_pct": -6.0
-      },
-      "us10y": {
-       "last": 4.89,
-       "chg_1m_pct": -4.4
-      },
-      "nifty": {
-       "last": 25660.25,
-       "chg_1m_pct": 1.1
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 17.2,
-      "stop": 60.5,
-      "open": 22.4
-     },
-     "baseline": {
-      "target": 18.5,
-      "stop": 58.5,
-      "open": 23.1
-     },
-     "edge_vs_baseline": -0.052,
-     "past": {
-      "sessions": 229,
-      "target": 105,
-      "stop": 83,
-      "neither": 41
-     },
-     "verdict": "close to a coin flip",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 6,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "27% above the 50-day average"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 78",
-       "21% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 27.9x on the live price",
-       "1.0x the industry median P/E of 28x",
-       "ROE 29%",
-       "earnings growth -16%",
-       "revenue growth 40%"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Force Motors receives ESG rating of 59 - Business Upturn"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Auto Manufacturers",
-    "memo": "POST FORCEMOT (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high.",
     "by": "CEO (coded rules)"
    }
   }
@@ -6681,6 +6216,48 @@
    "open": 1435.800048828125,
    "decision": "POSTED",
    "memo": "CYIENT was at 1435.80 at 09:30, inside the entry range 1429.70-1468.25: posted, entry 1435.80, stop 1364.45, target 1675.8."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:35",
+   "sym": "INOXINDIA",
+   "id": "INOXINDIA-2026-12-17-m",
+   "term": "medium",
+   "range": [
+    2642.6,
+    2730.2
+   ],
+   "open": 2652.699951171875,
+   "decision": "POSTED",
+   "memo": "INOXINDIA was at 2652.70 at 09:30, inside the entry range 2642.60-2730.20: posted, entry 2652.70, stop 1995.9, target 3966.3."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:35",
+   "sym": "SYRMA",
+   "id": "SYRMA-2026-12-17-m",
+   "term": "medium",
+   "range": [
+    1654.5,
+    1705.5
+   ],
+   "open": 1711.4000244140625,
+   "decision": "NOT POSTED",
+   "memo": "SYRMA not posted: the price at 09:30 was 1711.40, above the entry range 1654.50-1705.50."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:35",
+   "sym": "FORCEMOT",
+   "id": "FORCEMOT-2026-12-17-s",
+   "term": "short",
+   "range": [
+    24767.25,
+    25454.2
+   ],
+   "open": 25100.0,
+   "decision": "POSTED",
+   "memo": "FORCEMOT was at 25100.00 at 09:30, inside the entry range 24767.25-25454.20: posted, entry 25100.00, stop 23604.7, target 29153.2."
   }
  ]
 }
