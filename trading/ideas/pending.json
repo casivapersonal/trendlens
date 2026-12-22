@@ -2,335 +2,6 @@
  "asof": "2026-12-21",
  "queue": [
   {
-   "id": "SYRMA-2026-12-21-m",
-   "sym": "SYRMA",
-   "name": "Syrma SGS Technology Limited",
-   "view": "Bullish view",
-   "term": "medium",
-   "entry_date": "2026-12-21",
-   "entry_time": "after close",
-   "entry_price": 1663.0,
-   "entry_rank": 19,
-   "mom_pct": 126.8,
-   "fill_rule": "next_open",
-   "breakout_level": null,
-   "stop_rule": "touch",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1638.85,
-   "entry_hi": 1687.15,
-   "stop": 1301.05,
-   "target": 2386.85,
-   "days": 60,
-   "r": 2.0,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "momentum rank #19",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 13.61,
-       "chg_1m_pct": -15.5
-      },
-      "usd_inr": {
-       "last": 92.36,
-       "chg_1m_pct": -1.0
-      },
-      "brent": {
-       "last": 87.9,
-       "chg_1m_pct": -4.4
-      },
-      "sp500": {
-       "last": 7301.33,
-       "chg_1m_pct": -0.3
-      },
-      "us10y": {
-       "last": 4.98,
-       "chg_1m_pct": -1.7
-      },
-      "nifty": {
-       "last": 25562.55,
-       "chg_1m_pct": 0.2
-      }
-     }
-    },
-    "time_machine": null,
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 2,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "momentum rank #19 in the NIFTY 500 (the original entry rule: top 20)"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 57"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 74.7x on the live price",
-       "2.4x the sector median P/E of 31x",
-       "ROE 15%",
-       "earnings growth 77%",
-       "revenue growth 74%",
-       "debt/equity 0.2"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Syrma SGS Technology Limited (SYRMA/INR) Earnings Date, Reports and Estimates - Traders Union"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "momentum rank #19 (the back-tested rule)"
-    ],
-    "against": [],
-    "noted": [],
-    "sector": "Electronic Components",
-    "memo": "POST SYRMA (medium term, conviction Low). Case: momentum rank #19 (the back-tested rule).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "DATAPATTNS-2026-12-21-s",
-   "sym": "DATAPATTNS",
-   "name": "Data Patterns (India) Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-21",
-   "entry_time": "after close",
-   "entry_price": 5190.7,
-   "entry_rank": 31,
-   "mom_pct": 104.5,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 5101.85,
-   "entry_hi": 5246.25,
-   "stop": 4857.5,
-   "target": 6023.75,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "volatile (daily ATR 4.3%)",
-     "fundamentals concerning"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 13.61,
-       "chg_1m_pct": -15.5
-      },
-      "usd_inr": {
-       "last": 92.36,
-       "chg_1m_pct": -1.0
-      },
-      "brent": {
-       "last": 87.9,
-       "chg_1m_pct": -4.4
-      },
-      "sp500": {
-       "last": 7301.33,
-       "chg_1m_pct": -0.3
-      },
-      "us10y": {
-       "last": 4.98,
-       "chg_1m_pct": -1.7
-      },
-      "nifty": {
-       "last": 25562.55,
-       "chg_1m_pct": 0.2
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 19.6,
-      "stop": 63.7,
-      "open": 16.7
-     },
-     "baseline": {
-      "target": 19.2,
-      "stop": 60.2,
-      "open": 20.5
-     },
-     "edge_vs_baseline": -0.025,
-     "past": {
-      "sessions": 227,
-      "target": 44,
-      "stop": 138,
-      "neither": 45
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 6,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     },
-     {
-      "points": -1,
-      "rule": "fundamentals concerning"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 74",
-       "16% rise in 10 sessions, then a 3-session pause within 1.3x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "concerning",
-      "points": [
-       "P/E 117.5x on the live price",
-       "2.4x the industry median P/E of 49x",
-       "ROE 15%",
-       "earnings growth -56%",
-       "revenue growth -57%",
-       "debt/equity 0.0"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Data Patterns Q2FY27 Results: Order book visibility hits ₹2,698 crore - scanx.trade"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)",
-     "fundamentals concerning (already in the judge score)"
-    ],
-    "sector": "Aerospace & Defense",
-    "memo": "POST DATAPATTNS (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score); fundamentals concerning (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "BIOCON-2026-12-21-s",
    "sym": "BIOCON",
    "name": "Biocon Limited",
@@ -7017,6 +6688,34 @@
    "open": 25100.0,
    "decision": "POSTED",
    "memo": "FORCEMOT was at 25100.00 at 09:30, inside the entry range 24767.25-25454.20: posted, entry 25100.00, stop 23604.7, target 29153.2."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:35",
+   "sym": "SYRMA",
+   "id": "SYRMA-2026-12-21-m",
+   "term": "medium",
+   "range": [
+    1638.85,
+    1687.15
+   ],
+   "open": 1664.800048828125,
+   "decision": "POSTED",
+   "memo": "SYRMA was at 1664.80 at 09:30, inside the entry range 1638.85-1687.15: posted, entry 1664.80, stop 1302.85, target 2388.7."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:35",
+   "sym": "DATAPATTNS",
+   "id": "DATAPATTNS-2026-12-21-s",
+   "term": "short",
+   "range": [
+    5101.85,
+    5246.25
+   ],
+   "open": 5226.2998046875,
+   "decision": "POSTED",
+   "memo": "DATAPATTNS was at 5226.30 at 09:30, inside the entry range 5101.85-5246.25: posted, entry 5226.30, stop 4857.5, target 6023.75."
   }
  ]
 }
