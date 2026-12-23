@@ -1,6 +1,938 @@
 {
- "asof": "2026-12-22",
- "queue": [],
+ "asof": "2026-12-23",
+ "queue": [
+  {
+   "id": "MINDACORP-2026-12-23-s",
+   "sym": "MINDACORP",
+   "name": "Minda Corporation Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-23",
+   "entry_time": "after close",
+   "entry_price": 814.4,
+   "entry_rank": 74,
+   "mom_pct": 39.5,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 803.05,
+   "entry_hi": 821.5,
+   "stop": 771.75,
+   "target": 920.95,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.07,
+       "chg_1m_pct": -24.5
+      },
+      "usd_inr": {
+       "last": 92.83,
+       "chg_1m_pct": -0.1
+      },
+      "brent": {
+       "last": 88.66,
+       "chg_1m_pct": -0.8
+      },
+      "sp500": {
+       "last": 7338.26,
+       "chg_1m_pct": 6.2
+      },
+      "us10y": {
+       "last": 5.03,
+       "chg_1m_pct": 2.4
+      },
+      "nifty": {
+       "last": 25526.0,
+       "chg_1m_pct": -1.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 14.0,
+      "stop": 58.4,
+      "open": 27.6
+     },
+     "baseline": {
+      "target": 12.4,
+      "stop": 58.2,
+      "open": 29.3
+     },
+     "edge_vs_baseline": 0.038,
+     "past": {
+      "sessions": 229,
+      "target": 42,
+      "stop": 102,
+      "neither": 85
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 9,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 70",
+       "17% rise in 10 sessions, then a 3-session pause within 1.1x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 34.8x on the live price",
+       "0.9x the industry median P/E of 39x",
+       "ROE 20%",
+       "earnings growth 69%",
+       "revenue growth 43%",
+       "debt/equity 0.6"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Minda Corporation GST Demand Order of Rs 2.37 Crore: Key Details - Kalkine India"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Medium",
+    "for": [
+     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [
+     "industry limit: already 3 live ideas in Auto Parts"
+    ],
+    "noted": [],
+    "sector": "Auto Parts",
+    "memo": "DECLINE MINDACORP (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "ENDURANCE-2026-12-23-s",
+   "sym": "ENDURANCE",
+   "name": "Endurance Technologies Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-23",
+   "entry_time": "after close",
+   "entry_price": 2910.6,
+   "entry_rank": 167,
+   "mom_pct": 10.7,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 2866.7,
+   "entry_hi": 2938.05,
+   "stop": 2746.05,
+   "target": 3322.0,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.07,
+       "chg_1m_pct": -24.5
+      },
+      "usd_inr": {
+       "last": 92.83,
+       "chg_1m_pct": -0.1
+      },
+      "brent": {
+       "last": 88.66,
+       "chg_1m_pct": -0.8
+      },
+      "sp500": {
+       "last": 7338.26,
+       "chg_1m_pct": 6.2
+      },
+      "us10y": {
+       "last": 5.03,
+       "chg_1m_pct": 2.4
+      },
+      "nifty": {
+       "last": 25526.0,
+       "chg_1m_pct": -1.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 11.2,
+      "stop": 54.1,
+      "open": 34.8
+     },
+     "baseline": {
+      "target": 10.4,
+      "stop": 52.3,
+      "open": 37.2
+     },
+     "edge_vs_baseline": 0.002,
+     "past": {
+      "sessions": 229,
+      "target": 46,
+      "stop": 119,
+      "neither": 64
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 8,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 64",
+       "16% rise in 10 sessions, then a 3-session pause within 0.9x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 39.5x on the live price",
+       "1.0x the industry median P/E of 39x",
+       "ROE 15%",
+       "earnings growth 21%",
+       "revenue growth 34%",
+       "debt/equity 0.2"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Endurance Technologies Receives ₹18.50 Lakh GST Demand Order; Shares Fall 0.02% - HDFC Sky",
+     "Endurance Technologies Discloses Rs. 18.50 Lakh GST Demand for FY 2022-23 - TipRanks",
+     "Live Endurance Technologies Limited (ENDURANCE/INR) Technical Analysis - Traders Union"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Medium",
+    "for": [
+     "judge score 8: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
+    ],
+    "against": [
+     "industry limit: already 3 live ideas in Auto Parts"
+    ],
+    "noted": [],
+    "sector": "Auto Parts",
+    "memo": "DECLINE ENDURANCE (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "BBOX-2026-12-23-s",
+   "sym": "BBOX",
+   "name": "Black Box Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-23",
+   "entry_time": "after close",
+   "entry_price": 1083.6,
+   "entry_rank": 27,
+   "mom_pct": 110.1,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 1054.2,
+   "entry_hi": 1101.95,
+   "stop": 973.4,
+   "target": 1359.05,
+   "days": 15,
+   "r": 2.5,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "volatile (daily ATR 6.8%)"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.07,
+       "chg_1m_pct": -24.5
+      },
+      "usd_inr": {
+       "last": 92.83,
+       "chg_1m_pct": -0.1
+      },
+      "brent": {
+       "last": 88.66,
+       "chg_1m_pct": -0.8
+      },
+      "sp500": {
+       "last": 7338.26,
+       "chg_1m_pct": 6.2
+      },
+      "us10y": {
+       "last": 5.03,
+       "chg_1m_pct": 2.4
+      },
+      "nifty": {
+       "last": 25526.0,
+       "chg_1m_pct": -1.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 6.2,
+      "stop": 40.0,
+      "open": 53.9
+     },
+     "baseline": {
+      "target": 4.4,
+      "stop": 40.8,
+      "open": 54.8
+     },
+     "edge_vs_baseline": 0.053,
+     "past": {
+      "sessions": 229,
+      "target": 22,
+      "stop": 91,
+      "neither": 116
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 7,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 61",
+       "21% rise in 10 sessions, then a 3-session pause within 1.1x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "mixed",
+      "points": [
+       "P/E 78.1x on the live price",
+       "3.5x the industry median P/E of 23x",
+       "ROE 21%",
+       "earnings growth 26%",
+       "revenue growth 22%",
+       "debt/equity 1.1"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Black Box Limited Market Cap – BSE:BBOX - TradingView"
+    ]
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Information Technology Services",
+    "memo": "POST BBOX (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "SUNPHARMA-2026-12-23-s",
+   "sym": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-23",
+   "entry_time": "after close",
+   "entry_price": 2154.0,
+   "entry_rank": 94,
+   "mom_pct": 21.2,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 2135.45,
+   "entry_hi": 2165.6,
+   "stop": 2084.45,
+   "target": 2327.85,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.07,
+       "chg_1m_pct": -24.5
+      },
+      "usd_inr": {
+       "last": 92.83,
+       "chg_1m_pct": -0.1
+      },
+      "brent": {
+       "last": 88.66,
+       "chg_1m_pct": -0.8
+      },
+      "sp500": {
+       "last": 7338.26,
+       "chg_1m_pct": 6.2
+      },
+      "us10y": {
+       "last": 5.03,
+       "chg_1m_pct": 2.4
+      },
+      "nifty": {
+       "last": 25526.0,
+       "chg_1m_pct": -1.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 10.8,
+      "stop": 54.9,
+      "open": 34.2
+     },
+     "baseline": {
+      "target": 11.7,
+      "stop": 55.3,
+      "open": 33.1
+     },
+     "edge_vs_baseline": -0.018,
+     "past": {
+      "sessions": 229,
+      "target": 18,
+      "stop": 124,
+      "neither": 87
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 7,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 74",
+       "16% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "mixed",
+      "points": [
+       "P/E 47.1x on the live price",
+       "1.2x the industry median P/E of 40x",
+       "ROE 13%",
+       "earnings growth -36%",
+       "revenue growth 12%",
+       "debt/equity 0.0"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Sun Pharmaceutical Industries Limited Market Cap – NSE:SUNPHARMA - TradingView",
+     "18 NIFTY 500 stocks hit 52-week highs on December 21; HAL, Belrise Industries, Sun Pharma on the list - Upstox"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Low",
+    "for": [
+     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [
+     "industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic"
+    ],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Drug Manufacturers - Specialty & Generic",
+    "memo": "DECLINE SUNPHARMA (short term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "BIOCON-2026-12-23-s",
+   "sym": "BIOCON",
+   "name": "Biocon Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-23",
+   "entry_time": "after close",
+   "entry_price": 427.5,
+   "entry_rank": 153,
+   "mom_pct": 10.8,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 423.2,
+   "entry_hi": 430.2,
+   "stop": 411.3,
+   "target": 467.95,
+   "days": 15,
+   "r": 2.5,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "fundamentals concerning"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.07,
+       "chg_1m_pct": -24.5
+      },
+      "usd_inr": {
+       "last": 92.83,
+       "chg_1m_pct": -0.1
+      },
+      "brent": {
+       "last": 88.66,
+       "chg_1m_pct": -0.8
+      },
+      "sp500": {
+       "last": 7338.26,
+       "chg_1m_pct": 6.2
+      },
+      "us10y": {
+       "last": 5.03,
+       "chg_1m_pct": 2.4
+      },
+      "nifty": {
+       "last": 25526.0,
+       "chg_1m_pct": -1.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 17.8,
+      "stop": 59.2,
+      "open": 23.0
+     },
+     "baseline": {
+      "target": 15.7,
+      "stop": 61.3,
+      "open": 23.0
+     },
+     "edge_vs_baseline": 0.073,
+     "past": {
+      "sessions": 229,
+      "target": 56,
+      "stop": 106,
+      "neither": 67
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 6,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "fundamentals concerning"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 74",
+       "15% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "concerning",
+      "points": [
+       "P/E 143.5x on the live price",
+       "2.6x the sector median P/E of 56x",
+       "ROE 1%",
+       "earnings growth -62%",
+       "revenue growth 2%",
+       "debt/equity 0.4"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Biocon Limited Market Cap – NSE:BIOCON - TradingView"
+    ]
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
+    ],
+    "against": [],
+    "noted": [
+     "fundamentals concerning (already in the judge score)"
+    ],
+    "sector": "Biotechnology",
+    "memo": "POST BIOCON (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: fundamentals concerning (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  }
+ ],
  "log": [
   {
    "date": "2026-11-20",
@@ -5113,6 +6045,225 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "results": [
+    {
+     "sym": "BBOX",
+     "verdict": "APPROVE",
+     "score": 7,
+     "why": []
+    },
+    {
+     "sym": "MINDACORP",
+     "verdict": "APPROVE",
+     "score": 9,
+     "why": []
+    },
+    {
+     "sym": "SUNPHARMA",
+     "verdict": "APPROVE",
+     "score": 7,
+     "why": []
+    },
+    {
+     "sym": "BIOCON",
+     "verdict": "APPROVE",
+     "score": 6,
+     "why": []
+    },
+    {
+     "sym": "ENDURANCE",
+     "verdict": "APPROVE",
+     "score": 8,
+     "why": []
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BELRISE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AZAD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ZYDUSLIFE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BSE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage II) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
@@ -6123,6 +7274,51 @@
    "decision": "POST AT OPEN",
    "conviction": "Low",
    "memo": "POST DATAPATTNS (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score); fundamentals concerning (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:04 PM",
+   "sym": "MINDACORP",
+   "id": "MINDACORP-2026-12-23-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE MINDACORP (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:04 PM",
+   "sym": "ENDURANCE",
+   "id": "ENDURANCE-2026-12-23-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE ENDURANCE (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:04 PM",
+   "sym": "BBOX",
+   "id": "BBOX-2026-12-23-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST BBOX (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:04 PM",
+   "sym": "SUNPHARMA",
+   "id": "SUNPHARMA-2026-12-23-s",
+   "decision": "DECLINE",
+   "conviction": "Low",
+   "memo": "DECLINE SUNPHARMA (short term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:04 PM",
+   "sym": "BIOCON",
+   "id": "BIOCON-2026-12-23-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST BIOCON (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: fundamentals concerning (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
   }
  ],
  "open_log": [
