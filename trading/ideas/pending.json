@@ -373,194 +373,6 @@
    }
   },
   {
-   "id": "BBOX-2026-12-23-s",
-   "sym": "BBOX",
-   "name": "Black Box Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-23",
-   "entry_time": "after close",
-   "entry_price": 1083.6,
-   "entry_rank": 27,
-   "mom_pct": 110.1,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 1054.2,
-   "entry_hi": 1101.95,
-   "stop": 973.4,
-   "target": 1359.05,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "volatile (daily ATR 6.8%)"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 13.07,
-       "chg_1m_pct": -24.5
-      },
-      "usd_inr": {
-       "last": 92.83,
-       "chg_1m_pct": -0.1
-      },
-      "brent": {
-       "last": 88.66,
-       "chg_1m_pct": -0.8
-      },
-      "sp500": {
-       "last": 7338.26,
-       "chg_1m_pct": 6.2
-      },
-      "us10y": {
-       "last": 5.03,
-       "chg_1m_pct": 2.4
-      },
-      "nifty": {
-       "last": 25526.0,
-       "chg_1m_pct": -1.1
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 6.2,
-      "stop": 40.0,
-      "open": 53.9
-     },
-     "baseline": {
-      "target": 4.4,
-      "stop": 40.8,
-      "open": 54.8
-     },
-     "edge_vs_baseline": 0.053,
-     "past": {
-      "sessions": 229,
-      "target": 22,
-      "stop": 91,
-      "neither": 116
-     },
-     "verdict": "past sessions lost money after charges: unfavourable",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 7,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 61",
-       "21% rise in 10 sessions, then a 3-session pause within 1.1x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "mixed",
-      "points": [
-       "P/E 78.1x on the live price",
-       "3.5x the industry median P/E of 23x",
-       "ROE 21%",
-       "earnings growth 26%",
-       "revenue growth 22%",
-       "debt/equity 1.1"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Black Box Limited Market Cap – BSE:BBOX - TradingView"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [],
-    "noted": [
-     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
-    ],
-    "sector": "Information Technology Services",
-    "memo": "POST BBOX (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
    "id": "SUNPHARMA-2026-12-23-s",
    "sym": "SUNPHARMA",
    "name": "Sun Pharmaceutical Industries Limited",
@@ -746,189 +558,6 @@
     ],
     "sector": "Drug Manufacturers - Specialty & Generic",
     "memo": "DECLINE SUNPHARMA (short term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "BIOCON-2026-12-23-s",
-   "sym": "BIOCON",
-   "name": "Biocon Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-23",
-   "entry_time": "after close",
-   "entry_price": 427.5,
-   "entry_rank": 153,
-   "mom_pct": 10.8,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 423.2,
-   "entry_hi": 430.2,
-   "stop": 411.3,
-   "target": 467.95,
-   "days": 15,
-   "r": 2.5,
-   "status": "scheduled for open",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "MACD above signal",
-     "within 10% of the 52-week high"
-    ],
-    "bear": [
-     "fundamentals concerning"
-    ],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 13.07,
-       "chg_1m_pct": -24.5
-      },
-      "usd_inr": {
-       "last": 92.83,
-       "chg_1m_pct": -0.1
-      },
-      "brent": {
-       "last": 88.66,
-       "chg_1m_pct": -0.8
-      },
-      "sp500": {
-       "last": 7338.26,
-       "chg_1m_pct": 6.2
-      },
-      "us10y": {
-       "last": 5.03,
-       "chg_1m_pct": 2.4
-      },
-      "nifty": {
-       "last": 25526.0,
-       "chg_1m_pct": -1.1
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 17.8,
-      "stop": 59.2,
-      "open": 23.0
-     },
-     "baseline": {
-      "target": 15.7,
-      "stop": 61.3,
-      "open": 23.0
-     },
-     "edge_vs_baseline": 0.073,
-     "past": {
-      "sessions": 229,
-      "target": 56,
-      "stop": 106,
-      "neither": 67
-     },
-     "verdict": "close to a coin flip",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 6,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": -1,
-      "rule": "fundamentals concerning"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "mixed views",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 74",
-       "15% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "concerning",
-      "points": [
-       "P/E 143.5x on the live price",
-       "2.6x the sector median P/E of 56x",
-       "ROE 1%",
-       "earnings growth -62%",
-       "revenue growth 2%",
-       "debt/equity 0.4"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Biocon Limited Market Cap – NSE:BIOCON - TradingView"
-    ]
-   },
-   "ceo": {
-    "decision": "POST",
-    "conviction": "Low",
-    "for": [
-     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high"
-    ],
-    "against": [],
-    "noted": [
-     "fundamentals concerning (already in the judge score)"
-    ],
-    "sector": "Biotechnology",
-    "memo": "POST BIOCON (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 MACD above signal; +1 RSI in the 50-75 trend zone; +1 within 10% of the 52-week high. Watch: fundamentals concerning (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   }
@@ -7965,6 +7594,34 @@
    "open": 5226.2998046875,
    "decision": "POSTED",
    "memo": "DATAPATTNS was at 5226.30 at 09:30, inside the entry range 5101.85-5246.25: posted, entry 5226.30, stop 4857.5, target 6023.75."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:35",
+   "sym": "BBOX",
+   "id": "BBOX-2026-12-23-s",
+   "term": "short",
+   "range": [
+    1054.2,
+    1101.95
+   ],
+   "open": 1055.300048828125,
+   "decision": "POSTED",
+   "memo": "BBOX was at 1055.30 at 09:30, inside the entry range 1054.20-1101.95: posted, entry 1055.30, stop 973.4, target 1359.05."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:35",
+   "sym": "BIOCON",
+   "id": "BIOCON-2026-12-23-s",
+   "term": "short",
+   "range": [
+    423.2,
+    430.2
+   ],
+   "open": 422.20001220703125,
+   "decision": "NOT POSTED",
+   "memo": "BIOCON not posted: the price at 09:30 was 422.20, below the entry range 423.20-430.20."
   }
  ]
 }
