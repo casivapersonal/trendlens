@@ -1,64 +1,30 @@
 {
- "built": "2026-12-23T23:05+05:30",
- "last_close": "2026-12-23",
- "for": "2026-12-24",
+ "built": "2026-12-24T22:57+05:30",
+ "last_close": "2026-12-24",
+ "for": "2026-12-28",
  "stocks": {
-  "BOSCHLTD": {
-   "close": 3270.0,
-   "date": "2026-12-23",
-   "atr": 110.3036,
-   "sma50": 2548.43,
-   "ret5": 0.1256,
-   "ext50": 0.2831,
-   "bo20": true,
-   "value_cr": 449.5,
-   "why": [
-    "28% above its 50-day average",
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 3319.05,
-   "trigger_hi": 3531.6,
-   "stop_dist": 110.3,
-   "target_dist": 220.61,
-   "judge": {
-    "score": 3,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "28% above the 50-day average (strongest back-tested condition)"
-     },
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
   "FORCEMOT": {
-   "close": 26720.0,
-   "date": "2026-12-23",
-   "atr": 998.2143,
-   "sma50": 20551.48,
-   "ret5": 0.0421,
-   "ext50": 0.3001,
+   "close": 26525.0,
+   "date": "2026-12-24",
+   "atr": 996.0714,
+   "sma50": 20741.78,
+   "ret5": 0.053,
+   "ext50": 0.2788,
    "bo20": false,
-   "value_cr": 359.5,
+   "value_cr": 368.7,
    "why": [
-    "30% above its 50-day average"
+    "28% above its 50-day average"
    ],
-   "trigger_lo": 27120.8,
-   "trigger_hi": 28857.6,
-   "stop_dist": 998.21,
-   "target_dist": 1996.43,
+   "trigger_lo": 26922.85,
+   "trigger_hi": 28647.0,
+   "stop_dist": 996.07,
+   "target_dist": 1992.14,
    "judge": {
     "score": 2,
     "rules": [
      {
       "points": 2,
-      "rule": "30% above the 50-day average (strongest back-tested condition)"
+      "rule": "28% above the 50-day average (strongest back-tested condition)"
      }
     ],
     "rejected_because": [],
