@@ -1,217 +1,29 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-29",
  "queue": [
   {
-   "id": "MINDACORP-2026-12-24-s",
-   "sym": "MINDACORP",
-   "name": "Minda Corporation Limited",
-   "view": "Bullish view",
-   "term": "short",
-   "entry_date": "2026-12-24",
-   "entry_time": "after close",
-   "entry_price": 815.9,
-   "entry_rank": 75,
-   "mom_pct": 38.0,
-   "fill_rule": "range",
-   "breakout_level": null,
-   "stop_rule": "close",
-   "results_date": null,
-   "warnings": [],
-   "entry_lo": 804.65,
-   "entry_hi": 822.95,
-   "stop": 773.7,
-   "target": 921.4,
-   "days": 15,
-   "r": 2.5,
-   "status": "watch",
-   "entry_state": "triggered: price is inside the entry range",
-   "risk": {
-    "verdict": "PASS",
-    "reasons": []
-   },
-   "review": {
-    "bull": [
-     "fresh daily setup: bull_flag",
-     "price above a rising 50/200-day structure",
-     "MACD above signal",
-     "within 10% of the 52-week high",
-     "fundamentals supportive"
-    ],
-    "bear": [],
-    "lean": "bull",
-    "economic": {
-     "stance": "calm",
-     "reasons": [],
-     "data": {
-      "india_vix": {
-       "last": 12.65,
-       "chg_1m_pct": -28.4
-      },
-      "usd_inr": {
-       "last": 92.83,
-       "chg_1m_pct": 0.0
-      },
-      "brent": {
-       "last": 88.29,
-       "chg_1m_pct": -3.4
-      },
-      "sp500": {
-       "last": 7436.13,
-       "chg_1m_pct": 3.3
-      },
-      "us10y": {
-       "last": 5.03,
-       "chg_1m_pct": 2.6
-      },
-      "nifty": {
-       "last": 25280.4,
-       "chg_1m_pct": -2.1
-      }
-     }
-    },
-    "time_machine": {
-     "sim": {
-      "target": 13.7,
-      "stop": 57.2,
-      "open": 29.0
-     },
-     "baseline": {
-      "target": 14.1,
-      "stop": 56.5,
-      "open": 29.4
-     },
-     "edge_vs_baseline": -0.017,
-     "past": {
-      "sessions": 229,
-      "target": 43,
-      "stop": 103,
-      "neither": 83
-     },
-     "verdict": "close to a coin flip",
-     "proof": "simulation vs a no-edge baseline; not back-tested"
-    },
-    "proof": {
-     "technical": "partly back-tested (rank rule only)",
-     "fundamentals": "not back-tested",
-     "news": "not back-tested",
-     "macro": "not back-tested",
-     "judge": "weights not back-tested"
-    },
-    "decision_needed": "approve, reject or leave on watch"
-   },
-   "judge": {
-    "verdict": "APPROVE",
-    "score": 9,
-    "rules": [
-     {
-      "points": 2,
-      "rule": "daily setup: bull_flag"
-     },
-     {
-      "points": 1,
-      "rule": "above 50-day average"
-     },
-     {
-      "points": 1,
-      "rule": "above 200-day average"
-     },
-     {
-      "points": 1,
-      "rule": "50-day above 200-day"
-     },
-     {
-      "points": 1,
-      "rule": "MACD above signal"
-     },
-     {
-      "points": 1,
-      "rule": "RSI in the 50-75 trend zone"
-     },
-     {
-      "points": 1,
-      "rule": "within 10% of the 52-week high"
-     },
-     {
-      "points": 1,
-      "rule": "fundamentals supportive"
-     }
-    ],
-    "rejected_because": [],
-    "warnings": [],
-    "by": "coded judge v3 (no AI)"
-   },
-   "committee": {
-    "agreement": "analysts agree (supportive)",
-    "macro": "calm",
-    "analysts": {
-     "technical": {
-      "stance": "bullish",
-      "points": [
-       "price above 50-day average",
-       "price above 200-day average",
-       "RSI 70",
-       "17% rise in 10 sessions, then a 3-session pause within 1.2x ATR"
-      ]
-     },
-     "fundamentals": {
-      "stance": "supportive",
-      "points": [
-       "P/E 34.9x on the live price",
-       "0.9x the industry median P/E of 40x",
-       "ROE 20%",
-       "earnings growth 69%",
-       "revenue growth 43%",
-       "debt/equity 0.6"
-      ]
-     },
-     "news": {
-      "stance": "quiet",
-      "points": []
-     }
-    },
-    "news": [
-     "Minda Corporation ESG Rating 67.3 FY26 | NSE:MINDACORP - Kalkine India",
-     "Minda Corporation GST Demand Order of Rs 2.37 Crore: Key Details - Kalkine India"
-    ]
-   },
-   "ceo": {
-    "decision": "DECLINE",
-    "conviction": "Medium",
-    "for": [
-     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
-    ],
-    "against": [
-     "industry limit: already 3 live ideas in Auto Parts"
-    ],
-    "noted": [],
-    "sector": "Auto Parts",
-    "memo": "DECLINE MINDACORP (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
-    "by": "CEO (coded rules)"
-   }
-  },
-  {
-   "id": "SUNPHARMA-2026-12-24-s",
+   "id": "SUNPHARMA-2026-12-29-s",
    "sym": "SUNPHARMA",
    "name": "Sun Pharmaceutical Industries Limited",
    "view": "Bullish view",
    "term": "short",
-   "entry_date": "2026-12-24",
+   "entry_date": "2026-12-29",
    "entry_time": "after close",
-   "entry_price": 2130.5,
-   "entry_rank": 97,
-   "mom_pct": 19.6,
+   "entry_price": 2167.5,
+   "entry_rank": 95,
+   "mom_pct": 22.0,
    "fill_rule": "range",
    "breakout_level": null,
    "stop_rule": "close",
    "results_date": null,
    "warnings": [],
-   "entry_lo": 2112.25,
-   "entry_hi": 2141.9,
-   "stop": 2062.05,
-   "target": 2301.6,
+   "entry_lo": 2150.0,
+   "entry_hi": 2178.45,
+   "stop": 2101.85,
+   "target": 2331.6,
    "days": 15,
    "r": 2.5,
-   "status": "watch",
+   "status": "scheduled for open",
    "entry_state": "triggered: price is inside the entry range",
    "risk": {
     "verdict": "PASS",
@@ -231,48 +43,48 @@
      "reasons": [],
      "data": {
       "india_vix": {
-       "last": 12.65,
-       "chg_1m_pct": -28.4
+       "last": 13.1,
+       "chg_1m_pct": -20.9
       },
       "usd_inr": {
-       "last": 92.83,
-       "chg_1m_pct": 0.0
+       "last": 93.57,
+       "chg_1m_pct": 1.2
       },
       "brent": {
-       "last": 88.29,
-       "chg_1m_pct": -3.4
+       "last": 87.45,
+       "chg_1m_pct": -8.4
       },
       "sp500": {
-       "last": 7436.13,
-       "chg_1m_pct": 3.3
+       "last": 7387.85,
+       "chg_1m_pct": 1.2
       },
       "us10y": {
-       "last": 5.03,
-       "chg_1m_pct": 2.6
+       "last": 5.07,
+       "chg_1m_pct": 2.7
       },
       "nifty": {
-       "last": 25280.4,
-       "chg_1m_pct": -2.1
+       "last": 25274.85,
+       "chg_1m_pct": -1.3
       }
      }
     },
     "time_machine": {
      "sim": {
-      "target": 12.3,
-      "stop": 54.6,
-      "open": 33.1
+      "target": 14.1,
+      "stop": 55.8,
+      "open": 30.0
      },
      "baseline": {
-      "target": 12.6,
-      "stop": 52.9,
-      "open": 34.5
+      "target": 15.2,
+      "stop": 54.4,
+      "open": 30.4
      },
-     "edge_vs_baseline": -0.024,
+     "edge_vs_baseline": -0.041,
      "past": {
-      "sessions": 229,
-      "target": 18,
-      "stop": 123,
-      "neither": 88
+      "sessions": 228,
+      "target": 20,
+      "stop": 125,
+      "neither": 83
      },
      "verdict": "past sessions lost money after charges: unfavourable",
      "proof": "simulation vs a no-edge baseline; not back-tested"
@@ -336,14 +148,14 @@
       "points": [
        "price above 50-day average",
        "price above 200-day average",
-       "RSI 70",
-       "16% rise in 10 sessions, then a 4-session pause within 1.3x ATR"
+       "RSI 73",
+       "16% rise in 10 sessions, then a 6-session pause within 1.3x ATR"
       ]
      },
      "fundamentals": {
       "stance": "mixed",
       "points": [
-       "P/E 46.8x on the live price",
+       "P/E 47.4x on the live price",
        "1.2x the industry median P/E of 40x",
        "ROE 13%",
        "earnings growth -36%",
@@ -356,25 +168,207 @@
       "points": []
      }
     },
-    "news": [
-     "Sun Pharmaceutical Industries Limited Market Cap – NSE:SUNPHARMA - TradingView",
-     "Sun Pharma shares decline over 1% tracking broader market weakness - 재경일보"
-    ]
+    "news": []
    },
    "ceo": {
-    "decision": "DECLINE",
+    "decision": "POST",
     "conviction": "Low",
     "for": [
      "judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
     ],
-    "against": [
-     "industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic"
-    ],
+    "against": [],
     "noted": [
      "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
     ],
     "sector": "Drug Manufacturers - Specialty & Generic",
-    "memo": "DECLINE SUNPHARMA (short term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "memo": "POST SUNPHARMA (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
+    "by": "CEO (coded rules)"
+   }
+  },
+  {
+   "id": "POLYMED-2026-12-29-s",
+   "sym": "POLYMED",
+   "name": "Poly Medicure Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-29",
+   "entry_time": "after close",
+   "entry_price": 1982.0,
+   "entry_rank": 192,
+   "mom_pct": 7.5,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 1950.15,
+   "entry_hi": 2001.9,
+   "stop": 1862.55,
+   "target": 2280.65,
+   "days": 15,
+   "r": 2.5,
+   "status": "scheduled for open",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high"
+    ],
+    "bear": [
+     "RSI 77: stretched",
+     "volatile (daily ATR 4.0%)"
+    ],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.1,
+       "chg_1m_pct": -20.9
+      },
+      "usd_inr": {
+       "last": 93.57,
+       "chg_1m_pct": 1.2
+      },
+      "brent": {
+       "last": 87.45,
+       "chg_1m_pct": -8.4
+      },
+      "sp500": {
+       "last": 7387.85,
+       "chg_1m_pct": 1.2
+      },
+      "us10y": {
+       "last": 5.07,
+       "chg_1m_pct": 2.7
+      },
+      "nifty": {
+       "last": 25274.85,
+       "chg_1m_pct": -1.3
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 14.4,
+      "stop": 56.0,
+      "open": 29.5
+     },
+     "baseline": {
+      "target": 14.9,
+      "stop": 55.1,
+      "open": 29.9
+     },
+     "edge_vs_baseline": -0.022,
+     "past": {
+      "sessions": 228,
+      "target": 16,
+      "stop": 150,
+      "neither": 62
+     },
+     "verdict": "past sessions lost money after charges: unfavourable",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 6,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": -1,
+      "rule": "Time Machine: past sessions lost money after charges: unfavourable"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "mixed views",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 77",
+       "26% rise in 10 sessions, then a 3-session pause within 1.0x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "mixed",
+      "points": [
+       "P/E 63.2x on the live price",
+       "1.2x the sector median P/E of 52x",
+       "ROE 10%",
+       "earnings growth 3%",
+       "revenue growth 31%",
+       "debt/equity 0.1"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Poly Medicure Announces One-on-One Investor Meeting With Bain Capital - The Globe and Mail",
+     "Poly Medicure Completes Liquidation Of Swiss Step-Down Subsidiary Medistream - Sahi",
+     "Poly Medicure Announces One-on-One Investor Meeting With Bain Capital - TipRanks"
+    ]
+   },
+   "ceo": {
+    "decision": "POST",
+    "conviction": "Low",
+    "for": [
+     "judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high"
+    ],
+    "against": [],
+    "noted": [
+     "Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)"
+    ],
+    "sector": "Medical Instruments & Supplies",
+    "memo": "POST POLYMED (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score).",
     "by": "CEO (coded rules)"
    }
   }
@@ -5927,18 +5921,242 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "results": [
+    {
+     "sym": "SUNPHARMA",
+     "verdict": "APPROVE",
+     "score": 7,
+     "why": []
+    },
+    {
+     "sym": "POLYMED",
+     "verdict": "APPROVE",
+     "score": 6,
+     "why": []
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BELRISE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SOLARINDS",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BHEL",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GROWW",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ZYDUSLIFE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "STARHEALTH",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PPLPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GRANULES",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ENGINERSIN",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage II) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
-  {
-   "date": "2026-11-23",
-   "time": "05:00 PM",
-   "sym": "SANSERA",
-   "id": "SANSERA-2026-11-23-m",
-   "decision": "POST",
-   "conviction": "High",
-   "memo": "POST SANSERA (medium term, conviction High). Case: momentum rank #3 (the back-tested rule)."
-  },
   {
    "date": "2026-11-23",
    "time": "05:00 PM",
@@ -7000,6 +7218,24 @@
    "decision": "DECLINE",
    "conviction": "Low",
    "memo": "DECLINE SUNPHARMA (short term, conviction Low). Reasons against: industry limit: already 3 live ideas in Drug Manufacturers - Specialty & Generic. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score)."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:47 PM",
+   "sym": "SUNPHARMA",
+   "id": "SUNPHARMA-2026-12-29-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST SUNPHARMA (short term, conviction Low). Case: judge score 7: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:47 PM",
+   "sym": "POLYMED",
+   "id": "POLYMED-2026-12-29-s",
+   "decision": "POST AT OPEN",
+   "conviction": "Low",
+   "memo": "POST POLYMED (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
   }
  ],
  "open_log": [

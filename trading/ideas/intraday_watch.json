@@ -1,59 +1,30 @@
 {
- "built": "2026-12-29T02:41+05:30",
- "last_close": "2026-12-28",
+ "built": "2026-12-29T23:48+05:30",
+ "last_close": "2026-12-29",
  "for": "2026-12-30",
  "stocks": {
   "FORCEMOT": {
-   "close": 26625.0,
-   "date": "2026-12-28",
-   "atr": 999.6429,
-   "sma50": 20930.88,
-   "ret5": 0.0522,
-   "ext50": 0.272,
+   "close": 26920.0,
+   "date": "2026-12-29",
+   "atr": 900.0,
+   "sma50": 21123.88,
+   "ret5": 0.0366,
+   "ext50": 0.2744,
    "bo20": false,
-   "value_cr": 376.2,
+   "value_cr": 358.7,
    "why": [
     "27% above its 50-day average"
    ],
-   "trigger_lo": 27024.35,
-   "trigger_hi": 28755.0,
-   "stop_dist": 999.64,
-   "target_dist": 1999.29,
+   "trigger_lo": 27323.8,
+   "trigger_hi": 29073.6,
+   "stop_dist": 900.0,
+   "target_dist": 1800.0,
    "judge": {
     "score": 2,
     "rules": [
      {
       "points": 2,
       "rule": "27% above the 50-day average (strongest back-tested condition)"
-     }
-    ],
-    "rejected_because": [],
-    "verdict": "APPROVE",
-    "by": "coded intraday judge"
-   }
-  },
-  "YESBANK": {
-   "close": 21.2,
-   "date": "2026-12-28",
-   "atr": 0.7164,
-   "sma50": 17.48,
-   "ret5": 0.141,
-   "ext50": 0.2131,
-   "bo20": true,
-   "value_cr": 306.8,
-   "why": [
-    "closed at a 20-day high on heavy volume"
-   ],
-   "trigger_lo": 21.5,
-   "trigger_hi": 22.9,
-   "stop_dist": 0.72,
-   "target_dist": 1.43,
-   "judge": {
-    "score": 1,
-    "rules": [
-     {
-      "points": 1,
-      "rule": "20-day high on heavy volume"
      }
     ],
     "rejected_because": [],
