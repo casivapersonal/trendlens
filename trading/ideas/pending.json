@@ -1,6 +1,197 @@
 {
- "asof": "2026-12-29",
- "queue": [],
+ "asof": "2026-12-30",
+ "queue": [
+  {
+   "id": "MINDACORP-2026-12-30-s",
+   "sym": "MINDACORP",
+   "name": "Minda Corporation Limited",
+   "view": "Bullish view",
+   "term": "short",
+   "entry_date": "2026-12-30",
+   "entry_time": "after close",
+   "entry_price": 816.0,
+   "entry_rank": 72,
+   "mom_pct": 40.6,
+   "fill_rule": "range",
+   "breakout_level": null,
+   "stop_rule": "close",
+   "results_date": null,
+   "warnings": [],
+   "entry_lo": 804.15,
+   "entry_hi": 823.4,
+   "stop": 771.65,
+   "target": 926.9,
+   "days": 15,
+   "r": 2.5,
+   "status": "watch",
+   "entry_state": "triggered: price is inside the entry range",
+   "risk": {
+    "verdict": "PASS",
+    "reasons": []
+   },
+   "review": {
+    "bull": [
+     "fresh daily setup: bull_flag",
+     "price above a rising 50/200-day structure",
+     "MACD above signal",
+     "within 10% of the 52-week high",
+     "fundamentals supportive"
+    ],
+    "bear": [],
+    "lean": "bull",
+    "economic": {
+     "stance": "calm",
+     "reasons": [],
+     "data": {
+      "india_vix": {
+       "last": 13.39,
+       "chg_1m_pct": -17.2
+      },
+      "usd_inr": {
+       "last": 93.68,
+       "chg_1m_pct": 0.7
+      },
+      "brent": {
+       "last": 84.94,
+       "chg_1m_pct": -11.2
+      },
+      "sp500": {
+       "last": 7336.93,
+       "chg_1m_pct": -0.1
+      },
+      "us10y": {
+       "last": 5.06,
+       "chg_1m_pct": 2.8
+      },
+      "nifty": {
+       "last": 25078.65,
+       "chg_1m_pct": -4.1
+      }
+     }
+    },
+    "time_machine": {
+     "sim": {
+      "target": 11.2,
+      "stop": 55.6,
+      "open": 33.2
+     },
+     "baseline": {
+      "target": 12.8,
+      "stop": 53.6,
+      "open": 33.6
+     },
+     "edge_vs_baseline": -0.06,
+     "past": {
+      "sessions": 229,
+      "target": 34,
+      "stop": 102,
+      "neither": 93
+     },
+     "verdict": "close to a coin flip",
+     "proof": "simulation vs a no-edge baseline; not back-tested"
+    },
+    "proof": {
+     "technical": "partly back-tested (rank rule only)",
+     "fundamentals": "not back-tested",
+     "news": "not back-tested",
+     "macro": "not back-tested",
+     "judge": "weights not back-tested"
+    },
+    "decision_needed": "approve, reject or leave on watch"
+   },
+   "judge": {
+    "verdict": "APPROVE",
+    "score": 9,
+    "rules": [
+     {
+      "points": 2,
+      "rule": "daily setup: bull_flag"
+     },
+     {
+      "points": 1,
+      "rule": "above 50-day average"
+     },
+     {
+      "points": 1,
+      "rule": "above 200-day average"
+     },
+     {
+      "points": 1,
+      "rule": "50-day above 200-day"
+     },
+     {
+      "points": 1,
+      "rule": "MACD above signal"
+     },
+     {
+      "points": 1,
+      "rule": "RSI in the 50-75 trend zone"
+     },
+     {
+      "points": 1,
+      "rule": "within 10% of the 52-week high"
+     },
+     {
+      "points": 1,
+      "rule": "fundamentals supportive"
+     }
+    ],
+    "rejected_because": [],
+    "warnings": [],
+    "by": "coded judge v3 (no AI)"
+   },
+   "committee": {
+    "agreement": "analysts agree (supportive)",
+    "macro": "calm",
+    "analysts": {
+     "technical": {
+      "stance": "bullish",
+      "points": [
+       "price above 50-day average",
+       "price above 200-day average",
+       "RSI 69",
+       "15% rise in 10 sessions, then a 3-session pause within 1.0x ATR"
+      ]
+     },
+     "fundamentals": {
+      "stance": "supportive",
+      "points": [
+       "P/E 34.9x on the live price",
+       "0.9x the industry median P/E of 39x",
+       "ROE 20%",
+       "earnings growth 69%",
+       "revenue growth 43%",
+       "debt/equity 0.6"
+      ]
+     },
+     "news": {
+      "stance": "quiet",
+      "points": []
+     }
+    },
+    "news": [
+     "Minda Corporation confirms dispatch of 41st AGM notice - scanx.trade",
+     "Minda Corporation GST Demand Order: What Investors Should Know - Kalkine India",
+     "Minda Corporation MINDACORP Trading Window Closure Q3 FY27 - Kalkine India",
+     "Minda Corporation subsidiary MIL receives Rs 15.68 crore tax demand - Business Upturn"
+    ]
+   },
+   "ceo": {
+    "decision": "DECLINE",
+    "conviction": "Medium",
+    "for": [
+     "judge score 9: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 RSI in the 50-75 trend zone"
+    ],
+    "against": [
+     "industry limit: already 3 live ideas in Auto Parts"
+    ],
+    "noted": [],
+    "sector": "Auto Parts",
+    "memo": "DECLINE MINDACORP (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts.",
+    "by": "CEO (coded rules)"
+   }
+  }
+ ],
  "log": [
   {
    "date": "2026-11-20",
@@ -5782,18 +5973,244 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "results": [
+    {
+     "sym": "MINDACORP",
+     "verdict": "APPROVE",
+     "score": 9,
+     "why": []
+    },
+    {
+     "sym": "GLENMARK",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AEGISLOG",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "AUROPHARMA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "RKFORGE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "SOLARINDS",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ACMESOLAR",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ANTHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "NYKAA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "LENSKART",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "EMCURE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BELRISE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "FLUOROCHEM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "VIJAYA",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ZYDUSLIFE",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "TORNTPHARM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "PVRINOX",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ASTERDM",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "GROWW",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "ENGINERSIN",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "BOSCHLTD",
+     "verdict": "REJECT",
+     "score": 0,
+     "why": [
+      "no fresh setup and not in the momentum top ranks"
+     ]
+    },
+    {
+     "sym": "STLTECH",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage IV) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "RUBICON",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "ATHERENERG",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "WELCORP",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "CUPID",
+     "verdict": "REJECT",
+     "score": 1,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "MTARTECH",
+     "verdict": "REJECT",
+     "score": 2,
+     "why": [
+      "ASM surveillance (Stage I) (NSE surveillance)"
+     ]
+    },
+    {
+     "sym": "HFCL",
+     "verdict": "REJECT",
+     "score": 3,
+     "why": [
+      "ASM surveillance (Stage II) (NSE surveillance)"
+     ]
+    }
+   ]
   }
  ],
  "ceo_log": [
-  {
-   "date": "2026-11-23",
-   "time": "05:00 PM",
-   "sym": "LAURUSLABS",
-   "id": "LAURUSLABS-2026-11-23-m",
-   "decision": "POST",
-   "conviction": "High",
-   "memo": "POST LAURUSLABS (medium term, conviction High). Case: momentum rank #5 (the back-tested rule)."
-  },
   {
    "date": "2026-11-23",
    "time": "05:00 PM",
@@ -6864,6 +7281,15 @@
    "decision": "POST AT OPEN",
    "conviction": "Low",
    "memo": "POST POLYMED (short term, conviction Low). Case: judge score 6: +2 daily setup: bull_flag; +1 above 50-day average; +1 above 200-day average; +1 50-day above 200-day; +1 MACD above signal; +1 within 10% of the 52-week high. Watch: Time Machine: past sessions lost money after charges: unfavourable (already in the judge score). Posted at the next open only if the opening price is inside the entry range."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:30 PM",
+   "sym": "MINDACORP",
+   "id": "MINDACORP-2026-12-30-s",
+   "decision": "DECLINE",
+   "conviction": "Medium",
+   "memo": "DECLINE MINDACORP (short term, conviction Medium). Reasons against: industry limit: already 3 live ideas in Auto Parts."
   }
  ],
  "open_log": [

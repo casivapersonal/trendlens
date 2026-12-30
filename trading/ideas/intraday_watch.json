@@ -1,30 +1,214 @@
 {
- "built": "2026-12-29T23:48+05:30",
- "last_close": "2026-12-29",
- "for": "2026-12-30",
+ "built": "2026-12-30T23:30+05:30",
+ "last_close": "2026-12-30",
+ "for": "2026-12-31",
  "stocks": {
-  "FORCEMOT": {
-   "close": 26920.0,
-   "date": "2026-12-29",
-   "atr": 900.0,
-   "sma50": 21123.88,
-   "ret5": 0.0366,
-   "ext50": 0.2744,
-   "bo20": false,
-   "value_cr": 358.7,
+  "BAJFINANCE": {
+   "close": 1115.4,
+   "date": "2026-12-30",
+   "atr": 26.6786,
+   "sma50": 1053.21,
+   "ret5": 0.0447,
+   "ext50": 0.0591,
+   "bo20": true,
+   "value_cr": 669.4,
    "why": [
-    "27% above its 50-day average"
+    "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 27323.8,
-   "trigger_hi": 29073.6,
-   "stop_dist": 900.0,
-   "target_dist": 1800.0,
+   "trigger_lo": 1132.15,
+   "trigger_hi": 1204.65,
+   "stop_dist": 26.68,
+   "target_dist": 53.36,
    "judge": {
-    "score": 2,
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "BIOCON": {
+   "close": 448.4,
+   "date": "2026-12-30",
+   "atr": 11.7143,
+   "sma50": 377.38,
+   "ret5": 0.0375,
+   "ext50": 0.1882,
+   "bo20": true,
+   "value_cr": 222.1,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 455.15,
+   "trigger_hi": 484.25,
+   "stop_dist": 11.71,
+   "target_dist": 23.43,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "DIVISLAB": {
+   "close": 13290.0,
+   "date": "2026-12-30",
+   "atr": 298.8571,
+   "sma50": 11435.53,
+   "ret5": 0.0283,
+   "ext50": 0.1622,
+   "bo20": true,
+   "value_cr": 785.5,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 13489.35,
+   "trigger_hi": 14353.2,
+   "stop_dist": 298.86,
+   "target_dist": 597.71,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "GLENMARK": {
+   "close": 3412.5,
+   "date": "2026-12-30",
+   "atr": 103.0285,
+   "sma50": 2761.3,
+   "ret5": 0.0245,
+   "ext50": 0.2358,
+   "bo20": true,
+   "value_cr": 348.5,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 3463.7,
+   "trigger_hi": 3685.5,
+   "stop_dist": 103.03,
+   "target_dist": 206.06,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "SONACOMS": {
+   "close": 1034.0,
+   "date": "2026-12-30",
+   "atr": 25.8679,
+   "sma50": 918.06,
+   "ret5": 0.0704,
+   "ext50": 0.1263,
+   "bo20": true,
+   "value_cr": 195.1,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 1049.5,
+   "trigger_hi": 1116.7,
+   "stop_dist": 25.87,
+   "target_dist": 51.74,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "SUNPHARMA": {
+   "close": 2206.2,
+   "date": "2026-12-30",
+   "atr": 46.6,
+   "sma50": 1914.69,
+   "ret5": 0.0261,
+   "ext50": 0.1522,
+   "bo20": true,
+   "value_cr": 578.7,
+   "why": [
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 2239.3,
+   "trigger_hi": 2382.7,
+   "stop_dist": 46.6,
+   "target_dist": 93.2,
+   "judge": {
+    "score": 1,
+    "rules": [
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
+     }
+    ],
+    "rejected_because": [],
+    "verdict": "APPROVE",
+    "by": "coded intraday judge"
+   }
+  },
+  "YESBANK": {
+   "close": 22.02,
+   "date": "2026-12-30",
+   "atr": 0.77,
+   "sma50": 17.55,
+   "ret5": 0.202,
+   "ext50": 0.2544,
+   "bo20": true,
+   "value_cr": 360.7,
+   "why": [
+    "25% above its 50-day average",
+    "up 20% in 5 sessions",
+    "closed at a 20-day high on heavy volume"
+   ],
+   "trigger_lo": 22.35,
+   "trigger_hi": 23.8,
+   "stop_dist": 0.77,
+   "target_dist": 1.54,
+   "judge": {
+    "score": 5,
     "rules": [
      {
       "points": 2,
-      "rule": "27% above the 50-day average (strongest back-tested condition)"
+      "rule": "25% above the 50-day average (strongest back-tested condition)"
+     },
+     {
+      "points": 2,
+      "rule": "up 20% in 5 sessions"
+     },
+     {
+      "points": 1,
+      "rule": "20-day high on heavy volume"
      }
     ],
     "rejected_because": [],
