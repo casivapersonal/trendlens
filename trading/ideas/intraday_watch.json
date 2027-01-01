@@ -1,30 +1,30 @@
 {
- "built": "2026-12-31T23:41+05:30",
- "last_close": "2026-12-31",
- "for": "2027-01-01",
+ "built": "2027-01-02T00:03+05:30",
+ "last_close": "2027-01-01",
+ "for": "2027-01-05",
  "stocks": {
-  "FORCEMOT": {
-   "close": 27200.0,
-   "date": "2026-12-31",
-   "atr": 888.2143,
-   "sma50": 21493.72,
-   "ret5": 0.018,
-   "ext50": 0.2655,
-   "bo20": false,
-   "value_cr": 341.8,
+  "EICHERMOT": {
+   "close": 8846.0,
+   "date": "2027-01-01",
+   "atr": 180.1786,
+   "sma50": 7936.85,
+   "ret5": 0.0613,
+   "ext50": 0.1145,
+   "bo20": true,
+   "value_cr": 310.2,
    "why": [
-    "27% above its 50-day average"
+    "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 27608.0,
-   "trigger_hi": 29376.0,
-   "stop_dist": 888.21,
-   "target_dist": 1776.43,
+   "trigger_lo": 8978.7,
+   "trigger_hi": 9553.7,
+   "stop_dist": 180.18,
+   "target_dist": 360.36,
    "judge": {
-    "score": 2,
+    "score": 1,
     "rules": [
      {
-      "points": 2,
-      "rule": "27% above the 50-day average (strongest back-tested condition)"
+      "points": 1,
+      "rule": "20-day high on heavy volume"
      }
     ],
     "rejected_because": [],
@@ -32,25 +32,30 @@
     "by": "coded intraday judge"
    }
   },
-  "ICICIGI": {
-   "close": 1733.3,
-   "date": "2026-12-31",
-   "atr": 35.6786,
-   "sma50": 1665.42,
-   "ret5": 0.0413,
-   "ext50": 0.0408,
+  "FORCEMOT": {
+   "close": 28100.0,
+   "date": "2027-01-01",
+   "atr": 883.5714,
+   "sma50": 21704.46,
+   "ret5": 0.0594,
+   "ext50": 0.2947,
    "bo20": true,
-   "value_cr": 102.3,
+   "value_cr": 350.5,
    "why": [
+    "29% above its 50-day average",
     "closed at a 20-day high on heavy volume"
    ],
-   "trigger_lo": 1759.3,
-   "trigger_hi": 1871.95,
-   "stop_dist": 35.68,
-   "target_dist": 71.36,
+   "trigger_lo": 28521.5,
+   "trigger_hi": 30348.0,
+   "stop_dist": 883.57,
+   "target_dist": 1767.14,
    "judge": {
-    "score": 1,
+    "score": 3,
     "rules": [
+     {
+      "points": 2,
+      "rule": "29% above the 50-day average (strongest back-tested condition)"
+     },
      {
       "points": 1,
       "rule": "20-day high on heavy volume"
